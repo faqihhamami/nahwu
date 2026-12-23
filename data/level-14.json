@@ -1,0 +1,1741 @@
+{
+ "id": 14,
+ "jenjang": "menengah",
+ "judul": "Fi'il majhul dan na'ibul fa'il",
+ "prasyarat": [
+  8,
+  11
+ ],
+ "tujuan": [
+  "Mengubah fi'il ma'lum menjadi majhul.",
+  "Menentukan na'ibul fa'il dan i'rabnya."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab maf'ul yang tidak disebutkan fa'ilnya"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab na'ibul fa'il"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Majhul pada fi'il madhi",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Kalimat aktif memakai fi'il [[ma'lum]]: pelakunya disebut. Kalimat pasif memakai fi'il [[majhul]]: pelakunya tidak disebut."
+    },
+    {
+     "t": "p",
+     "isi": "Rumus madhi majhul: **dhammah huruf pertama, kasrah huruf sebelum akhir**."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Ma'lum",
+      "Majhul",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "كَتَبَ",
+       "كُتِبَ",
+       "ditulis"
+      ],
+      [
+       "فَتَحَ",
+       "فُتِحَ",
+       "dibuka"
+      ],
+      [
+       "أَكْرَمَ",
+       "أُكْرِمَ",
+       "dimuliakan"
+      ],
+      [
+       "اِسْتَخْرَجَ",
+       "اُسْتُخْرِجَ",
+       "dikeluarkan"
+      ],
+      [
+       "تَعَلَّمَ",
+       "تُعُلِّمَ",
+       "dipelajari"
+      ],
+      [
+       "قَالَ",
+       "قِيلَ",
+       "dikatakan"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Jika diawali ta tambahan atau hamzah washal, huruf kedua atau ketiganya ikut berdhammah."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Majhul pada fi'il mudhari'",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Rumus mudhari' majhul: **dhammah huruf mudhara'ah, fathah huruf sebelum akhir**."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Ma'lum",
+      "Majhul",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "يَكْتُبُ",
+       "يُكْتَبُ",
+       "sedang ditulis"
+      ],
+      [
+       "يَفْتَحُ",
+       "يُفْتَحُ",
+       "sedang dibuka"
+      ],
+      [
+       "يَقُولُ",
+       "يُقَالُ",
+       "dikatakan"
+      ],
+      [
+       "يُكْرِمُ",
+       "يُكْرَمُ",
+       "dimuliakan"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Bedakan يُكْرِمُ (memuliakan) dan يُكْرَمُ (dimuliakan). Harakat sebelum akhir yang menentukan."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Na'ibul fa'il",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Saat pelaku dihilangkan, maf'ul bih naik menggantikannya. Namanya [[na'ibul fa'il]], dan hukumnya menjadi **rafa'**."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Aktif",
+      "Pasif"
+     ],
+     "baris": [
+      [
+       "كَتَبَ الطَّالِبُ الدَّرْسَ",
+       "كُتِبَ الدَّرْسُ"
+      ],
+      [
+       "فَتَحَ زَيْدٌ الْأَبْوَابَ",
+       "فُتِحَتِ الْأَبْوَابُ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Jika na'ibul fa'ilnya muannats, fi'ilnya juga diberi ta: قُرِئَتِ الرِّسَالَةُ (surat itu dibaca)."
+    },
+    {
+     "t": "p",
+     "isi": "Jika ada dua maf'ul, yang pertama naik dan yang kedua tetap nashab: أُعْطِيَ الْفَقِيرُ طَعَامًا (orang fakir itu diberi makanan)."
+    },
+    {
+     "t": "catatan",
+     "isi": "Bahasa Arab umumnya tidak menyebut pelaku dalam kalimat pasif. Jika pelakunya perlu disebut, pakai kalimat aktif."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "كُتِبَ الدَّرْسُ",
+   "arti": "Pelajaran itu telah ditulis.",
+   "ket": "الدَّرْسُ na'ibul fa'il.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "يُفْتَحُ الْبَابُ",
+   "arti": "Pintu itu sedang dibuka.",
+   "ket": "الْبَابُ na'ibul fa'il.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "سُرِقَتِ السَّيَّارَةُ",
+   "arti": "Mobil itu telah dicuri.",
+   "ket": "السَّيَّارَةُ na'ibul fa'il.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "نُصِرَ الْمُسْلِمُونَ",
+   "arti": "Orang-orang muslim itu telah ditolong.",
+   "ket": "الْمُسْلِمُونَ na'ibul fa'il.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "أُعْطِيَ الْفَقِيرُ طَعَامًا",
+   "arti": "Orang fakir itu diberi makanan.",
+   "ket": "الْفَقِيرُ na'ibul fa'il, طَعَامًا maf'ul bih kedua.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "قُرِئَ الْكِتَابُ فِي الْمَسْجِدِ",
+   "arti": "Buku itu dibaca di masjid.",
+   "ket": "الْكِتَابُ na'ibul fa'il, الْمَسْجِدِ isim majrur.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "ضُرِبَ أَخُوكَ",
+   "arti": "Saudaramu telah dipukul.",
+   "ket": "أَخُوكَ na'ibul fa'il.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "تُغْسَلُ الْمَلَابِسُ",
+   "arti": "Pakaian-pakaian itu sedang dicuci.",
+   "ket": "الْمَلَابِسُ na'ibul fa'il.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Membiarkan na'ibul fa'il nashab",
+   "salah": "كُتِبَ الدَّرْسَ",
+   "benar": "كُتِبَ الدَّرْسُ",
+   "alasan": "Ia menggantikan fa'il, jadi rafa'."
+  },
+  {
+   "judul": "Menganggap setiap يُـ sebagai majhul",
+   "salah": "يُعَلِّمُ dianggap pasif",
+   "benar": "يُعَلِّمُ aktif, يُعَلَّمُ pasif",
+   "alasan": "Lihat harakat huruf sebelum akhir."
+  },
+  {
+   "judul": "Menambahkan pelaku seperti \"oleh\"",
+   "salah": "كُتِبَ الدَّرْسُ مِنْ زَيْدٍ",
+   "benar": "كَتَبَ زَيْدٌ الدَّرْسَ",
+   "alasan": "Dalam bahasa fasih, jika pelaku perlu disebut, gunakan kalimat aktif."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L14-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-madhi"
+   ],
+   "tanya": "Apa majhul dari سَرَقَ (mencuri)?",
+   "pilihan": [
+    {
+     "teks": "سُرِقَ",
+     "alasan": "Dhammah di awal, kasrah sebelum akhir."
+    },
+    {
+     "teks": "سَرِقَ",
+     "alasan": "Huruf pertama harus dhammah."
+    },
+    {
+     "teks": "يُسْرَقُ",
+     "alasan": "Ini majhul mudhari'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Dalam أُعْطِيَ الْفَقِيرُ طَعَامًا, apa kedudukan طَعَامًا?",
+   "pilihan": [
+    {
+     "teks": "Maf'ul bih kedua",
+     "alasan": "Tetap nashab setelah yang pertama naik."
+    },
+    {
+     "teks": "Na'ibul fa'il",
+     "alasan": "Na'ibul fa'ilnya الْفَقِيرُ."
+    },
+    {
+     "teks": "Fa'il",
+     "alasan": "Fi'il majhul tidak punya fa'il yang disebut."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-mudhari"
+   ],
+   "tanya": "Ma'lum atau majhul?",
+   "ar": "ضُرِبَ",
+   "arti": "dipukul",
+   "pilihan": [
+    {
+     "teks": "majhul",
+     "alasan": "Dhammah di awal, kasrah sebelum akhir."
+    },
+    {
+     "teks": "ma'lum",
+     "alasan": "Belum tepat. Dhammah di awal, kasrah sebelum akhir."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-mudhari"
+   ],
+   "tanya": "Ma'lum atau majhul?",
+   "ar": "يُشَاهِدُ",
+   "arti": "menyaksikan",
+   "pilihan": [
+    {
+     "teks": "ma'lum",
+     "alasan": "Ha sebelum akhir berkasrah."
+    },
+    {
+     "teks": "majhul",
+     "alasan": "Belum tepat. Ha sebelum akhir berkasrah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l05",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan الدَّرْسُ dalam kalimat ini?",
+   "ar": "كُتِبَ الدَّرْسُ",
+   "arti": "Pelajaran itu telah ditulis.",
+   "pilihan": [
+    {
+     "teks": "na'ibul fa'il",
+     "alasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: sasaran kedua dari fi'il yang punya dua maf'ul. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l06",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "كُتِبَ الدَّرْسُ",
+   "arti": "Pelajaran itu telah ditulis.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "mudhaf ilaih",
+       "na'ibul fa'il",
+       "maf'ul bih kedua"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "dhammah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran kedua dari fi'il yang punya dua maf'ul",
+       "Menggantikan fa'il setelah fi'il majhul",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'ibul fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menggantikan fa'il setelah fi'il majhul"
+      }
+     ],
+     "penjelasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l07",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "أُعْطِيَ الْفَقِيرُ طَعَامًا",
+   "arti": "Orang fakir itu diberi makanan.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih kedua",
+       "fa'il",
+       "na'ibul fa'il",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "wau",
+       "alif",
+       "ya",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menggantikan fa'il setelah fi'il majhul",
+       "Sasaran kedua dari fi'il yang punya dua maf'ul",
+       "Didahului huruf jar",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'ibul fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menggantikan fa'il setelah fi'il majhul"
+      }
+     ],
+     "penjelasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "khabar",
+       "maf'ul bih kedua",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "fathah",
+       "dhammah",
+       "wau"
+      ],
+      "alasan": [
+       "Didahului huruf jar",
+       "Menerangkan mubtada",
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran kedua dari fi'il yang punya dua maf'ul"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih kedua",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Sasaran kedua dari fi'il yang punya dua maf'ul"
+      }
+     ],
+     "penjelasan": "Maf'ul bih kedua, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l08",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "شَرِبَ الطِّفْلُ اللَّبَنَ",
+   "arti": "Bayi itu telah minum susu.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "fa'il",
+       "na'ibul fa'il",
+       "mubtada",
+       "maf'ul bih kedua"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "dhammah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sasaran kedua dari fi'il yang punya dua maf'ul",
+       "Menggantikan fa'il setelah fi'il majhul",
+       "Pelaku setelah fi'il ma'lum",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah. Kalimat aktif sebagai pembanding."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l09",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Pelajaran itu telah ditulis.\"",
+   "potongan": [
+    "كُتِبَ",
+    "الدَّرْسُ"
+   ],
+   "pengecoh": [
+    "الدَّرْسَ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الدَّرْسُ na'ibul fa'il. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l10",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Beri harakat: \"Pelajaran itu telah ditulis.\"",
+   "jawabanSah": [
+    "كُتِبَ الدَّرْسُ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "كُتِبَ",
+     "isi": "Fi'il madhi majhul, mabni atas fathah."
+    },
+    {
+     "kata": "الدَّرْسُ",
+     "isi": "Na'ibul fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-14"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "رِسَالَةٌ",
+   "pilihan": [
+    {
+     "teks": "surat",
+     "alasan": "رِسَالَةٌ berarti surat."
+    },
+    {
+     "teks": "bayi, anak kecil",
+     "alasan": "Itu arti طِفْلٌ."
+    },
+    {
+     "teks": "dikatakan",
+     "alasan": "Itu arti يُقَالُ."
+    },
+    {
+     "teks": "pakaian",
+     "alasan": "Itu arti مَلَابِسُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-madhi"
+   ],
+   "tanya": "Apa majhul dari بَاعَ (menjual)?",
+   "pilihan": [
+    {
+     "teks": "بِيعَ",
+     "alasan": "Ajwaf berubah menjadi ya seperti قِيلَ."
+    },
+    {
+     "teks": "بُوعَ",
+     "alasan": "Bentuk ini ada dalam sebagian dialek, tetapi yang fasih بِيعَ."
+    },
+    {
+     "teks": "يُبَاعُ",
+     "alasan": "Ini majhul mudhari'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-mudhari"
+   ],
+   "tanya": "Apa majhul dari يَشْرَبُ?",
+   "pilihan": [
+    {
+     "teks": "يُشْرَبُ",
+     "alasan": "Ya berdhammah, ra berfathah."
+    },
+    {
+     "teks": "يَشْرِبُ",
+     "alasan": "Huruf mudhara'ahnya harus dhammah."
+    },
+    {
+     "teks": "شُرِبَ",
+     "alasan": "Ini majhul madhi."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Pasif dari أَكَلَ الْوَلَدُ الْخُبْزَ adalah ...",
+   "pilihan": [
+    {
+     "teks": "أُكِلَ الْخُبْزُ",
+     "alasan": "Fa'il dibuang, maf'ul menjadi rafa'."
+    },
+    {
+     "teks": "أُكِلَ الْخُبْزَ",
+     "alasan": "Na'ibul fa'il harus rafa'."
+    },
+    {
+     "teks": "أُكِلَ الْوَلَدُ",
+     "alasan": "Artinya \"anak itu dimakan\"."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Mana yang benar untuk \"Para muslim itu ditolong\"?",
+   "pilihan": [
+    {
+     "teks": "نُصِرَ الْمُسْلِمُونَ",
+     "alasan": "Rafa' dengan wau."
+    },
+    {
+     "teks": "نُصِرَ الْمُسْلِمِينَ",
+     "alasan": "Ya untuk nashab dan jar."
+    },
+    {
+     "teks": "نُصِرُوا الْمُسْلِمُونَ",
+     "alasan": "Fi'il tetap mufrad."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-mudhari"
+   ],
+   "tanya": "Ma'lum atau majhul?",
+   "ar": "يُضْرَبُ",
+   "arti": "sedang dipukul",
+   "pilihan": [
+    {
+     "teks": "majhul",
+     "alasan": "Dhammah di awal, fathah sebelum akhir."
+    },
+    {
+     "teks": "ma'lum",
+     "alasan": "Belum tepat. Dhammah di awal, fathah sebelum akhir."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-mudhari"
+   ],
+   "tanya": "Ma'lum atau majhul?",
+   "ar": "سَمِعَ",
+   "arti": "telah mendengar",
+   "pilihan": [
+    {
+     "teks": "ma'lum",
+     "alasan": "Huruf pertama berfathah."
+    },
+    {
+     "teks": "majhul",
+     "alasan": "Belum tepat. Huruf pertama berfathah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-mudhari"
+   ],
+   "tanya": "Ma'lum atau majhul?",
+   "ar": "يُعَلِّمُ",
+   "arti": "mengajar",
+   "pilihan": [
+    {
+     "teks": "ma'lum",
+     "alasan": "Ya memang berdhammah pada bab ini, tetapi lam berkasrah."
+    },
+    {
+     "teks": "majhul",
+     "alasan": "Belum tepat. Ya memang berdhammah pada bab ini, tetapi lam berkasrah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-mudhari"
+   ],
+   "tanya": "Ma'lum atau majhul?",
+   "ar": "يُعَلَّمُ",
+   "arti": "diajar",
+   "pilihan": [
+    {
+     "teks": "majhul",
+     "alasan": "Lam sebelum akhir berfathah."
+    },
+    {
+     "teks": "ma'lum",
+     "alasan": "Belum tepat. Lam sebelum akhir berfathah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-mudhari"
+   ],
+   "tanya": "Ma'lum atau majhul?",
+   "ar": "قِيلَ",
+   "arti": "dikatakan",
+   "pilihan": [
+    {
+     "teks": "majhul",
+     "alasan": "Majhul dari قَالَ."
+    },
+    {
+     "teks": "ma'lum",
+     "alasan": "Belum tepat. Majhul dari قَالَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "majhul-mudhari"
+   ],
+   "tanya": "Ma'lum atau majhul?",
+   "ar": "أُكِلَ",
+   "arti": "dimakan",
+   "pilihan": [
+    {
+     "teks": "majhul",
+     "alasan": "Dhammah di awal, kasrah sebelum akhir."
+    },
+    {
+     "teks": "ma'lum",
+     "alasan": "Belum tepat. Dhammah di awal, kasrah sebelum akhir."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan الْبَابُ dalam kalimat ini?",
+   "ar": "يُفْتَحُ الْبَابُ",
+   "arti": "Pintu itu sedang dibuka.",
+   "pilihan": [
+    {
+     "teks": "na'ibul fa'il",
+     "alasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: sasaran kedua dari fi'il yang punya dua maf'ul. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan السَّيَّارَةُ dalam kalimat ini?",
+   "ar": "سُرِقَتِ السَّيَّارَةُ",
+   "arti": "Mobil itu telah dicuri.",
+   "pilihan": [
+    {
+     "teks": "na'ibul fa'il",
+     "alasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: sasaran kedua dari fi'il yang punya dua maf'ul. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan الْمُسْلِمُونَ dalam kalimat ini?",
+   "ar": "نُصِرَ الْمُسْلِمُونَ",
+   "arti": "Orang-orang muslim itu telah ditolong.",
+   "pilihan": [
+    {
+     "teks": "na'ibul fa'il",
+     "alasan": "Na'ibul fa'il, marfu' dengan wau."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan الْفَقِيرُ dalam kalimat ini?",
+   "ar": "أُعْطِيَ الْفَقِيرُ طَعَامًا",
+   "arti": "Orang fakir itu diberi makanan.",
+   "pilihan": [
+    {
+     "teks": "na'ibul fa'il",
+     "alasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: sasaran kedua dari fi'il yang punya dua maf'ul. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan طَعَامًا dalam kalimat ini?",
+   "ar": "أُعْطِيَ الْفَقِيرُ طَعَامًا",
+   "arti": "Orang fakir itu diberi makanan.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua, manshub dengan fathah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan الْكِتَابُ dalam kalimat ini?",
+   "ar": "قُرِئَ الْكِتَابُ فِي الْمَسْجِدِ",
+   "arti": "Buku itu dibaca di masjid.",
+   "pilihan": [
+    {
+     "teks": "na'ibul fa'il",
+     "alasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: sasaran kedua dari fi'il yang punya dua maf'ul. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan أَخُوكَ dalam kalimat ini?",
+   "ar": "ضُرِبَ أَخُوكَ",
+   "arti": "Saudaramu telah dipukul.",
+   "pilihan": [
+    {
+     "teks": "na'ibul fa'il",
+     "alasan": "Na'ibul fa'il, marfu' dengan wau. Dhamir di akhirnya mudhaf ilaih."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: sasaran kedua dari fi'il yang punya dua maf'ul. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k18",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan الْمَلَابِسُ dalam kalimat ini?",
+   "ar": "تُغْسَلُ الْمَلَابِسُ",
+   "arti": "Pakaian-pakaian itu sedang dicuci.",
+   "pilihan": [
+    {
+     "teks": "na'ibul fa'il",
+     "alasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k19",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Apa kedudukan الطِّفْلُ dalam kalimat ini?",
+   "ar": "شَرِبَ الطِّفْلُ اللَّبَنَ",
+   "arti": "Bayi itu telah minum susu.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "na'ibul fa'il",
+     "alasan": "Na'ibul fa'il: menggantikan fa'il setelah fi'il majhul. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: sasaran kedua dari fi'il yang punya dua maf'ul. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k20",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "يُفْتَحُ الْبَابُ",
+   "arti": "Pintu itu sedang dibuka.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "na'ibul fa'il",
+       "mudhaf ilaih",
+       "maf'ul bih kedua"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Sasaran kedua dari fi'il yang punya dua maf'ul",
+       "Menggantikan fa'il setelah fi'il majhul",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sandaran bagi isim sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'ibul fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menggantikan fa'il setelah fi'il majhul"
+      }
+     ],
+     "penjelasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k21",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "سُرِقَتِ السَّيَّارَةُ",
+   "arti": "Mobil itu telah dicuri.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "maf'ul bih kedua",
+       "mudhaf ilaih",
+       "na'ibul fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "ya",
+       "dhammah",
+       "wau"
+      ],
+      "alasan": [
+       "Sasaran kedua dari fi'il yang punya dua maf'ul",
+       "Sandaran bagi isim sebelumnya",
+       "Menggantikan fa'il setelah fi'il majhul",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'ibul fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menggantikan fa'il setelah fi'il majhul"
+      }
+     ],
+     "penjelasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k22",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "نُصِرَ الْمُسْلِمُونَ",
+   "arti": "Orang-orang muslim itu telah ditolong.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar",
+       "na'ibul fa'il",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "wau",
+       "alif"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada",
+       "Menggantikan fa'il setelah fi'il majhul",
+       "Sandaran bagi isim sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'ibul fa'il",
+       "hukum": "rafa'",
+       "tanda": "wau",
+       "alasan": "Menggantikan fa'il setelah fi'il majhul"
+      }
+     ],
+     "penjelasan": "Na'ibul fa'il, marfu' dengan wau."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k23",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "قُرِئَ الْكِتَابُ فِي الْمَسْجِدِ",
+   "arti": "Buku itu dibaca di masjid.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "fa'il",
+       "na'ibul fa'il",
+       "isim majrur",
+       "maf'ul bih kedua"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "ya",
+       "alif"
+      ],
+      "alasan": [
+       "Didahului huruf jar",
+       "Pelaku setelah fi'il ma'lum",
+       "Sasaran kedua dari fi'il yang punya dua maf'ul",
+       "Menggantikan fa'il setelah fi'il majhul"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'ibul fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menggantikan fa'il setelah fi'il majhul"
+      }
+     ],
+     "penjelasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k24",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "ضُرِبَ أَخُوكَ",
+   "arti": "Saudaramu telah dipukul.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "na'ibul fa'il",
+       "mubtada",
+       "maf'ul bih",
+       "maf'ul bih kedua"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "wau",
+       "fathah",
+       "ya"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sasaran perbuatan",
+       "Sasaran kedua dari fi'il yang punya dua maf'ul",
+       "Menggantikan fa'il setelah fi'il majhul"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'ibul fa'il",
+       "hukum": "rafa'",
+       "tanda": "wau",
+       "alasan": "Menggantikan fa'il setelah fi'il majhul"
+      }
+     ],
+     "penjelasan": "Na'ibul fa'il, marfu' dengan wau. Dhamir di akhirnya mudhaf ilaih."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k25",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "تُغْسَلُ الْمَلَابِسُ",
+   "arti": "Pakaian-pakaian itu sedang dicuci.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "na'ibul fa'il",
+       "mudhaf ilaih",
+       "maf'ul bih",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "fathah",
+       "dhammah",
+       "alif"
+      ],
+      "alasan": [
+       "Didahului huruf jar",
+       "Sandaran bagi isim sebelumnya",
+       "Menggantikan fa'il setelah fi'il majhul",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'ibul fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menggantikan fa'il setelah fi'il majhul"
+      }
+     ],
+     "penjelasan": "Na'ibul fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k26",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-14"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "سُرِقَ",
+     "kanan": "telah dicuri",
+     "alasan": "Dibaca suriqa."
+    },
+    {
+     "kiri": "خُبْزٌ",
+     "kanan": "roti",
+     "alasan": "Dibaca khubzun."
+    },
+    {
+     "kiri": "رِسَالَةٌ",
+     "kanan": "surat",
+     "alasan": "Dibaca risaalatun."
+    },
+    {
+     "kiri": "طَعَامٌ",
+     "kanan": "makanan",
+     "alasan": "Dibaca tha'aamun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k27",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-14"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "لَبَنٌ",
+     "kanan": "susu",
+     "alasan": "Dibaca labanun."
+    },
+    {
+     "kiri": "مَلَابِسُ",
+     "kanan": "pakaian",
+     "alasan": "Dibaca malaabisu."
+    },
+    {
+     "kiri": "طِفْلٌ",
+     "kanan": "bayi, anak kecil",
+     "alasan": "Dibaca thiflun."
+    },
+    {
+     "kiri": "يُقَالُ",
+     "kanan": "dikatakan",
+     "alasan": "Dibaca yuqaalu."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k28",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Mobil itu telah dicuri.\"",
+   "potongan": [
+    "سُرِقَتِ",
+    "السَّيَّارَةُ"
+   ],
+   "pengecoh": [
+    "السَّيَّارَةَ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "السَّيَّارَةُ na'ibul fa'il. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k29",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Orang-orang muslim itu telah ditolong.\"",
+   "potongan": [
+    "نُصِرَ",
+    "الْمُسْلِمُونَ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "الْمُسْلِمُونَ na'ibul fa'il. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k30",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Bayi itu telah minum susu.\"",
+   "potongan": [
+    "شَرِبَ",
+    "الطِّفْلُ",
+    "اللَّبَنَ"
+   ],
+   "pengecoh": [
+    "اللَّبَنُ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الطِّفْلُ fa'il, اللَّبَنَ maf'ul bih. Kalimat aktif sebagai pembanding.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k31",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Beri harakat: \"Pintu itu sedang dibuka.\"",
+   "jawabanSah": [
+    "يُفْتَحُ الْبَابُ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "يُفْتَحُ",
+     "isi": "Fi'il mudhari' majhul, marfu' dengan dhammah."
+    },
+    {
+     "kata": "الْبَابُ",
+     "isi": "Na'ibul fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k32",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Beri harakat: \"Orang-orang muslim itu telah ditolong.\"",
+   "jawabanSah": [
+    "نُصِرَ الْمُسْلِمُونَ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "نُصِرَ",
+     "isi": "Fi'il madhi majhul, mabni atas fathah."
+    },
+    {
+     "kata": "الْمُسْلِمُونَ",
+     "isi": "Na'ibul fa'il, marfu' dengan wau."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k33",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "naib"
+   ],
+   "tanya": "Beri harakat: \"Buku itu dibaca di masjid.\"",
+   "jawabanSah": [
+    "قُرِئَ الْكِتَابُ فِي الْمَسْجِدِ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "قُرِئَ",
+     "isi": "Fi'il madhi majhul, mabni atas fathah."
+    },
+    {
+     "kata": "الْكِتَابُ",
+     "isi": "Na'ibul fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "فِي",
+     "isi": "Huruf jar, mabni."
+    },
+    {
+     "kata": "الْمَسْجِدِ",
+     "isi": "Isim majrur, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k34",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-14"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "سُرِقَ",
+   "pilihan": [
+    {
+     "teks": "telah dicuri",
+     "alasan": "سُرِقَ berarti telah dicuri."
+    },
+    {
+     "teks": "pakaian",
+     "alasan": "Itu arti مَلَابِسُ."
+    },
+    {
+     "teks": "bayi, anak kecil",
+     "alasan": "Itu arti طِفْلٌ."
+    },
+    {
+     "teks": "dikatakan",
+     "alasan": "Itu arti يُقَالُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L14-k35",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-14"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "خُبْزٌ",
+   "pilihan": [
+    {
+     "teks": "roti",
+     "alasan": "خُبْزٌ berarti roti."
+    },
+    {
+     "teks": "susu",
+     "alasan": "Itu arti لَبَنٌ."
+    },
+    {
+     "teks": "pakaian",
+     "alasan": "Itu arti مَلَابِسُ."
+    },
+    {
+     "teks": "bayi, anak kecil",
+     "alasan": "Itu arti طِفْلٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Madhi majhul**: u di awal, i sebelum akhir",
+    "كُتِبَ"
+   ],
+   [
+    "**Mudhari' majhul**: u di awal, a sebelum akhir",
+    "يُكْتَبُ"
+   ],
+   [
+    "**Ajwaf**: menjadi ya atau alif",
+    "قِيلَ"
+   ],
+   [
+    "**Na'ibul fa'il**: rafa'",
+    "الدَّرْسُ"
+   ],
+   [
+    "**Maf'ul kedua**: tetap nashab",
+    "طَعَامًا"
+   ]
+  ]
+ }
+}

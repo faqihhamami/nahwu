@@ -1,0 +1,1974 @@
+{
+ "id": 5,
+ "jenjang": "dasar",
+ "judul": "Jumlah ismiyah: mubtada dan khabar",
+ "prasyarat": [
+  2,
+  3,
+  4
+ ],
+ "tujuan": [
+  "Menemukan mubtada dan khabar.",
+  "Memberi harakat akhir keduanya dengan benar.",
+  "Menyesuaikan khabar dengan mubtadanya."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab mubtada dan khabar"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab ibtida'"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Mubtada dan khabar",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[jumlah ismiyah]] adalah kalimat yang diawali isim. Bagiannya dua: [[mubtada]] (yang diterangkan) dan [[khabar]] (yang menerangkan)."
+    },
+    {
+     "t": "matan",
+     "ar": "الطَّالِبُ مُجْتَهِدٌ",
+     "ket": "Siswa itu rajin. الطَّالِبُ mubtada, مُجْتَهِدٌ khabar."
+    },
+    {
+     "t": "p",
+     "isi": "Keduanya berhukum [[rafa']]. Untuk isim mufrad, tandanya **dhammah**. Karena itu akhirnya berbunyi u atau un."
+    },
+    {
+     "t": "catatan",
+     "isi": "Bahasa Arab tidak memerlukan kata \"adalah\". Dua isim yang dirangkai sudah menjadi kalimat."
+    },
+    {
+     "t": "p",
+     "isi": "Mubtada umumnya sudah tertentu ([[ma'rifah]]), sedangkan khabar umumnya belum tertentu ([[nakirah]])."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Khabar mengikuti mubtada",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Khabar berupa kata sifat mengikuti mubtada dalam **jenis** dan **jumlah**."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Mubtada",
+      "Khabar",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "الطَّالِبُ",
+       "مُجْتَهِدٌ",
+       "Siswa itu rajin"
+      ],
+      [
+       "الطَّالِبَةُ",
+       "مُجْتَهِدَةٌ",
+       "Siswi itu rajin"
+      ],
+      [
+       "الطَّالِبَانِ",
+       "مُجْتَهِدَانِ",
+       "Dua siswa itu rajin"
+      ],
+      [
+       "الْمُسْلِمُونَ",
+       "مُجْتَهِدُونَ",
+       "Orang-orang muslim itu rajin"
+      ],
+      [
+       "الْكُتُبُ",
+       "جَدِيدَةٌ",
+       "Buku-buku itu baru"
+      ]
+     ]
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Mubtada berupa dhamir atau isyarah",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Dhamir dan isim isyarah juga bisa menjadi mubtada. Harakat akhirnya tidak berubah karena [[mabni]], tetapi kedudukannya tetap rafa'."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Kalimat",
+      "Mubtada",
+      "Khabar"
+     ],
+     "baris": [
+      [
+       "هُوَ مُعَلِّمٌ",
+       "هُوَ",
+       "مُعَلِّمٌ"
+      ],
+      [
+       "هَذَا بَيْتٌ",
+       "هَذَا",
+       "بَيْتٌ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Setelah kata tunjuk, perhatikan alif lam. هَذَا بَيْتٌ = \"Ini rumah\" (kalimat). هَذَا الْبَيْتُ = \"rumah ini\" (belum kalimat)."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "الْبَيْتُ كَبِيرٌ",
+   "arti": "Rumah itu besar.",
+   "ket": "الْبَيْتُ mubtada, كَبِيرٌ khabar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "زَيْدٌ طَالِبٌ",
+   "arti": "Zaid seorang siswa.",
+   "ket": "زَيْدٌ mubtada, طَالِبٌ khabar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْمُعَلِّمُ حَاضِرٌ",
+   "arti": "Guru itu hadir.",
+   "ket": "الْمُعَلِّمُ mubtada, حَاضِرٌ khabar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الشَّمْسُ طَالِعَةٌ",
+   "arti": "Matahari itu terbit.",
+   "ket": "الشَّمْسُ mubtada, طَالِعَةٌ khabar. شَمْسٌ muannats, jadi khabarnya muannats.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْمَدْرَسَةُ جَدِيدَةٌ",
+   "arti": "Sekolah itu baru.",
+   "ket": "الْمَدْرَسَةُ mubtada, جَدِيدَةٌ khabar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْكُتُبُ مُفِيدَةٌ",
+   "arti": "Buku-buku itu bermanfaat.",
+   "ket": "الْكُتُبُ mubtada, مُفِيدَةٌ khabar. Jamak benda mati, khabarnya muannats mufrad.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "هُوَ طَبِيبٌ",
+   "arti": "Dia seorang dokter.",
+   "ket": "هُوَ mubtada, طَبِيبٌ khabar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "هَذَا كِتَابٌ",
+   "arti": "Ini buku.",
+   "ket": "هَذَا mubtada, كِتَابٌ khabar.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Memberi alif lam pada khabar",
+   "salah": "الْبَيْتُ الْكَبِيرُ untuk \"rumah itu besar\"",
+   "benar": "الْبَيْتُ كَبِيرٌ",
+   "alasan": "Dengan alif lam di keduanya, artinya menjadi \"rumah yang besar itu\" dan belum menjadi kalimat."
+  },
+  {
+   "judul": "Khabar tidak mengikuti jenis mubtada",
+   "salah": "الْمَدْرَسَةُ جَدِيدٌ",
+   "benar": "الْمَدْرَسَةُ جَدِيدَةٌ",
+   "alasan": "Mubtadanya muannats."
+  },
+  {
+   "judul": "Menambahkan kata \"adalah\"",
+   "salah": "mencari padanan \"adalah\"",
+   "benar": "الْعِلْمُ نُورٌ (Ilmu adalah cahaya)",
+   "alasan": "Hubungan mubtada dan khabar sudah menunjukkan makna \"adalah\"."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L05-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Apa hukum i'rab mubtada dan khabar?",
+   "pilihan": [
+    {
+     "teks": "Keduanya rafa'",
+     "alasan": "Keduanya bagian pokok jumlah ismiyah."
+    },
+    {
+     "teks": "Mubtada rafa', khabar nashab",
+     "alasan": "Khabar baru nashab jika didahului kana, dibahas di level 13."
+    },
+    {
+     "teks": "Keduanya jar",
+     "alasan": "Jar terjadi karena huruf jar atau idhafah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Dalam هِيَ طَالِبَةٌ, mana mubtadanya?",
+   "pilihan": [
+    {
+     "teks": "هِيَ",
+     "alasan": "Dhamir yang diterangkan."
+    },
+    {
+     "teks": "طَالِبَةٌ",
+     "alasan": "Ini khabarnya."
+    },
+    {
+     "teks": "Tidak ada",
+     "alasan": "Dhamir boleh menjadi mubtada."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Apa kedudukan الْبَيْتُ dalam kalimat ini?",
+   "ar": "الْبَيْتُ كَبِيرٌ",
+   "arti": "Rumah itu besar.",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l04",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "الْبَيْتُ كَبِيرٌ",
+   "arti": "Rumah itu besar.",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "kasrah",
+       "fathah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menerangkan mubtada"
+      }
+     ],
+     "penjelasan": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l05",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "الْمَدْرَسَةُ جَدِيدَةٌ",
+   "arti": "Sekolah itu baru.",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menerangkan mubtada"
+      }
+     ],
+     "penjelasan": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l06",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "نَحْنُ طُلَّابٌ",
+   "arti": "Kami para siswa.",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "mabni atas fathah",
+       "dhammah",
+       "mabni atas dhammah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "mabni atas dhammah",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, mabni atas dhammah, menempati kedudukan rafa'."
+    },
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menerangkan mubtada"
+      }
+     ],
+     "penjelasan": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l07",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Rumah itu besar.\"",
+   "potongan": [
+    "الْبَيْتُ",
+    "كَبِيرٌ"
+   ],
+   "pengecoh": [
+    "كَبِيرٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْبَيْتُ mubtada, كَبِيرٌ khabar. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l08",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Beri harakat: \"Rumah itu besar.\"",
+   "jawabanSah": [
+    "الْبَيْتُ كَبِيرٌ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "الْبَيْتُ",
+     "isi": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "kata": "كَبِيرٌ",
+     "isi": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-05"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مُفِيدٌ",
+   "pilihan": [
+    {
+     "teks": "bermanfaat",
+     "alasan": "مُفِيدٌ berarti bermanfaat."
+    },
+    {
+     "teks": "cahaya",
+     "alasan": "Itu arti نُورٌ."
+    },
+    {
+     "teks": "para siswa",
+     "alasan": "Itu arti طُلَّابٌ."
+    },
+    {
+     "teks": "baru",
+     "alasan": "Itu arti جَدِيدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-05"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "طَبِيبٌ",
+   "pilihan": [
+    {
+     "teks": "dokter",
+     "alasan": "طَبِيبٌ berarti dokter."
+    },
+    {
+     "teks": "bermanfaat",
+     "alasan": "Itu arti مُفِيدٌ."
+    },
+    {
+     "teks": "baru",
+     "alasan": "Itu arti جَدِيدٌ."
+    },
+    {
+     "teks": "terbit",
+     "alasan": "Itu arti طَالِعَةٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-05"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "طُلَّابٌ",
+   "pilihan": [
+    {
+     "teks": "para siswa",
+     "alasan": "طُلَّابٌ berarti para siswa."
+    },
+    {
+     "teks": "dokter",
+     "alasan": "Itu arti طَبِيبٌ."
+    },
+    {
+     "teks": "cahaya",
+     "alasan": "Itu arti نُورٌ."
+    },
+    {
+     "teks": "bermanfaat",
+     "alasan": "Itu arti مُفِيدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Mana kalimat yang benar untuk \"Rumah itu besar\"?",
+   "pilihan": [
+    {
+     "teks": "الْبَيْتُ كَبِيرٌ",
+     "alasan": "Mubtada beralif lam, khabar bertanwin, keduanya berdhammah."
+    },
+    {
+     "teks": "الْبَيْتَ كَبِيرٌ",
+     "alasan": "Mubtada harus berdhammah."
+    },
+    {
+     "teks": "الْبَيْتُ كَبِيرٍ",
+     "alasan": "Khabar harus berdhammah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Mengapa مُجْتَهِدٌ pada الطَّالِبُ مُجْتَهِدٌ tidak beralif lam?",
+   "pilihan": [
+    {
+     "teks": "Karena khabar umumnya nakirah",
+     "alasan": "Jika beralif lam, maknanya bisa berubah menjadi \"siswa yang rajin itu\"."
+    },
+    {
+     "teks": "Karena kata sifat tidak boleh beralif lam",
+     "alasan": "Kata sifat boleh beralif lam saat menjadi na'at."
+    },
+    {
+     "teks": "Karena ia fi'il",
+     "alasan": "مُجْتَهِدٌ adalah isim."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Lengkapi: السَّيَّارَةُ ... (Mobil itu cepat)",
+   "pilihan": [
+    {
+     "teks": "سَرِيعَةٌ",
+     "alasan": "Mubtadanya muannats, jadi khabarnya muannats."
+    },
+    {
+     "teks": "سَرِيعٌ",
+     "alasan": "Ini untuk mubtada mudzakkar."
+    },
+    {
+     "teks": "سَرِيعَةٍ",
+     "alasan": "Khabar harus rafa'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Lengkapi: الْمُعَلِّمُونَ ... (Para guru itu hadir)",
+   "pilihan": [
+    {
+     "teks": "حَاضِرُونَ",
+     "alasan": "Mubtadanya jamak mudzakkar, khabarnya ikut."
+    },
+    {
+     "teks": "حَاضِرٌ",
+     "alasan": "Ini untuk satu orang."
+    },
+    {
+     "teks": "حَاضِرَةٌ",
+     "alasan": "Ini untuk satu perempuan atau jamak benda mati."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Manakah yang sudah menjadi kalimat lengkap?",
+   "pilihan": [
+    {
+     "teks": "هَذَا قَلَمٌ",
+     "alasan": "Artinya \"Ini pena\". Ada mubtada dan khabar."
+    },
+    {
+     "teks": "هَذَا الْقَلَمُ",
+     "alasan": "Biasanya berarti \"pena ini\", masih menunggu khabar."
+    },
+    {
+     "teks": "قَلَمُ زَيْدٍ",
+     "alasan": "Ini \"pena Zaid\", belum ada khabar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Apa kedudukan كَبِيرٌ dalam kalimat ini?",
+   "ar": "الْبَيْتُ كَبِيرٌ",
+   "arti": "Rumah itu besar.",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Apa kedudukan زَيْدٌ dalam kalimat ini?",
+   "ar": "زَيْدٌ طَالِبٌ",
+   "arti": "Zaid seorang siswa.",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Apa kedudukan طَالِبٌ dalam kalimat ini?",
+   "ar": "زَيْدٌ طَالِبٌ",
+   "arti": "Zaid seorang siswa.",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Apa kedudukan الْمُعَلِّمُ dalam kalimat ini?",
+   "ar": "الْمُعَلِّمُ حَاضِرٌ",
+   "arti": "Guru itu hadir.",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Apa kedudukan حَاضِرٌ dalam kalimat ini?",
+   "ar": "الْمُعَلِّمُ حَاضِرٌ",
+   "arti": "Guru itu hadir.",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Apa kedudukan الشَّمْسُ dalam kalimat ini?",
+   "ar": "الشَّمْسُ طَالِعَةٌ",
+   "arti": "Matahari itu terbit.",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Apa kedudukan طَالِعَةٌ dalam kalimat ini?",
+   "ar": "الشَّمْسُ طَالِعَةٌ",
+   "arti": "Matahari itu terbit.",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Apa kedudukan الْمَدْرَسَةُ dalam kalimat ini?",
+   "ar": "الْمَدْرَسَةُ جَدِيدَةٌ",
+   "arti": "Sekolah itu baru.",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Apa kedudukan جَدِيدَةٌ dalam kalimat ini?",
+   "ar": "الْمَدْرَسَةُ جَدِيدَةٌ",
+   "arti": "Sekolah itu baru.",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Apa kedudukan الْكُتُبُ dalam kalimat ini?",
+   "ar": "الْكُتُبُ مُفِيدَةٌ",
+   "arti": "Buku-buku itu bermanfaat.",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Apa kedudukan مُفِيدَةٌ dalam kalimat ini?",
+   "ar": "الْكُتُبُ مُفِيدَةٌ",
+   "arti": "Buku-buku itu bermanfaat.",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Apa kedudukan هُوَ dalam kalimat ini?",
+   "ar": "هُوَ طَبِيبٌ",
+   "arti": "Dia seorang dokter.",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, mabni atas fathah, menempati kedudukan rafa'."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k18",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Apa kedudukan طَبِيبٌ dalam kalimat ini?",
+   "ar": "هُوَ طَبِيبٌ",
+   "arti": "Dia seorang dokter.",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k19",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Apa kedudukan هَذَا dalam kalimat ini?",
+   "ar": "هَذَا كِتَابٌ",
+   "arti": "Ini buku.",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, mabni atas sukun, menempati kedudukan rafa'."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k20",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Apa kedudukan كِتَابٌ dalam kalimat ini?",
+   "ar": "هَذَا كِتَابٌ",
+   "arti": "Ini buku.",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k21",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Apa kedudukan نَحْنُ dalam kalimat ini?",
+   "ar": "نَحْنُ طُلَّابٌ",
+   "arti": "Kami para siswa.",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, mabni atas dhammah, menempati kedudukan rafa'."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k22",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Apa kedudukan طُلَّابٌ dalam kalimat ini?",
+   "ar": "نَحْنُ طُلَّابٌ",
+   "arti": "Kami para siswa.",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k23",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "زَيْدٌ طَالِبٌ",
+   "arti": "Zaid seorang siswa.",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "kasrah",
+       "fathah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menerangkan mubtada"
+      }
+     ],
+     "penjelasan": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k24",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "الْمُعَلِّمُ حَاضِرٌ",
+   "arti": "Guru itu hadir.",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menerangkan mubtada"
+      }
+     ],
+     "penjelasan": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k25",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "الشَّمْسُ طَالِعَةٌ",
+   "arti": "Matahari itu terbit.",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, marfu' dengan dhammah. شَمْسٌ muannats, jadi khabarnya muannats."
+    },
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menerangkan mubtada"
+      }
+     ],
+     "penjelasan": "Khabar, marfu' dengan dhammah. شَمْسٌ muannats, jadi khabarnya muannats."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k26",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "الْكُتُبُ مُفِيدَةٌ",
+   "arti": "Buku-buku itu bermanfaat.",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, marfu' dengan dhammah. Jamak benda mati, khabarnya muannats mufrad."
+    },
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menerangkan mubtada"
+      }
+     ],
+     "penjelasan": "Khabar, marfu' dengan dhammah. Jamak benda mati, khabarnya muannats mufrad."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k27",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "هُوَ طَبِيبٌ",
+   "arti": "Dia seorang dokter.",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "mabni atas sukun",
+       "mabni atas fathah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "mabni atas fathah",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, mabni atas fathah, menempati kedudukan rafa'."
+    },
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menerangkan mubtada"
+      }
+     ],
+     "penjelasan": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k28",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "هَذَا كِتَابٌ",
+   "arti": "Ini buku.",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "mabni atas sukun",
+       "dhammah",
+       "mabni atas fathah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "mabni atas sukun",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, mabni atas sukun, menempati kedudukan rafa'."
+    },
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menerangkan mubtada"
+      }
+     ],
+     "penjelasan": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k29",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-05"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "جَدِيدٌ",
+     "kanan": "baru",
+     "alasan": "Dibaca jadiidun."
+    },
+    {
+     "kiri": "سَرِيعٌ",
+     "kanan": "cepat",
+     "alasan": "Dibaca sarii'un."
+    },
+    {
+     "kiri": "مُفِيدٌ",
+     "kanan": "bermanfaat",
+     "alasan": "Dibaca mufiidun."
+    },
+    {
+     "kiri": "طَبِيبٌ",
+     "kanan": "dokter",
+     "alasan": "Dibaca thabiibun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k30",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Zaid seorang siswa.\"",
+   "potongan": [
+    "زَيْدٌ",
+    "طَالِبٌ"
+   ],
+   "pengecoh": [
+    "طَالِبٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "زَيْدٌ mubtada, طَالِبٌ khabar. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k31",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Matahari itu terbit.\"",
+   "potongan": [
+    "الشَّمْسُ",
+    "طَالِعَةٌ"
+   ],
+   "pengecoh": [
+    "طَالِعَةٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الشَّمْسُ mubtada, طَالِعَةٌ khabar. شَمْسٌ muannats, jadi khabarnya muannats.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k32",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Sekolah itu baru.\"",
+   "potongan": [
+    "الْمَدْرَسَةُ",
+    "جَدِيدَةٌ"
+   ],
+   "pengecoh": [
+    "جَدِيدَةٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْمَدْرَسَةُ mubtada, جَدِيدَةٌ khabar. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k33",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Ini buku.\"",
+   "potongan": [
+    "هَذَا",
+    "كِتَابٌ"
+   ],
+   "pengecoh": [
+    "كِتَابٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "هَذَا mubtada, كِتَابٌ khabar. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k34",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "mubtada-khabar"
+   ],
+   "tanya": "Beri harakat: \"Guru itu hadir.\"",
+   "jawabanSah": [
+    "الْمُعَلِّمُ حَاضِرٌ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "الْمُعَلِّمُ",
+     "isi": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "kata": "حَاضِرٌ",
+     "isi": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k35",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "cocok"
+   ],
+   "tanya": "Beri harakat: \"Sekolah itu baru.\"",
+   "jawabanSah": [
+    "الْمَدْرَسَةُ جَدِيدَةٌ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "الْمَدْرَسَةُ",
+     "isi": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "kata": "جَدِيدَةٌ",
+     "isi": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k36",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "mubtada-dhamir"
+   ],
+   "tanya": "Beri harakat: \"Ini buku.\"",
+   "jawabanSah": [
+    "هَذَا كِتَابٌ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "هَذَا",
+     "isi": "Mubtada, mabni atas sukun, menempati kedudukan rafa'."
+    },
+    {
+     "kata": "كِتَابٌ",
+     "isi": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k37",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-05"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "جَدِيدٌ",
+   "pilihan": [
+    {
+     "teks": "baru",
+     "alasan": "جَدِيدٌ berarti baru."
+    },
+    {
+     "teks": "dokter",
+     "alasan": "Itu arti طَبِيبٌ."
+    },
+    {
+     "teks": "cepat",
+     "alasan": "Itu arti سَرِيعٌ."
+    },
+    {
+     "teks": "cahaya",
+     "alasan": "Itu arti نُورٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L05-k38",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-05"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "سَرِيعٌ",
+   "pilihan": [
+    {
+     "teks": "cepat",
+     "alasan": "سَرِيعٌ berarti cepat."
+    },
+    {
+     "teks": "baru",
+     "alasan": "Itu arti جَدِيدٌ."
+    },
+    {
+     "teks": "bermanfaat",
+     "alasan": "Itu arti مُفِيدٌ."
+    },
+    {
+     "teks": "dokter",
+     "alasan": "Itu arti طَبِيبٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Mubtada**: yang diterangkan, rafa'",
+    "الطَّالِبُ"
+   ],
+   [
+    "**Khabar**: yang menerangkan, rafa'",
+    "مُجْتَهِدٌ"
+   ],
+   [
+    "**Tanda asli rafa'**: dhammah",
+    "كَبِيرٌ"
+   ],
+   [
+    "**Khabar ikut**: jenis dan jumlah",
+    "جَدِيدَةٌ"
+   ],
+   [
+    "**Dhamir**: mabni, tetap mubtada",
+    "هُوَ"
+   ]
+  ]
+ }
+}

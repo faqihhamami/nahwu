@@ -1,0 +1,1948 @@
+{
+ "id": 1,
+ "jenjang": "dasar",
+ "judul": "Harakat, sukun, tasydid, tanwin",
+ "prasyarat": [],
+ "prasyaratCatatan": "Anda cukup mengenal nama dan bentuk huruf hijaiyah satu per satu.",
+ "tujuan": [
+  "Membaca kata berharakat, termasuk huruf sambung.",
+  "Membedakan bunyi pendek, panjang, mati, dan ganda.",
+  "Membaca tanwin dan berhenti di akhir kata dengan benar.",
+  "Membedakan alif lam yang dibaca jelas dan yang melebur.",
+  "Mengenali hamzah washal dan hamzah qatha'."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "pembahasan tanda isim (tanwin dan alif lam), sebagai pengantar level 2"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "pasal hamzah washal"
+  },
+  {
+   "kitab": "Catatan",
+   "bab": "Harakat, mad, dan tasydid adalah dasar baca-tulis Arab, bukan bab tersendiri dalam kitab nahwu dasar."
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Mengapa harakat penting?",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Huruf Arab pada dasarnya hanya menulis konsonan. Bunyi a, i, u ditunjukkan oleh tanda kecil di atas atau di bawah huruf, yang disebut [[harakat]]."
+    },
+    {
+     "t": "p",
+     "isi": "Lihat tiga huruf yang sama ini: علم. Bacaan dan artinya berubah mengikuti tandanya."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Tulisan",
+      "Dibaca",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "عَلِمَ",
+       "'alima",
+       "dia telah mengetahui"
+      ],
+      [
+       "عَلَّمَ",
+       "'allama",
+       "dia telah mengajarkan"
+      ],
+      [
+       "عِلْمٌ",
+       "'ilmun",
+       "ilmu"
+      ],
+      [
+       "عَلَمٌ",
+       "'alamun",
+       "bendera"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "[[shorof]] mempelajari harakat dan perubahan bentuk **di dalam** kata. [[nahwu]] mempelajari **akhir** kata dan susunannya dalam kalimat. Keduanya dimulai dari membaca tanda dengan tepat."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Bentuk huruf saat disambung",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Tulisan Arab dibaca dari **kanan ke kiri**. Kebanyakan huruf menyambung ke huruf sesudahnya, sehingga bentuknya berubah sesuai letaknya."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Huruf",
+      "Di awal",
+      "Di tengah",
+      "Di akhir"
+     ],
+     "baris": [
+      [
+       "ب",
+       "بـ",
+       "ـبـ",
+       "ـب"
+      ],
+      [
+       "ع",
+       "عـ",
+       "ـعـ",
+       "ـع"
+      ],
+      [
+       "ك",
+       "كـ",
+       "ـكـ",
+       "ـك"
+      ],
+      [
+       "ه",
+       "هـ",
+       "ـهـ",
+       "ـه"
+      ],
+      [
+       "ي",
+       "يـ",
+       "ـيـ",
+       "ـي"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Enam huruf ini **tidak menyambung ke huruf sesudahnya**: ا د ذ ر ز و. Karena itu satu kata bisa tampak terpotong, misalnya دَرَسَ (dia telah belajar)."
+    },
+    {
+     "t": "catatan",
+     "isi": "Cara mengenali huruf yang mirip: lihat jumlah dan letak titiknya. Contohnya ب (satu titik di bawah), ت (dua di atas), ث (tiga di atas), ن (satu di atas), ي (dua di bawah)."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Harakat: fathah, kasrah, dhammah",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Ada tiga harakat pendek. Panjang bunyinya satu ketukan."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Tanda",
+      "Nama",
+      "Bunyi",
+      "Letak"
+     ],
+     "baris": [
+      [
+       "بَ",
+       "[[fathah]]",
+       "ba",
+       "garis di atas"
+      ],
+      [
+       "بِ",
+       "[[kasrah]]",
+       "bi",
+       "garis di bawah"
+      ],
+      [
+       "بُ",
+       "[[dhammah]]",
+       "bu",
+       "wau kecil di atas"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Coba sendiri. Pilih tanda, lalu ganti hurufnya."
+    },
+    {
+     "t": "papan",
+     "tanda": [
+      "fathah",
+      "kasrah",
+      "dhammah"
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Sekarang gabungkan: كَ + تَ + بَ menjadi كَتَبَ, dibaca **kataba**, artinya \"dia telah menulis\"."
+    },
+    {
+     "t": "catatan",
+     "isi": "Cara baca Latin hanya alat bantu. Di sini ع ditulis dengan tanda petik ('), sedangkan ح dan ه sama-sama ditulis h. Bunyi aslinya berbeda, jadi dengarkan contohnya dari guru."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Sukun: huruf mati",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[sukun]] menandai huruf yang tidak diikuti bunyi a, i, atau u. Bentuknya bulatan kecil di atas huruf."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Tulisan",
+      "Dibaca",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "مِنْ",
+       "min",
+       "dari"
+      ],
+      [
+       "قُلْ",
+       "qul",
+       "katakanlah"
+      ],
+      [
+       "عِلْمٌ",
+       "'ilmun",
+       "ilmu"
+      ]
+     ]
+    },
+    {
+     "t": "papan",
+     "tanda": [
+      "sukun",
+      "fathah"
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Huruf bersukun selalu dibaca menempel pada huruf berharakat sebelumnya. Karena itu kata Arab tidak pernah dimulai dengan bunyi huruf mati."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Bacaan panjang (mad) dan lin",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[mad]] adalah bunyi panjang dua ketukan. Tandanya adalah huruf yang cocok dengan harakat sebelumnya. Di aplikasi ini bunyi panjang ditulis aa, ii, uu."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Susunan",
+      "Contoh",
+      "Dibaca dan arti"
+     ],
+     "baris": [
+      [
+       "fathah + ا",
+       "قَالَ",
+       "**qaala**, dia telah berkata"
+      ],
+      [
+       "kasrah + ي",
+       "قِيلَ",
+       "**qiila**, dikatakan"
+      ],
+      [
+       "dhammah + و",
+       "يَقُولُ",
+       "**yaquulu**, dia berkata"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Huruf mad ditulis tanpa tanda. Sebagian kitab memberinya sukun, misalnya يَقُوْلُ. Keduanya benar dan dibaca sama."
+    },
+    {
+     "t": "p",
+     "isi": "Jika و atau ي **bersukun setelah fathah**, bunyinya menjadi au atau ai. Ini disebut [[lin]]."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Tulisan",
+      "Dibaca",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "يَوْمٌ",
+       "yaumun",
+       "hari"
+      ],
+      [
+       "بَيْتٌ",
+       "baitun",
+       "rumah"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Di akhir kata, bunyi aa kadang ditulis dengan ى tanpa titik, misalnya إِلَى, dibaca **ilaa**, artinya \"ke\". Huruf ini disebut [[alif maqshurah]]."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Tasydid: huruf ganda",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[tasydid]] (disebut juga syaddah) berarti ada **dua huruf yang sama**: yang pertama bersukun, yang kedua berharakat."
+    },
+    {
+     "t": "matan",
+     "ar": "رَبٌّ",
+     "ket": "rab + bun, dibaca rabbun, artinya Tuhan atau pemilik"
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Tanpa tasydid",
+      "Dengan tasydid"
+     ],
+     "baris": [
+      [
+       "دَرَسَ, darasa, dia telah belajar",
+       "دَرَّسَ, darrasa, dia telah mengajar"
+      ]
+     ]
+    },
+    {
+     "t": "papan",
+     "tanda": [
+      "tasydid",
+      "fathah"
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Pada huruf bertasydid, kasrah boleh ditulis di bawah huruf atau tepat di bawah tanda tasydid. Contohnya مُعَلِّمٌ, dibaca **mu'allimun**. Jika tandanya berada di bawah tasydid, itu kasrah, bukan fathah."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Tanwin: bunyi n di akhir kata benda",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[tanwin]] adalah bunyi **n** di akhir kata benda. Tandanya harakat yang ditulis rangkap."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Tanda",
+      "Contoh",
+      "Dibaca"
+     ],
+     "baris": [
+      [
+       "ـٌ dhammatain",
+       "كِتَابٌ",
+       "kitaabun"
+      ],
+      [
+       "ـً fathatain",
+       "كِتَابًا",
+       "kitaaban"
+      ],
+      [
+       "ـٍ kasratain",
+       "كِتَابٍ",
+       "kitaabin"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Ketiganya berarti \"sebuah buku\". Yang berubah adalah kedudukannya dalam kalimat. Inilah yang dipelajari nahwu mulai level 5."
+    },
+    {
+     "t": "p",
+     "isi": "Fathatain biasanya diikuti alif tambahan, seperti كِتَابًا. Alif itu tidak ditambahkan setelah ة, seperti مَدْرَسَةً."
+    },
+    {
+     "t": "catatan",
+     "isi": "Tanwin **tidak pernah bertemu** alif lam. Tulislah كِتَابٌ atau الْكِتَابُ, jangan keduanya sekaligus."
+    },
+    {
+     "t": "papan",
+     "tanda": [
+      "dhammatain",
+      "fathatain",
+      "kasratain"
+     ]
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Ta marbuthah dan cara berhenti",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[ta marbuthah]] adalah huruf ة di akhir kata. Biasanya ia menandai kata muannats (perempuan), yang dibahas di level 3."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Tulisan",
+      "Dibaca bersambung",
+      "Dibaca saat berhenti"
+     ],
+     "baris": [
+      [
+       "مَدْرَسَةٌ",
+       "madrasatun",
+       "madrasah"
+      ],
+      [
+       "كِتَابٌ",
+       "kitaabun",
+       "kitaab"
+      ],
+      [
+       "كِتَابًا",
+       "kitaaban",
+       "kitaabaa"
+      ],
+      [
+       "الْقَمَرُ",
+       "al-qamaru",
+       "al-qamar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Berhenti di akhir kata disebut [[waqaf]]. Aturannya untuk pemula:"
+    },
+    {
+     "t": "daftar",
+     "isi": [
+      "Harakat akhir, dhammatain, dan kasratain tidak dibunyikan.",
+      "Fathatain dibaca aa panjang.",
+      "ة dibaca h, apa pun tandanya."
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Saat belajar nahwu, bacalah harakat akhirnya secara lengkap. Di sanalah letak pelajarannya."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Alif lam: \"al-\" yang jelas dan yang melebur",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "ال di awal kata benda membuat artinya tertentu, mirip \"itu\" atau \"tersebut\". Cara bacanya bergantung pada huruf sesudahnya."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Jenis",
+      "Contoh",
+      "Dibaca"
+     ],
+     "baris": [
+      [
+       "[[alif lam qamariyah]]",
+       "الْقَمَرُ",
+       "al-qamaru"
+      ],
+      [
+       "[[alif lam syamsiyah]]",
+       "الشَّمْسُ",
+       "asy-syamsu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "**Qamariyah**: lam dibaca jelas dan bersukun. Hurufnya: ا ب ج ح خ ع غ ف ق ك م ه و ي. Alif di sini maksudnya hamzah."
+    },
+    {
+     "t": "p",
+     "isi": "**Syamsiyah**: lam tidak dibaca dan tidak diberi tanda. Huruf sesudahnya bertasydid. Hurufnya: ت ث د ذ ر ز س ش ص ض ط ظ ل ن."
+    },
+    {
+     "t": "catatan",
+     "isi": "Jalan pintas: jika setelah ال ada tasydid, lam tidak dibaca. Jika lamnya bersukun, lam dibaca."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Hamzah washal dan hamzah qatha'",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Hamzah di awal kata ada dua macam. [[hamzah washal]] hanya dibaca jika berada di awal bacaan. [[hamzah qatha']] selalu dibaca."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Jenis",
+      "Di awal",
+      "Setelah kata lain"
+     ],
+     "baris": [
+      [
+       "Washal",
+       "الْكِتَابُ, al-kitaabu",
+       "وَالْكِتَابُ, wal-kitaabu"
+      ],
+      [
+       "Washal",
+       "اُكْتُبْ, uktub",
+       "وَاكْتُبْ, waktub"
+      ],
+      [
+       "Qatha'",
+       "أَكَلَ, akala",
+       "وَأَكَلَ, wa akala"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Hamzah qatha' ditulis dengan kepala hamzah: أ atau إ. Hamzah washal ditulis sebagai alif saja: ا."
+    },
+    {
+     "t": "p",
+     "isi": "Jika kata sebelumnya berakhir dengan mad, bunyi panjangnya menjadi pendek karena bertemu huruf mati: فِي الْبَيْتِ dibaca **fil-baiti**, artinya \"di rumah\"."
+    },
+    {
+     "t": "catatan",
+     "isi": "Hamzah pada ال selalu hamzah washal."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "كَتَبَ",
+   "baca": "kataba",
+   "arti": "dia (laki-laki) telah menulis",
+   "ket": "Tiga fathah berturut-turut.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "قَلَمٌ",
+   "baca": "qalamun",
+   "arti": "pena",
+   "ket": "Berakhir dengan dhammatain.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "كِتَابٌ",
+   "baca": "kitaabun",
+   "arti": "buku",
+   "ket": "تَ diikuti alif, jadi dibaca panjang.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "بَيْتٌ",
+   "baca": "baitun",
+   "arti": "rumah",
+   "ket": "يْ setelah fathah dibaca ai (lin).",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "مُسْلِمٌ",
+   "baca": "muslimun",
+   "arti": "seorang muslim",
+   "ket": "سْ bersukun, menempel pada مُ.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "مُعَلِّمٌ",
+   "baca": "mu'allimun",
+   "arti": "guru",
+   "ket": "لِّ dibaca ganda: l-li.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "مَدْرَسَةٌ",
+   "baca": "madrasatun",
+   "arti": "sekolah",
+   "ket": "Saat berhenti dibaca madrasah.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "يَقُولُ",
+   "baca": "yaquulu",
+   "arti": "dia (laki-laki) berkata",
+   "ket": "قُ diikuti wau, jadi dibaca panjang.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْقَمَرُ",
+   "baca": "al-qamaru",
+   "arti": "bulan",
+   "ket": "Lam bersukun, jadi dibaca jelas.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الشَّمْسُ",
+   "baca": "asy-syamsu",
+   "arti": "matahari",
+   "ket": "Lam tidak dibaca, huruf sesudahnya bertasydid.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "مِنَ الْبَيْتِ",
+   "baca": "minal-baiti",
+   "arti": "dari rumah",
+   "ket": "Hamzah washal tidak dibaca. نْ pada مِنْ diberi fathah agar tidak ada dua huruf mati bertemu.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "فِي الْمَدْرَسَةِ",
+   "baca": "fil-madrasati",
+   "arti": "di sekolah",
+   "ket": "Bunyi panjang فِي menjadi pendek karena bertemu lam yang mati.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Memanjangkan bunyi yang pendek",
+   "salah": "كَتَبَ dibaca kaataba",
+   "benar": "كَتَبَ dibaca kataba",
+   "alasan": "Bunyi panjang hanya ada jika ada huruf mad. كَاتَبَ (kaataba) adalah kata lain, artinya \"berkirim surat dengan\"."
+  },
+  {
+   "judul": "Mengabaikan tasydid",
+   "salah": "دَرَّسَ dibaca darasa",
+   "benar": "دَرَّسَ dibaca darrasa",
+   "alasan": "Tasydid mengubah arti. دَرَسَ berarti \"belajar\", sedangkan دَرَّسَ berarti \"mengajar\"."
+  },
+  {
+   "judul": "Membaca lam syamsiyah",
+   "salah": "الشَّمْسُ dibaca al-syamsu",
+   "benar": "الشَّمْسُ dibaca asy-syamsu",
+   "alasan": "Tasydid pada شَّ menandakan lam sudah melebur ke huruf sesudahnya."
+  },
+  {
+   "judul": "Memakai alif lam dan tanwin bersamaan",
+   "salah": "الْكِتَابٌ",
+   "benar": "الْكِتَابُ atau كِتَابٌ",
+   "alasan": "Alif lam dan tanwin tidak pernah berkumpul dalam satu kata."
+  },
+  {
+   "judul": "Membunyikan hamzah washal di tengah bacaan",
+   "salah": "وَالْكِتَابُ dibaca wa al-kitaabu",
+   "benar": "وَالْكِتَابُ dibaca wal-kitaabu",
+   "alasan": "Hamzah pada ال gugur jika didahului bacaan lain."
+  },
+  {
+   "judul": "Mengira kasrah di bawah tasydid adalah fathah",
+   "salah": "مُعَلِّمٌ dibaca mu'allamun",
+   "benar": "مُعَلِّمٌ dibaca mu'allimun",
+   "alasan": "Perhatikan letaknya: fathah berada di atas tasydid, kasrah di bawah tasydid atau di bawah huruf. مُعَلَّمٌ (mu'allamun) adalah kata lain, artinya \"yang diajari\"."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L01-l01",
+   "tipe": "pilihan-ganda",
+   "untuk": "latihan",
+   "keterampilan": [
+    "harakat"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "كُتِبَ",
+   "pilihan": [
+    {
+     "teks": "kutiba",
+     "alasan": "كُ dhammah = ku, تِ kasrah = ti, بَ fathah = ba. Artinya \"telah ditulis\"."
+    },
+    {
+     "teks": "kataba",
+     "alasan": "Huruf pertama berdhammah, bukan fathah."
+    },
+    {
+     "teks": "kutaba",
+     "alasan": "Tanda pada ت ada di bawah, jadi kasrah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l02",
+   "tipe": "jodohkan",
+   "untuk": "latihan",
+   "keterampilan": [
+    "harakat"
+   ],
+   "tanya": "Jodohkan tulisan dengan bunyinya",
+   "pasangan": [
+    {
+     "kiri": "سَ",
+     "kanan": "sa",
+     "alasan": "Garis di atas adalah fathah."
+    },
+    {
+     "kiri": "سِ",
+     "kanan": "si",
+     "alasan": "Garis di bawah adalah kasrah."
+    },
+    {
+     "kiri": "سُ",
+     "kanan": "su",
+     "alasan": "Wau kecil di atas adalah dhammah."
+    },
+    {
+     "kiri": "سٌ",
+     "kanan": "sun",
+     "alasan": "Dhammah rangkap berbunyi un."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l03",
+   "tipe": "susun-kalimat",
+   "untuk": "latihan",
+   "keterampilan": [
+    "huruf-sambung",
+    "harakat"
+   ],
+   "tanya": "Susun potongan menjadi \"kataba\" (dia telah menulis)",
+   "potongan": [
+    "كَ",
+    "تَ",
+    "بَ"
+   ],
+   "pengecoh": [
+    "بِ",
+    "كُ"
+   ],
+   "pemisah": "",
+   "penjelasan": "Ketiga hurufnya berfathah: ka, ta, ba.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l04",
+   "tipe": "pilihan-ganda",
+   "untuk": "latihan",
+   "keterampilan": [
+    "sukun"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "قُلْ",
+   "pilihan": [
+    {
+     "teks": "qul",
+     "alasan": "لْ bersukun, jadi dibaca mati dan menempel pada قُ."
+    },
+    {
+     "teks": "qulu",
+     "alasan": "Tanda di atas ل adalah sukun, bukan dhammah."
+    },
+    {
+     "teks": "qulla",
+     "alasan": "Tanda di atas ل adalah sukun, bukan tasydid."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l05",
+   "tipe": "gundul",
+   "untuk": "latihan",
+   "keterampilan": [
+    "harakat"
+   ],
+   "tanya": "Beri harakat agar dibaca \"kataba\" (dia telah menulis)",
+   "jawabanSah": [
+    "كَتَبَ"
+   ],
+   "penjelasan": "Setiap huruf berbunyi a, jadi semuanya berfathah.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l06",
+   "tipe": "pilihan-ganda",
+   "untuk": "latihan",
+   "keterampilan": [
+    "mad"
+   ],
+   "tanya": "Kata mana yang mengandung bacaan panjang?",
+   "pilihan": [
+    {
+     "teks": "كِتَابٌ",
+     "alasan": "Ada alif setelah تَ, jadi dibaca kitaabun."
+    },
+    {
+     "teks": "قَلَمٌ",
+     "alasan": "Tidak ada huruf mad. Dibaca qalamun."
+    },
+    {
+     "teks": "بَيْتٌ",
+     "alasan": "يْ di sini bersukun setelah fathah, jadi lin (ai), bukan mad."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l07",
+   "tipe": "jodohkan",
+   "untuk": "latihan",
+   "keterampilan": [
+    "mad",
+    "tasydid"
+   ],
+   "tanya": "Jodohkan kata dengan cara bacanya",
+   "pasangan": [
+    {
+     "kiri": "قَالَ",
+     "kanan": "qaala",
+     "alasan": "Fathah diikuti alif: aa."
+    },
+    {
+     "kiri": "يَقُولُ",
+     "kanan": "yaquulu",
+     "alasan": "Dhammah diikuti wau: uu."
+    },
+    {
+     "kiri": "يَوْمٌ",
+     "kanan": "yaumun",
+     "alasan": "Wau bersukun setelah fathah: au."
+    },
+    {
+     "kiri": "رَبٌّ",
+     "kanan": "rabbun",
+     "alasan": "Ba bertasydid dibaca ganda."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l08",
+   "tipe": "susun-kalimat",
+   "untuk": "latihan",
+   "keterampilan": [
+    "tasydid"
+   ],
+   "tanya": "Susun potongan menjadi \"mu'allimun\" (guru)",
+   "potongan": [
+    "مُ",
+    "عَ",
+    "لِّ",
+    "مٌ"
+   ],
+   "pengecoh": [
+    "لِ",
+    "لَّ"
+   ],
+   "pemisah": "",
+   "penjelasan": "Bunyi l-li berarti lam bertasydid dan berkasrah: لِّ.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l09",
+   "tipe": "gundul",
+   "untuk": "latihan",
+   "keterampilan": [
+    "sukun"
+   ],
+   "tanya": "Beri harakat agar dibaca \"muslimun\" (seorang muslim)",
+   "jawabanSah": [
+    "مُسْلِمٌ"
+   ],
+   "penjelasan": "Bunyi \"mus\" berarti س mati (sukun). Bunyi \"un\" di akhir ditulis dhammatain.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l10",
+   "tipe": "pilihan-ganda",
+   "untuk": "latihan",
+   "keterampilan": [
+    "tanwin"
+   ],
+   "tanya": "Tulisan mana yang dibaca \"qalaman\"?",
+   "pilihan": [
+    {
+     "teks": "قَلَمًا",
+     "alasan": "Bunyi an di akhir ditulis fathatain dan diikuti alif."
+    },
+    {
+     "teks": "قَلَمٌ",
+     "alasan": "Ini dhammatain, dibaca qalamun."
+    },
+    {
+     "teks": "قَلَمٍ",
+     "alasan": "Ini kasratain, dibaca qalamin."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l11",
+   "tipe": "pilihan-ganda",
+   "untuk": "latihan",
+   "keterampilan": [
+    "waqaf"
+   ],
+   "tanya": "Bagaimana kata ini dibaca saat berhenti?",
+   "ar": "مَدْرَسَةٌ",
+   "pilihan": [
+    {
+     "teks": "madrasah",
+     "alasan": "Saat berhenti, ة dibaca h."
+    },
+    {
+     "teks": "madrasatun",
+     "alasan": "Ini bacaan saat bersambung dengan kata berikutnya."
+    },
+    {
+     "teks": "madrasat",
+     "alasan": "Saat berhenti, ة berubah menjadi bunyi h, bukan t."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l12",
+   "tipe": "jodohkan",
+   "untuk": "latihan",
+   "keterampilan": [
+    "alif-lam"
+   ],
+   "tanya": "Jodohkan kata dengan cara bacanya",
+   "pasangan": [
+    {
+     "kiri": "الشَّمْسُ",
+     "kanan": "asy-syamsu",
+     "alasan": "Ada tasydid setelah lam, jadi lam melebur."
+    },
+    {
+     "kiri": "الْقَمَرُ",
+     "kanan": "al-qamaru",
+     "alasan": "Lam bersukun, jadi dibaca jelas."
+    },
+    {
+     "kiri": "الرَّجُلُ",
+     "kanan": "ar-rajulu",
+     "alasan": "ر termasuk huruf syamsiyah."
+    },
+    {
+     "kiri": "الْبَيْتُ",
+     "kanan": "al-baitu",
+     "alasan": "ب termasuk huruf qamariyah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l13",
+   "tipe": "gundul",
+   "untuk": "latihan",
+   "keterampilan": [
+    "alif-lam"
+   ],
+   "tanya": "Beri harakat agar dibaca \"al-baitu\" (rumah itu)",
+   "jawabanSah": [
+    "الْبَيْتُ"
+   ],
+   "penjelasan": "Lam bersukun karena ب huruf qamariyah. Alif di awal tidak perlu diberi tanda.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-l14",
+   "tipe": "pilihan-ganda",
+   "untuk": "latihan",
+   "keterampilan": [
+    "hamzah-washal"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "وَالْكِتَابُ",
+   "pilihan": [
+    {
+     "teks": "wal-kitaabu",
+     "alasan": "Hamzah pada ال adalah hamzah washal, jadi gugur setelah وَ."
+    },
+    {
+     "teks": "wa al-kitaabu",
+     "alasan": "Hamzah washal tidak dibunyikan di tengah bacaan."
+    },
+    {
+     "teks": "waa-kitaabu",
+     "alasan": "Lamnya bersukun, jadi tetap dibaca."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k01",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "fungsi-harakat"
+   ],
+   "tanya": "Ilmu apa yang terutama membahas akhir kata dan susunannya dalam kalimat?",
+   "pilihan": [
+    {
+     "teks": "Nahwu",
+     "alasan": "Nahwu membahas akhir kata dan kedudukannya dalam kalimat."
+    },
+    {
+     "teks": "Shorof",
+     "alasan": "Shorof membahas bentuk dan perubahan di dalam kata."
+    },
+    {
+     "teks": "Tajwid",
+     "alasan": "Tajwid membahas cara melafalkan huruf saat membaca Al-Qur'an."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k02",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "fungsi-harakat"
+   ],
+   "tanya": "Kata mana yang berarti \"ilmu\"?",
+   "pilihan": [
+    {
+     "teks": "عِلْمٌ",
+     "alasan": "Dibaca 'ilmun, artinya ilmu."
+    },
+    {
+     "teks": "عَلِمَ",
+     "alasan": "Dibaca 'alima, artinya \"dia telah mengetahui\"."
+    },
+    {
+     "teks": "عَلَمٌ",
+     "alasan": "Dibaca 'alamun, artinya \"bendera\"."
+    },
+    {
+     "teks": "عَلَّمَ",
+     "alasan": "Dibaca 'allama, artinya \"dia telah mengajarkan\"."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k03",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "huruf-sambung"
+   ],
+   "tanya": "Huruf mana yang tidak menyambung ke huruf sesudahnya?",
+   "pilihan": [
+    {
+     "teks": "د",
+     "alasan": "د termasuk enam huruf yang tidak menyambung ke sesudahnya: ا د ذ ر ز و."
+    },
+    {
+     "teks": "ب",
+     "alasan": "ب menyambung ke sesudahnya: بـ."
+    },
+    {
+     "teks": "س",
+     "alasan": "س menyambung ke sesudahnya: سـ."
+    },
+    {
+     "teks": "ل",
+     "alasan": "ل menyambung ke sesudahnya: لـ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k04",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "huruf-sambung"
+   ],
+   "tanya": "Huruf ب lalu ي lalu ت, jika disambung, menjadi yang mana?",
+   "pilihan": [
+    {
+     "teks": "بيت",
+     "alasan": "Urutannya dari kanan: ba, ya, ta."
+    },
+    {
+     "teks": "بنت",
+     "alasan": "Huruf tengahnya nun (satu titik di atas), bukan ya."
+    },
+    {
+     "teks": "تيب",
+     "alasan": "Urutannya terbalik. Tulisan Arab dibaca dari kanan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k05",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "harakat"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "فَهِمَ",
+   "pilihan": [
+    {
+     "teks": "fahima",
+     "alasan": "هِ berkasrah: hi. Artinya \"dia telah memahami\"."
+    },
+    {
+     "teks": "fahama",
+     "alasan": "Tanda pada ه ada di bawah, jadi kasrah."
+    },
+    {
+     "teks": "fuhima",
+     "alasan": "ف berfathah, bukan berdhammah."
+    },
+    {
+     "teks": "fihama",
+     "alasan": "Fathah dan kasrahnya tertukar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k06",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "harakat"
+   ],
+   "tanya": "Tulisan mana yang dibaca \"syariba\" (dia telah minum)?",
+   "pilihan": [
+    {
+     "teks": "شَرِبَ",
+     "alasan": "Fathah, kasrah, fathah: sya-ri-ba."
+    },
+    {
+     "teks": "شَرَبَ",
+     "alasan": "Ini dibaca syaraba."
+    },
+    {
+     "teks": "شُرِبَ",
+     "alasan": "Ini dibaca syuriba."
+    },
+    {
+     "teks": "شَرُبَ",
+     "alasan": "Ini dibaca syaruba."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k07",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "harakat"
+   ],
+   "tanya": "Tanda mana yang menghasilkan bunyi u pendek?",
+   "pilihan": [
+    {
+     "teks": "Dhammah",
+     "alasan": "Dhammah berbentuk wau kecil di atas huruf, misalnya بُ (bu)."
+    },
+    {
+     "teks": "Fathah",
+     "alasan": "Fathah berbunyi a, misalnya بَ."
+    },
+    {
+     "teks": "Kasrah",
+     "alasan": "Kasrah berbunyi i, misalnya بِ."
+    },
+    {
+     "teks": "Sukun",
+     "alasan": "Sukun menandakan huruf mati."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k08",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "sukun"
+   ],
+   "tanya": "Apa arti tanda sukun pada sebuah huruf?",
+   "pilihan": [
+    {
+     "teks": "Huruf itu mati, tanpa bunyi a, i, u",
+     "alasan": "Contohnya نْ pada مِنْ (min)."
+    },
+    {
+     "teks": "Huruf itu dibaca ganda",
+     "alasan": "Huruf ganda ditandai tasydid."
+    },
+    {
+     "teks": "Huruf itu dibaca panjang",
+     "alasan": "Bacaan panjang ditandai huruf mad."
+    },
+    {
+     "teks": "Huruf itu tidak dibaca",
+     "alasan": "Huruf bersukun tetap dibunyikan, hanya tanpa a, i, u."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k09",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "sukun"
+   ],
+   "tanya": "Tulisan mana yang dibaca \"min\" (dari)?",
+   "pilihan": [
+    {
+     "teks": "مِنْ",
+     "alasan": "مِ kasrah, نْ sukun: min."
+    },
+    {
+     "teks": "مَنْ",
+     "alasan": "Ini dibaca man, artinya \"siapa\"."
+    },
+    {
+     "teks": "مِنَ",
+     "alasan": "ن berfathah, jadi dibaca mina."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k10",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "mad"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "يَقُولُ",
+   "pilihan": [
+    {
+     "teks": "yaquulu",
+     "alasan": "Dhammah diikuti wau tanpa tanda dibaca uu."
+    },
+    {
+     "teks": "yaqulu",
+     "alasan": "Wau setelah dhammah membuat bacaannya panjang."
+    },
+    {
+     "teks": "yaquwulu",
+     "alasan": "Wau di sini huruf mad, bukan konsonan w."
+    },
+    {
+     "teks": "yaqaulu",
+     "alasan": "Bunyi au hanya muncul jika sebelumnya fathah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k11",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "mad"
+   ],
+   "tanya": "Tulisan mana yang dibaca \"qiila\" (dikatakan)?",
+   "pilihan": [
+    {
+     "teks": "قِيلَ",
+     "alasan": "Kasrah diikuti ya: ii."
+    },
+    {
+     "teks": "قِلَ",
+     "alasan": "Tidak ada huruf mad, jadi dibaca qila."
+    },
+    {
+     "teks": "قَالَ",
+     "alasan": "Ini dibaca qaala, artinya \"dia telah berkata\"."
+    },
+    {
+     "teks": "قَيْلَ",
+     "alasan": "Ya bersukun setelah fathah dibaca ai."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k12",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "mad"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "بَيْتٌ",
+   "pilihan": [
+    {
+     "teks": "baitun",
+     "alasan": "Ya bersukun setelah fathah dibaca ai (lin)."
+    },
+    {
+     "teks": "biitun",
+     "alasan": "Bunyi ii memerlukan kasrah sebelum ya. Di sini fathah."
+    },
+    {
+     "teks": "bayatun",
+     "alasan": "يْ bersukun, jadi tidak diikuti bunyi a."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k13",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "mad"
+   ],
+   "tanya": "Kata mana yang mengandung huruf mad?",
+   "pilihan": [
+    {
+     "teks": "قَالَ",
+     "alasan": "Alif setelah fathah adalah huruf mad."
+    },
+    {
+     "teks": "قَلَمٌ",
+     "alasan": "Tidak ada alif, wau, atau ya di kata ini."
+    },
+    {
+     "teks": "يَوْمٌ",
+     "alasan": "Wau bersukun setelah fathah adalah lin, bukan mad."
+    },
+    {
+     "teks": "مِنْ",
+     "alasan": "Tidak ada alif, wau, atau ya di kata ini."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k14",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "tasydid"
+   ],
+   "tanya": "Tasydid menandakan apa?",
+   "pilihan": [
+    {
+     "teks": "Dua huruf sama: yang pertama mati, yang kedua berharakat",
+     "alasan": "Misalnya رَبٌّ: rab + bun."
+    },
+    {
+     "teks": "Dua huruf sama yang keduanya mati",
+     "alasan": "Huruf keduanya selalu berharakat saat dibaca bersambung."
+    },
+    {
+     "teks": "Bacaan panjang dua ketukan",
+     "alasan": "Itu mad, ditandai alif, wau, atau ya."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k15",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "tasydid"
+   ],
+   "tanya": "Tulisan mana yang dibaca \"darrasa\" (dia telah mengajar)?",
+   "pilihan": [
+    {
+     "teks": "دَرَّسَ",
+     "alasan": "ر bertasydid dibaca ganda: dar-ra-sa."
+    },
+    {
+     "teks": "دَرَسَ",
+     "alasan": "Ini dibaca darasa, artinya \"dia telah belajar\"."
+    },
+    {
+     "teks": "دَارَسَ",
+     "alasan": "Ini dibaca daarasa. Yang panjang d-nya, bukan r yang ganda."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k16",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "tasydid"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "مُعَلِّمٌ",
+   "pilihan": [
+    {
+     "teks": "mu'allimun",
+     "alasan": "لِّ bertasydid dan berkasrah: l-li."
+    },
+    {
+     "teks": "mu'allamun",
+     "alasan": "Tandanya di bawah tasydid atau di bawah huruf, jadi kasrah."
+    },
+    {
+     "teks": "mu'alimun",
+     "alasan": "Tasydid pada ل belum dibaca ganda."
+    },
+    {
+     "teks": "ma'allimun",
+     "alasan": "م di awal berdhammah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k17",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "tanwin"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "كِتَابٍ",
+   "pilihan": [
+    {
+     "teks": "kitaabin",
+     "alasan": "Kasrah rangkap di akhir berbunyi in."
+    },
+    {
+     "teks": "kitaabun",
+     "alasan": "Bunyi un memerlukan dhammatain."
+    },
+    {
+     "teks": "kitaaban",
+     "alasan": "Bunyi an memerlukan fathatain dan alif."
+    },
+    {
+     "teks": "kitaabi",
+     "alasan": "Kasrahnya rangkap, jadi ada bunyi n."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k18",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "tanwin"
+   ],
+   "tanya": "Tulisan mana yang salah?",
+   "pilihan": [
+    {
+     "teks": "الْكِتَابٌ",
+     "alasan": "Alif lam dan tanwin tidak boleh berkumpul dalam satu kata."
+    },
+    {
+     "teks": "الْكِتَابُ",
+     "alasan": "Ini benar: alif lam tanpa tanwin."
+    },
+    {
+     "teks": "كِتَابٌ",
+     "alasan": "Ini benar: tanwin tanpa alif lam."
+    },
+    {
+     "teks": "كِتَابًا",
+     "alasan": "Ini benar: fathatain diikuti alif."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k19",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "tanwin"
+   ],
+   "tanya": "Tulisan mana yang benar untuk \"madrasatan\"?",
+   "pilihan": [
+    {
+     "teks": "مَدْرَسَةً",
+     "alasan": "Setelah ة, fathatain ditulis tanpa alif tambahan."
+    },
+    {
+     "teks": "مَدْرَسَةًا",
+     "alasan": "Setelah ة tidak ditambahkan alif."
+    },
+    {
+     "teks": "مَدْرَسَةٌ",
+     "alasan": "Ini dhammatain, dibaca madrasatun."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k20",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "waqaf"
+   ],
+   "tanya": "Bagaimana kata ini dibaca saat berhenti?",
+   "ar": "كِتَابٌ",
+   "pilihan": [
+    {
+     "teks": "kitaab",
+     "alasan": "Dhammatain tidak dibunyikan saat berhenti."
+    },
+    {
+     "teks": "kitaabun",
+     "alasan": "Ini bacaan saat bersambung."
+    },
+    {
+     "teks": "kitaabu",
+     "alasan": "Harakat akhir juga tidak dibunyikan saat berhenti."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k21",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "waqaf"
+   ],
+   "tanya": "Kata mana yang dibaca dengan akhiran h saat berhenti?",
+   "pilihan": [
+    {
+     "teks": "مَدْرَسَةٌ",
+     "alasan": "ة dibaca h saat berhenti: madrasah."
+    },
+    {
+     "teks": "بَيْتٌ",
+     "alasan": "ت biasa tetap dibaca t: bait."
+    },
+    {
+     "teks": "مُسْلِمٌ",
+     "alasan": "Dibaca muslim."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k22",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "alif-lam"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "الشَّمْسُ",
+   "pilihan": [
+    {
+     "teks": "asy-syamsu",
+     "alasan": "ش huruf syamsiyah, jadi lam melebur."
+    },
+    {
+     "teks": "al-syamsu",
+     "alasan": "Tasydid pada ش menandakan lam tidak dibaca."
+    },
+    {
+     "teks": "asy-syamsun",
+     "alasan": "Akhirnya satu dhammah, bukan dhammatain."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k23",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "alif-lam"
+   ],
+   "tanya": "Kata mana yang lamnya tidak dibaca?",
+   "pilihan": [
+    {
+     "teks": "النُّورُ",
+     "alasan": "ن huruf syamsiyah. Dibaca an-nuuru, artinya \"cahaya\"."
+    },
+    {
+     "teks": "الْقَلَمُ",
+     "alasan": "ق huruf qamariyah: al-qalamu."
+    },
+    {
+     "teks": "الْمَدْرَسَةُ",
+     "alasan": "م huruf qamariyah: al-madrasatu."
+    },
+    {
+     "teks": "الْكِتَابُ",
+     "alasan": "ك huruf qamariyah: al-kitaabu."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k24",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "alif-lam"
+   ],
+   "tanya": "Tulisan mana yang tepat untuk \"ar-rajulu\" (laki-laki itu)?",
+   "pilihan": [
+    {
+     "teks": "الرَّجُلُ",
+     "alasan": "Lam tanpa tanda, ر bertasydid."
+    },
+    {
+     "teks": "الْرَجُلُ",
+     "alasan": "Lam bersukun berarti lam dibaca jelas, padahal ر syamsiyah."
+    },
+    {
+     "teks": "الْرَّجُلُ",
+     "alasan": "Lam yang melebur tidak diberi sukun."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k25",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "hamzah-washal"
+   ],
+   "tanya": "Bagaimana kata ini dibaca?",
+   "ar": "فِي الْبَيْتِ",
+   "pilihan": [
+    {
+     "teks": "fil-baiti",
+     "alasan": "Hamzah washal gugur dan bunyi panjang فِي menjadi pendek."
+    },
+    {
+     "teks": "fii al-baiti",
+     "alasan": "Hamzah pada ال tidak dibaca di tengah bacaan."
+    },
+    {
+     "teks": "fil-baitu",
+     "alasan": "Harakat akhirnya kasrah, bukan dhammah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k26",
+   "tipe": "pilihan-ganda",
+   "untuk": "kuis",
+   "keterampilan": [
+    "hamzah-washal"
+   ],
+   "tanya": "Kata mana yang hamzah awalnya selalu dibaca, meskipun didahului kata lain?",
+   "pilihan": [
+    {
+     "teks": "أَكَلَ",
+     "alasan": "أ dengan kepala hamzah adalah hamzah qatha'."
+    },
+    {
+     "teks": "الْبَيْتُ",
+     "alasan": "Hamzah pada ال adalah hamzah washal."
+    },
+    {
+     "teks": "اُكْتُبْ",
+     "alasan": "Alif tanpa kepala hamzah di sini adalah hamzah washal."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k27",
+   "tipe": "jodohkan",
+   "untuk": "kuis",
+   "keterampilan": [
+    "tanwin"
+   ],
+   "tanya": "Jodohkan kata dengan cara bacanya",
+   "pasangan": [
+    {
+     "kiri": "قَلَمٌ",
+     "kanan": "qalamun",
+     "alasan": "Dhammatain berbunyi un."
+    },
+    {
+     "kiri": "قَلَمًا",
+     "kanan": "qalaman",
+     "alasan": "Fathatain berbunyi an."
+    },
+    {
+     "kiri": "قَلَمٍ",
+     "kanan": "qalamin",
+     "alasan": "Kasratain berbunyi in."
+    },
+    {
+     "kiri": "الْقَلَمُ",
+     "kanan": "al-qalamu",
+     "alasan": "Memakai alif lam, jadi tanpa tanwin."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k28",
+   "tipe": "jodohkan",
+   "untuk": "kuis",
+   "keterampilan": [
+    "tasydid",
+    "fungsi-harakat"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "دَرَسَ",
+     "kanan": "dia telah belajar",
+     "alasan": "Dibaca darasa."
+    },
+    {
+     "kiri": "دَرَّسَ",
+     "kanan": "dia telah mengajar",
+     "alasan": "Dibaca darrasa, dengan tasydid."
+    },
+    {
+     "kiri": "كَتَبَ",
+     "kanan": "dia telah menulis",
+     "alasan": "Dibaca kataba."
+    },
+    {
+     "kiri": "كُتِبَ",
+     "kanan": "telah ditulis",
+     "alasan": "Dibaca kutiba."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k29",
+   "tipe": "susun-kalimat",
+   "untuk": "kuis",
+   "keterampilan": [
+    "huruf-sambung",
+    "sukun"
+   ],
+   "tanya": "Susun potongan menjadi \"madrasatun\" (sekolah)",
+   "potongan": [
+    "مَدْ",
+    "رَ",
+    "سَ",
+    "ةٌ"
+   ],
+   "pengecoh": [
+    "مَدَ",
+    "ةً"
+   ],
+   "pemisah": "",
+   "penjelasan": "مَدْ bersukun pada د, dan bunyi tun di akhir ditulis ةٌ.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k30",
+   "tipe": "susun-kalimat",
+   "untuk": "kuis",
+   "keterampilan": [
+    "alif-lam"
+   ],
+   "tanya": "Susun potongan menjadi \"an-nuuru\" (cahaya itu)",
+   "potongan": [
+    "ال",
+    "نُّ",
+    "و",
+    "رُ"
+   ],
+   "pengecoh": [
+    "الْ",
+    "نُ"
+   ],
+   "pemisah": "",
+   "penjelasan": "ن syamsiyah: lam tanpa sukun, nun bertasydid. Wau memanjangkan bunyi u.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k31",
+   "tipe": "gundul",
+   "untuk": "kuis",
+   "keterampilan": [
+    "mad"
+   ],
+   "tanya": "Beri harakat agar dibaca \"qaala\" (dia telah berkata)",
+   "jawabanSah": [
+    "قَالَ"
+   ],
+   "penjelasan": "قَ diikuti alif tanpa tanda, lalu لَ.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k32",
+   "tipe": "gundul",
+   "untuk": "kuis",
+   "keterampilan": [
+    "tasydid"
+   ],
+   "tanya": "Beri harakat agar dibaca \"darrasa\" (dia telah mengajar)",
+   "jawabanSah": [
+    "دَرَّسَ"
+   ],
+   "penjelasan": "ر memerlukan tasydid dan fathah sekaligus.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k33",
+   "tipe": "gundul",
+   "untuk": "kuis",
+   "keterampilan": [
+    "alif-lam"
+   ],
+   "tanya": "Beri harakat agar dibaca \"asy-syamsu\" (matahari)",
+   "jawabanSah": [
+    "الشَّمْسُ"
+   ],
+   "penjelasan": "Alif dan lam tanpa tanda, ش bertasydid dan berfathah, م bersukun.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L01-k34",
+   "tipe": "gundul",
+   "untuk": "kuis",
+   "keterampilan": [
+    "sukun",
+    "tanwin"
+   ],
+   "tanya": "Beri harakat agar dibaca \"'ilmun\" (ilmu)",
+   "jawabanSah": [
+    "عِلْمٌ"
+   ],
+   "penjelasan": "ع kasrah, ل sukun, م dhammatain.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh",
+   "Dibaca"
+  ],
+  "baris": [
+   [
+    "**Harakat**: a, i, u",
+    "كُتِبَ",
+    "kutiba"
+   ],
+   [
+    "**Sukun**: huruf mati",
+    "مِنْ",
+    "min"
+   ],
+   [
+    "**Mad**: aa, ii, uu",
+    "قَالَ",
+    "qaala"
+   ],
+   [
+    "**Lin**: ai, au",
+    "بَيْتٌ",
+    "baitun"
+   ],
+   [
+    "**Tasydid**: ganda",
+    "رَبٌّ",
+    "rabbun"
+   ],
+   [
+    "**Tanwin**: un, an, in",
+    "كِتَابٌ",
+    "kitaabun"
+   ],
+   [
+    "**ة** saat berhenti: h",
+    "مَدْرَسَةٌ",
+    "madrasah"
+   ],
+   [
+    "**Lam jelas**: bersukun",
+    "الْقَمَرُ",
+    "al-qamaru"
+   ],
+   [
+    "**Lam lebur**: tasydid sesudahnya",
+    "الشَّمْسُ",
+    "asy-syamsu"
+   ],
+   [
+    "**Hamzah washal**: gugur di tengah",
+    "وَالْكِتَابُ",
+    "wal-kitaabu"
+   ]
+  ]
+ }
+}

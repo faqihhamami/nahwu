@@ -1,0 +1,1409 @@
+{
+ "id": 23,
+ "jenjang": "lanjut",
+ "judul": "Jumlah yang punya dan tidak punya kedudukan i'rab",
+ "prasyarat": [
+  13,
+  15,
+  16,
+  22
+ ],
+ "tujuan": [
+  "Membedakan jumlah yang punya dan tidak punya kedudukan i'rab.",
+  "Menentukan kedudukan jumlah dalam kalimat besar."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Jami' ad-Durus al-'Arabiyyah",
+   "bab": "pembahasan jumlah dan kedudukan i'rabnya"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Satu kaidah kunci",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Sebuah jumlah (kalimat kecil) bisa menjadi bagian dari kalimat yang lebih besar. Kuncinya: **jika jumlah itu bisa diganti satu isim, ia punya kedudukan i'rab**."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Kalimat",
+      "Bisa diganti",
+      "Kedudukan"
+     ],
+     "baris": [
+      [
+       "زَيْدٌ يَضْحَكُ",
+       "زَيْدٌ ضَاحِكٌ",
+       "khabar, fi mahalli rafa'"
+      ],
+      [
+       "جَاءَ زَيْدٌ يَضْحَكُ",
+       "جَاءَ زَيْدٌ ضَاحِكًا",
+       "hal, fi mahalli nashab"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Istilah [[fi mahalli]] berarti \"menempati kedudukan\". Harakatnya tidak berubah karena yang di-i'rab adalah seluruh jumlah."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Jumlah yang punya kedudukan",
+   "isi": [
+    {
+     "t": "tabel",
+     "kepala": [
+      "Kedudukan",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "Khabar",
+       "الْعِلْمُ يَنْفَعُ"
+      ],
+      [
+       "Hal",
+       "خَرَجَ الْوَلَدُ يَبْكِي"
+      ],
+      [
+       "Maf'ul bih (setelah قَالَ)",
+       "قَالَ زَيْدٌ إِنِّي مَرِيضٌ"
+      ],
+      [
+       "Mudhaf ilaih",
+       "جَلَسْتُ حَيْثُ جَلَسَ زَيْدٌ"
+      ],
+      [
+       "Jawab syarat jazm yang memakai fa",
+       "إِنْ تَصْدُقْ فَأَنْتَ أَمِينٌ"
+      ],
+      [
+       "Na'at",
+       "رَأَيْتُ رَجُلًا يَقْرَأُ"
+      ],
+      [
+       "Mengikuti jumlah yang punya kedudukan",
+       "زَيْدٌ يَقْرَأُ وَيَكْتُبُ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Kaidah penting: jumlah setelah **nakirah** menjadi **na'at**, setelah **ma'rifah** menjadi **hal**."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Jumlah yang tidak punya kedudukan",
+   "isi": [
+    {
+     "t": "tabel",
+     "kepala": [
+      "Jenis",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "Pembuka kalimat ([[ibtida'iyah]])",
+       "نَجَحَ الطَّالِبُ"
+      ],
+      [
+       "Shilah maushul",
+       "جَاءَ الَّذِي نَجَحَ"
+      ],
+      [
+       "Sisipan ([[i'tiradhiyah]])",
+       "زَيْدٌ، حَفِظَهُ اللَّهُ، كَرِيمٌ"
+      ],
+      [
+       "Penjelas ([[tafsiriyah]])",
+       "أَشَرْتُ إِلَيْهِ أَنْ قُمْ"
+      ],
+      [
+       "Jawab qasam",
+       "وَاللَّهِ إِنَّ زَيْدًا صَادِقٌ"
+      ],
+      [
+       "Jawab syarat yang tidak menjazmkan",
+       "إِذَا دَرَسْتَ نَجَحْتَ"
+      ],
+      [
+       "Mengikuti jumlah yang tidak punya kedudukan",
+       "نَجَحَ زَيْدٌ وَفَرِحَ أَبُوهُ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Yang punya kedudukan adalah الَّذِي sendiri, bukan jumlah shilahnya."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "الْعِلْمُ يَنْفَعُ النَّاسَ",
+   "arti": "Ilmu bermanfaat bagi manusia.",
+   "ket": "يَنْفَعُ النَّاسَ khabar",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "جَاءَ زَيْدٌ يَضْحَكُ",
+   "arti": "Zaid datang sambil tertawa.",
+   "ket": "يَضْحَكُ hal",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "رَأَيْتُ رَجُلًا يَقْرَأُ",
+   "arti": "Saya melihat seorang laki-laki yang sedang membaca.",
+   "ket": "يَقْرَأُ na'at",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "جَاءَ الَّذِي نَجَحَ",
+   "arti": "Orang yang berhasil itu telah datang.",
+   "ket": "نَجَحَ shilah, tanpa kedudukan",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "قَالَ زَيْدٌ إِنِّي مَرِيضٌ",
+   "arti": "Zaid berkata, \"Sesungguhnya saya sakit.\"",
+   "ket": "isi ucapan menjadi maf'ul bih",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Menyamakan hal dan na'at",
+   "salah": "يَقْرَأُ pada رَأَيْتُ الرَّجُلَ يَقْرَأُ disebut na'at",
+   "benar": "hal",
+   "alasan": "Lihat kata sebelumnya: ma'rifah berarti hal, nakirah berarti na'at."
+  },
+  {
+   "judul": "Memberi kedudukan pada shilah",
+   "salah": "نَجَحَ pada الَّذِي نَجَحَ disebut fa'il",
+   "benar": "الَّذِي yang menjadi fa'il",
+   "alasan": "Shilah tidak punya kedudukan."
+  },
+  {
+   "judul": "Menganggap jumlah pembuka punya kedudukan",
+   "salah": "جَاءَ زَيْدٌ di awal ucapan fi mahalli rafa'",
+   "benar": "tidak punya kedudukan",
+   "alasan": "Tidak ada kata yang diikutinya."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L23-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mahall"
+   ],
+   "tanya": "Bagaimana cara cepat menguji apakah jumlah punya kedudukan i'rab?",
+   "pilihan": [
+    {
+     "teks": "Coba ganti dengan satu isim",
+     "alasan": "Jika bisa, ia menempati kedudukan isim itu."
+    },
+    {
+     "teks": "Lihat apakah diawali fi'il",
+     "alasan": "Jumlah fi'liyah maupun ismiyah bisa punya kedudukan."
+    },
+    {
+     "teks": "Hitung jumlah katanya",
+     "alasan": "Panjang kalimat tidak menentukan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Jawab إِذَا tidak punya kedudukan karena ...",
+   "pilihan": [
+    {
+     "teks": "إِذَا bukan alat syarat yang menjazmkan",
+     "alasan": "Hanya jawab syarat jazm dengan fa yang punya kedudukan."
+    },
+    {
+     "teks": "Karena jawabnya selalu ismiyah",
+     "alasan": "Contohnya justru fi'liyah."
+    },
+    {
+     "teks": "Karena إِذَا huruf jar",
+     "alasan": "إِذَا bukan huruf jar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah yang terakhir?",
+   "ar": "الطَّالِبُ يَكْتُبُ",
+   "arti": "Siswa itu menulis",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Bisa diganti كَاتِبٌ."
+    },
+    {
+     "teks": "shilah (tanpa kedudukan)",
+     "alasan": "Belum tepat. Bisa diganti كَاتِبٌ."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Belum tepat. Bisa diganti كَاتِبٌ."
+    },
+    {
+     "teks": "hal",
+     "alasan": "Belum tepat. Bisa diganti كَاتِبٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Punya kedudukan i'rab atau tidak?",
+   "ar": "زَيْدٌ أَبُوهُ كَرِيمٌ (أَبُوهُ كَرِيمٌ)",
+   "arti": "Zaid, ayahnya dermawan",
+   "pilihan": [
+    {
+     "teks": "punya kedudukan",
+     "alasan": "Menjadi khabar bagi زَيْدٌ."
+    },
+    {
+     "teks": "tidak punya kedudukan",
+     "alasan": "Belum tepat. Menjadi khabar bagi زَيْدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: apa kedudukan jumlah yang terakhir?",
+   "pasangan": [
+    {
+     "kiri": "قَالَ الْوَلَدُ أَنَا جَائِعٌ",
+     "kanan": "maf'ul bih",
+     "alasan": "Isi ucapan setelah قَالَ."
+    },
+    {
+     "kiri": "الطَّالِبُ يَكْتُبُ",
+     "kanan": "khabar",
+     "alasan": "Bisa diganti كَاتِبٌ."
+    },
+    {
+     "kiri": "رَكِبْتُ سَيَّارَةً لَوْنُهَا أَبْيَضُ",
+     "kanan": "na'at",
+     "alasan": "Jatuh setelah isim nakirah."
+    },
+    {
+     "kiri": "جَاءَ الْمُعَلِّمُ يَبْتَسِمُ",
+     "kanan": "hal",
+     "alasan": "Jatuh setelah isim ma'rifah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l06",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Susun kalimat: \"Zaid datang sambil tertawa.\"",
+   "potongan": [
+    "جَاءَ",
+    "زَيْدٌ",
+    "يَضْحَكُ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "يَضْحَكُ menjadi hal setelah زَيْدٌ yang ma'rifah.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l07",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "يَنْفَعُ",
+   "pilihan": [
+    {
+     "teks": "bermanfaat",
+     "alasan": "يَنْفَعُ berarti bermanfaat."
+    },
+    {
+     "teks": "berhasil",
+     "alasan": "Itu arti نَجَحَ."
+    },
+    {
+     "teks": "lapar",
+     "alasan": "Itu arti جَائِعٌ."
+    },
+    {
+     "teks": "gembira",
+     "alasan": "Itu arti مَسْرُورٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l08",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "جَائِعٌ",
+   "pilihan": [
+    {
+     "teks": "lapar",
+     "alasan": "جَائِعٌ berarti lapar."
+    },
+    {
+     "teks": "putih",
+     "alasan": "Itu arti أَبْيَضُ."
+    },
+    {
+     "teks": "menangis",
+     "alasan": "Itu arti بَكَى."
+    },
+    {
+     "teks": "bermanfaat",
+     "alasan": "Itu arti يَنْفَعُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "نَجَحَ",
+   "pilihan": [
+    {
+     "teks": "berhasil",
+     "alasan": "نَجَحَ berarti berhasil."
+    },
+    {
+     "teks": "menangis",
+     "alasan": "Itu arti بَكَى."
+    },
+    {
+     "teks": "di mana, tempat",
+     "alasan": "Itu arti حَيْثُ."
+    },
+    {
+     "teks": "putih",
+     "alasan": "Itu arti أَبْيَضُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "حَيْثُ",
+   "pilihan": [
+    {
+     "teks": "di mana, tempat",
+     "alasan": "حَيْثُ berarti di mana, tempat."
+    },
+    {
+     "teks": "berhasil",
+     "alasan": "Itu arti نَجَحَ."
+    },
+    {
+     "teks": "putih",
+     "alasan": "Itu arti أَبْيَضُ."
+    },
+    {
+     "teks": "tertawa",
+     "alasan": "Itu arti ضَحِكَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَسْرُورٌ",
+   "pilihan": [
+    {
+     "teks": "gembira",
+     "alasan": "مَسْرُورٌ berarti gembira."
+    },
+    {
+     "teks": "tertawa",
+     "alasan": "Itu arti ضَحِكَ."
+    },
+    {
+     "teks": "berhasil",
+     "alasan": "Itu arti نَجَحَ."
+    },
+    {
+     "teks": "di mana, tempat",
+     "alasan": "Itu arti حَيْثُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "punya-mahall"
+   ],
+   "tanya": "Apa kedudukan يَقْرَأُ pada رَأَيْتُ رَجُلًا يَقْرَأُ?",
+   "pilihan": [
+    {
+     "teks": "Na'at, fi mahalli nashab",
+     "alasan": "رَجُلًا nakirah dan manshub."
+    },
+    {
+     "teks": "Hal, fi mahalli nashab",
+     "alasan": "Hal jatuh setelah ma'rifah."
+    },
+    {
+     "teks": "Tidak punya kedudukan",
+     "alasan": "Bisa diganti قَارِئًا."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "punya-mahall"
+   ],
+   "tanya": "Jika kalimatnya رَأَيْتُ الرَّجُلَ يَقْرَأُ, apa kedudukan يَقْرَأُ?",
+   "pilihan": [
+    {
+     "teks": "Hal",
+     "alasan": "الرَّجُلَ ma'rifah."
+    },
+    {
+     "teks": "Na'at",
+     "alasan": "Na'at berupa jumlah hanya untuk nakirah."
+    },
+    {
+     "teks": "Khabar",
+     "alasan": "Tidak ada mubtada."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "punya-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah setelah قَالَ?",
+   "pilihan": [
+    {
+     "teks": "Maf'ul bih",
+     "alasan": "Isi ucapan adalah sasaran perbuatan berkata."
+    },
+    {
+     "teks": "Khabar",
+     "alasan": "Tidak ada mubtada yang diterangkan."
+    },
+    {
+     "teks": "Hal",
+     "alasan": "Ia isi ucapan, bukan keadaan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Mengapa نَجَحَ pada جَاءَ الَّذِي نَجَحَ tidak punya kedudukan?",
+   "pilihan": [
+    {
+     "teks": "Ia shilah maushul",
+     "alasan": "Shilah hanya melengkapi makna الَّذِي."
+    },
+    {
+     "teks": "Ia fa'il",
+     "alasan": "Fa'ilnya الَّذِي."
+    },
+    {
+     "teks": "Ia na'at",
+     "alasan": "Na'at berupa jumlah jatuh setelah nakirah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Jumlah حَفِظَهُ اللَّهُ di tengah kalimat disebut apa?",
+   "pilihan": [
+    {
+     "teks": "I'tiradhiyah",
+     "alasan": "Sisipan doa di antara mubtada dan khabar."
+    },
+    {
+     "teks": "Khabar",
+     "alasan": "Khabarnya كَرِيمٌ."
+    },
+    {
+     "teks": "Hal",
+     "alasan": "Ia doa, bukan keadaan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah yang terakhir?",
+   "ar": "جَاءَ الْمُعَلِّمُ يَبْتَسِمُ",
+   "arti": "Guru itu datang tersenyum",
+   "pilihan": [
+    {
+     "teks": "hal",
+     "alasan": "Jatuh setelah isim ma'rifah."
+    },
+    {
+     "teks": "jawab qasam (tanpa kedudukan)",
+     "alasan": "Belum tepat. Jatuh setelah isim ma'rifah."
+    },
+    {
+     "teks": "shilah (tanpa kedudukan)",
+     "alasan": "Belum tepat. Jatuh setelah isim ma'rifah."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Belum tepat. Jatuh setelah isim ma'rifah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah yang terakhir?",
+   "ar": "هَذَا كِتَابٌ يَنْفَعُ",
+   "arti": "Ini buku yang bermanfaat",
+   "pilihan": [
+    {
+     "teks": "na'at",
+     "alasan": "Jatuh setelah isim nakirah."
+    },
+    {
+     "teks": "jawab qasam (tanpa kedudukan)",
+     "alasan": "Belum tepat. Jatuh setelah isim nakirah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Belum tepat. Jatuh setelah isim nakirah."
+    },
+    {
+     "teks": "hal",
+     "alasan": "Belum tepat. Jatuh setelah isim nakirah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah yang terakhir?",
+   "ar": "قَالَ الْوَلَدُ أَنَا جَائِعٌ",
+   "arti": "Anak itu berkata, \"Saya lapar\"",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Isi ucapan setelah قَالَ."
+    },
+    {
+     "teks": "jawab qasam (tanpa kedudukan)",
+     "alasan": "Belum tepat. Isi ucapan setelah قَالَ."
+    },
+    {
+     "teks": "hal",
+     "alasan": "Belum tepat. Isi ucapan setelah قَالَ."
+    },
+    {
+     "teks": "shilah (tanpa kedudukan)",
+     "alasan": "Belum tepat. Isi ucapan setelah قَالَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah yang terakhir?",
+   "ar": "أُحِبُّ الَّذِي يَصْدُقُ",
+   "arti": "Saya menyukai orang yang jujur",
+   "pilihan": [
+    {
+     "teks": "shilah (tanpa kedudukan)",
+     "alasan": "Jatuh setelah isim maushul."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Belum tepat. Jatuh setelah isim maushul."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Belum tepat. Jatuh setelah isim maushul."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Belum tepat. Jatuh setelah isim maushul."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah yang terakhir?",
+   "ar": "وَاللَّهِ لَقَدْ نَجَحْتُ",
+   "arti": "Demi Allah, sungguh aku telah berhasil",
+   "pilihan": [
+    {
+     "teks": "jawab qasam (tanpa kedudukan)",
+     "alasan": "Jatuh setelah sumpah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Belum tepat. Jatuh setelah sumpah."
+    },
+    {
+     "teks": "shilah (tanpa kedudukan)",
+     "alasan": "Belum tepat. Jatuh setelah sumpah."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Belum tepat. Jatuh setelah sumpah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah yang terakhir?",
+   "ar": "كَانَ زَيْدٌ يَقْرَأُ",
+   "arti": "Zaid tadinya membaca",
+   "pilihan": [
+    {
+     "teks": "khabar",
+     "alasan": "Menjadi khabar kana, fi mahalli nashab."
+    },
+    {
+     "teks": "jawab qasam (tanpa kedudukan)",
+     "alasan": "Belum tepat. Menjadi khabar kana, fi mahalli nashab."
+    },
+    {
+     "teks": "shilah (tanpa kedudukan)",
+     "alasan": "Belum tepat. Menjadi khabar kana, fi mahalli nashab."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Belum tepat. Menjadi khabar kana, fi mahalli nashab."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah yang terakhir?",
+   "ar": "خَرَجَ زَيْدٌ وَهُوَ مَسْرُورٌ",
+   "arti": "Zaid keluar sedangkan ia gembira",
+   "pilihan": [
+    {
+     "teks": "hal",
+     "alasan": "Didahului wau hal."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Belum tepat. Didahului wau hal."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Belum tepat. Didahului wau hal."
+    },
+    {
+     "teks": "jawab qasam (tanpa kedudukan)",
+     "alasan": "Belum tepat. Didahului wau hal."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Apa kedudukan jumlah yang terakhir?",
+   "ar": "رَكِبْتُ سَيَّارَةً لَوْنُهَا أَبْيَضُ",
+   "arti": "Saya naik mobil yang warnanya putih",
+   "pilihan": [
+    {
+     "teks": "na'at",
+     "alasan": "Jatuh setelah isim nakirah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Belum tepat. Jatuh setelah isim nakirah."
+    },
+    {
+     "teks": "hal",
+     "alasan": "Belum tepat. Jatuh setelah isim nakirah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Belum tepat. Jatuh setelah isim nakirah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Punya kedudukan i'rab atau tidak?",
+   "ar": "إِنَّ الْعِلْمَ يَنْفَعُ (يَنْفَعُ)",
+   "arti": "Sesungguhnya ilmu itu bermanfaat",
+   "pilihan": [
+    {
+     "teks": "punya kedudukan",
+     "alasan": "Menjadi khabar inna."
+    },
+    {
+     "teks": "tidak punya kedudukan",
+     "alasan": "Belum tepat. Menjadi khabar inna."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Punya kedudukan i'rab atau tidak?",
+   "ar": "طَلَعَتِ الشَّمْسُ",
+   "arti": "Matahari telah terbit",
+   "pilihan": [
+    {
+     "teks": "tidak punya kedudukan",
+     "alasan": "Jumlah pembuka."
+    },
+    {
+     "teks": "punya kedudukan",
+     "alasan": "Belum tepat. Jumlah pembuka."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Punya kedudukan i'rab atau tidak?",
+   "ar": "إِذَا جَاءَ زَيْدٌ أَكْرَمْتُهُ (أَكْرَمْتُهُ)",
+   "arti": "Apabila Zaid datang, aku memuliakannya",
+   "pilihan": [
+    {
+     "teks": "tidak punya kedudukan",
+     "alasan": "Jawab syarat yang tidak menjazmkan."
+    },
+    {
+     "teks": "punya kedudukan",
+     "alasan": "Belum tepat. Jawab syarat yang tidak menjazmkan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Punya kedudukan i'rab atau tidak?",
+   "ar": "إِنْ تَزُرْنِي فَأَنْتَ ضَيْفِي (فَأَنْتَ ضَيْفِي)",
+   "arti": "Jika kamu mengunjungiku, kamu tamuku",
+   "pilihan": [
+    {
+     "teks": "punya kedudukan",
+     "alasan": "Jawab syarat jazm yang memakai fa."
+    },
+    {
+     "teks": "tidak punya kedudukan",
+     "alasan": "Belum tepat. Jawab syarat jazm yang memakai fa."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k18",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Punya kedudukan i'rab atau tidak?",
+   "ar": "جَلَسْتُ حَيْثُ جَلَسَ أَبِي (جَلَسَ أَبِي)",
+   "arti": "Aku duduk di tempat ayahku duduk",
+   "pilihan": [
+    {
+     "teks": "punya kedudukan",
+     "alasan": "Menjadi mudhaf ilaih dari حَيْثُ."
+    },
+    {
+     "teks": "tidak punya kedudukan",
+     "alasan": "Belum tepat. Menjadi mudhaf ilaih dari حَيْثُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k19",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Punya kedudukan i'rab atau tidak?",
+   "ar": "عَرَفْتُ مَنْ كَتَبَ الرِّسَالَةَ (كَتَبَ الرِّسَالَةَ)",
+   "arti": "Aku mengenal orang yang menulis surat itu",
+   "pilihan": [
+    {
+     "teks": "tidak punya kedudukan",
+     "alasan": "Shilah dari مَنْ yang berarti \"orang yang\"."
+    },
+    {
+     "teks": "punya kedudukan",
+     "alasan": "Belum tepat. Shilah dari مَنْ yang berarti \"orang yang\"."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k20",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: apa kedudukan jumlah yang terakhir?",
+   "pasangan": [
+    {
+     "kiri": "خَرَجَ زَيْدٌ وَهُوَ مَسْرُورٌ",
+     "kanan": "hal",
+     "alasan": "Didahului wau hal."
+    },
+    {
+     "kiri": "الطَّالِبُ يَكْتُبُ",
+     "kanan": "khabar",
+     "alasan": "Bisa diganti كَاتِبٌ."
+    },
+    {
+     "kiri": "رَكِبْتُ سَيَّارَةً لَوْنُهَا أَبْيَضُ",
+     "kanan": "na'at",
+     "alasan": "Jatuh setelah isim nakirah."
+    },
+    {
+     "kiri": "قَالَ الْوَلَدُ أَنَا جَائِعٌ",
+     "kanan": "maf'ul bih",
+     "alasan": "Isi ucapan setelah قَالَ."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k21",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "ضَحِكَ",
+     "kanan": "tertawa",
+     "alasan": "Dibaca dhahika."
+    },
+    {
+     "kiri": "بَكَى",
+     "kanan": "menangis",
+     "alasan": "Dibaca bakaa."
+    },
+    {
+     "kiri": "يَنْفَعُ",
+     "kanan": "bermanfaat",
+     "alasan": "Dibaca yanfa'u."
+    },
+    {
+     "kiri": "جَائِعٌ",
+     "kanan": "lapar",
+     "alasan": "Dibaca jaa'i'un."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k22",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "نَجَحَ",
+     "kanan": "berhasil",
+     "alasan": "Dibaca najaha."
+    },
+    {
+     "kiri": "حَيْثُ",
+     "kanan": "di mana, tempat",
+     "alasan": "Dibaca haitsu."
+    },
+    {
+     "kiri": "مَسْرُورٌ",
+     "kanan": "gembira",
+     "alasan": "Dibaca masruurun."
+    },
+    {
+     "kiri": "أَبْيَضُ",
+     "kanan": "putih",
+     "alasan": "Dibaca abyadhu."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k23",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Susun kalimat: \"Orang yang berhasil itu telah datang.\"",
+   "potongan": [
+    "جَاءَ",
+    "الَّذِي",
+    "نَجَحَ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Shilah selalu setelah isim maushul.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k24",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Susun kalimat: \"Ilmu bermanfaat bagi manusia.\"",
+   "potongan": [
+    "الْعِلْمُ",
+    "يَنْفَعُ",
+    "النَّاسَ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Jumlah fi'liyahnya menjadi khabar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k25",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "tanpa-mahall"
+   ],
+   "tanya": "Susun kalimat: \"Saya melihat seorang laki-laki yang sedang membaca.\"",
+   "potongan": [
+    "رَأَيْتُ",
+    "رَجُلًا",
+    "يَقْرَأُ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "يَقْرَأُ menjadi na'at untuk رَجُلًا yang nakirah.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k26",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "ضَحِكَ",
+   "pilihan": [
+    {
+     "teks": "tertawa",
+     "alasan": "ضَحِكَ berarti tertawa."
+    },
+    {
+     "teks": "lapar",
+     "alasan": "Itu arti جَائِعٌ."
+    },
+    {
+     "teks": "di mana, tempat",
+     "alasan": "Itu arti حَيْثُ."
+    },
+    {
+     "teks": "gembira",
+     "alasan": "Itu arti مَسْرُورٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k27",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "بَكَى",
+   "pilihan": [
+    {
+     "teks": "menangis",
+     "alasan": "بَكَى berarti menangis."
+    },
+    {
+     "teks": "bermanfaat",
+     "alasan": "Itu arti يَنْفَعُ."
+    },
+    {
+     "teks": "tertawa",
+     "alasan": "Itu arti ضَحِكَ."
+    },
+    {
+     "teks": "putih",
+     "alasan": "Itu arti أَبْيَضُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k28",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "يَنْفَعُ",
+   "pilihan": [
+    {
+     "teks": "bermanfaat",
+     "alasan": "يَنْفَعُ berarti bermanfaat."
+    },
+    {
+     "teks": "berhasil",
+     "alasan": "Itu arti نَجَحَ."
+    },
+    {
+     "teks": "lapar",
+     "alasan": "Itu arti جَائِعٌ."
+    },
+    {
+     "teks": "gembira",
+     "alasan": "Itu arti مَسْرُورٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "جَائِعٌ",
+   "pilihan": [
+    {
+     "teks": "lapar",
+     "alasan": "جَائِعٌ berarti lapar."
+    },
+    {
+     "teks": "putih",
+     "alasan": "Itu arti أَبْيَضُ."
+    },
+    {
+     "teks": "menangis",
+     "alasan": "Itu arti بَكَى."
+    },
+    {
+     "teks": "bermanfaat",
+     "alasan": "Itu arti يَنْفَعُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "نَجَحَ",
+   "pilihan": [
+    {
+     "teks": "berhasil",
+     "alasan": "نَجَحَ berarti berhasil."
+    },
+    {
+     "teks": "menangis",
+     "alasan": "Itu arti بَكَى."
+    },
+    {
+     "teks": "di mana, tempat",
+     "alasan": "Itu arti حَيْثُ."
+    },
+    {
+     "teks": "putih",
+     "alasan": "Itu arti أَبْيَضُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k31",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "حَيْثُ",
+   "pilihan": [
+    {
+     "teks": "di mana, tempat",
+     "alasan": "حَيْثُ berarti di mana, tempat."
+    },
+    {
+     "teks": "berhasil",
+     "alasan": "Itu arti نَجَحَ."
+    },
+    {
+     "teks": "putih",
+     "alasan": "Itu arti أَبْيَضُ."
+    },
+    {
+     "teks": "tertawa",
+     "alasan": "Itu arti ضَحِكَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L23-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-23"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَسْرُورٌ",
+   "pilihan": [
+    {
+     "teks": "gembira",
+     "alasan": "مَسْرُورٌ berarti gembira."
+    },
+    {
+     "teks": "tertawa",
+     "alasan": "Itu arti ضَحِكَ."
+    },
+    {
+     "teks": "berhasil",
+     "alasan": "Itu arti نَجَحَ."
+    },
+    {
+     "teks": "di mana, tempat",
+     "alasan": "Itu arti حَيْثُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Bisa diganti isim**: punya kedudukan",
+    "يَضْحَكُ"
+   ],
+   [
+    "**Setelah nakirah**: na'at",
+    "رَجُلًا يَقْرَأُ"
+   ],
+   [
+    "**Setelah ma'rifah**: hal",
+    "زَيْدٌ يَضْحَكُ"
+   ],
+   [
+    "**Setelah قَالَ**: maf'ul bih",
+    "إِنِّي مَرِيضٌ"
+   ],
+   [
+    "**Shilah, pembuka, sisipan**: tidak punya",
+    "الَّذِي نَجَحَ"
+   ]
+  ]
+ }
+}

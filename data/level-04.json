@@ -1,0 +1,1484 @@
+{
+ "id": 4,
+ "jenjang": "dasar",
+ "judul": "Isim dhamir dan isim isyarah",
+ "prasyarat": [
+  3
+ ],
+ "tujuan": [
+  "Memakai 14 dhamir sesuai orang dan jumlahnya.",
+  "Mengenali dhamir yang menempel di akhir kata.",
+  "Memilih kata tunjuk yang tepat."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab ma'rifah dan bab mubtada (macam-macam dhamir)"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab nakirah dan ma'rifah, bab isim isyarah"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Dhamir yang berdiri sendiri",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[dhamir]] adalah kata ganti. Bahasa Arab membedakan laki-laki, perempuan, satu, dua, dan banyak, sehingga jumlahnya 14."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Orang",
+      "Satu",
+      "Dua",
+      "Banyak"
+     ],
+     "baris": [
+      [
+       "dia (lk)",
+       "هُوَ",
+       "هُمَا",
+       "هُمْ"
+      ],
+      [
+       "dia (pr)",
+       "هِيَ",
+       "هُمَا",
+       "هُنَّ"
+      ],
+      [
+       "kamu (lk)",
+       "أَنْتَ",
+       "أَنْتُمَا",
+       "أَنْتُمْ"
+      ],
+      [
+       "kamu (pr)",
+       "أَنْتِ",
+       "أَنْتُمَا",
+       "أَنْتُنَّ"
+      ],
+      [
+       "saya, kami",
+       "أَنَا",
+       "نَحْنُ",
+       "نَحْنُ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Orang ketiga disebut [[ghaib]], orang kedua [[mukhathab]], dan orang pertama [[mutakallim]]."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Dhamir yang menempel",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Dhamir juga bisa menempel di akhir kata. Pada isim, artinya \"milik\". Pada fi'il, artinya menjadi sasaran perbuatan. Pada harf, artinya mengikuti harfnya."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Dhamir",
+      "Menempel",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "هُوَ",
+       "كِتَابُهُ",
+       "bukunya (lk)"
+      ],
+      [
+       "هِيَ",
+       "كِتَابُهَا",
+       "bukunya (pr)"
+      ],
+      [
+       "هُمْ",
+       "كِتَابُهُمْ",
+       "buku mereka (lk)"
+      ],
+      [
+       "أَنْتَ",
+       "كِتَابُكَ",
+       "bukumu (lk)"
+      ],
+      [
+       "أَنْتِ",
+       "كِتَابُكِ",
+       "bukumu (pr)"
+      ],
+      [
+       "أَنَا",
+       "كِتَابِي",
+       "bukuku"
+      ],
+      [
+       "نَحْنُ",
+       "كِتَابُنَا",
+       "buku kami"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Contoh pada fi'il: نَصَرَهُ (dia menolongnya). Contoh pada harf: مِنْهُ (darinya), لَكَ (untukmu)."
+    },
+    {
+     "t": "catatan",
+     "isi": "Isim yang sudah ditempeli dhamir tidak boleh beralif lam dan tidak bertanwin."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Isim isyarah: kata tunjuk",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[isim isyarah]] berubah mengikuti jenis dan jumlah benda yang ditunjuk."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Untuk",
+      "Dekat (ini)",
+      "Jauh (itu)"
+     ],
+     "baris": [
+      [
+       "satu mudzakkar",
+       "هَذَا",
+       "ذَلِكَ"
+      ],
+      [
+       "satu muannats",
+       "هَذِهِ",
+       "تِلْكَ"
+      ],
+      [
+       "dua mudzakkar",
+       "هَذَانِ",
+       "ذَانِكَ"
+      ],
+      [
+       "dua muannats",
+       "هَاتَانِ",
+       "تَانِكَ"
+      ],
+      [
+       "banyak",
+       "هَؤُلَاءِ",
+       "أُولَئِكَ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "هَؤُلَاءِ dan أُولَئِكَ dipakai untuk laki-laki maupun perempuan. Untuk jamak benda mati, pakai هَذِهِ atau تِلْكَ: هَذِهِ كُتُبٌ (ini buku-buku)."
+    },
+    {
+     "t": "catatan",
+     "isi": "Pada هَذَا, هَذِهِ, dan ذَلِكَ, bunyi a pertama dibaca **panjang** meskipun alifnya tidak ditulis: haadzaa, haadzihi, dzaalika."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "هُوَ طَالِبٌ",
+   "arti": "Dia (lk) seorang siswa.",
+   "ket": "",
+   "status": "diperiksa-penyusun",
+   "baca": "huwa thaalibun"
+  },
+  {
+   "ar": "هِيَ طَالِبَةٌ",
+   "arti": "Dia (pr) seorang siswi.",
+   "ket": "",
+   "status": "diperiksa-penyusun",
+   "baca": "hiya thaalibatun"
+  },
+  {
+   "ar": "نَحْنُ مُسْلِمُونَ",
+   "arti": "Kami orang-orang muslim.",
+   "ket": "",
+   "status": "diperiksa-penyusun",
+   "baca": "nahnu muslimuuna"
+  },
+  {
+   "ar": "هَذَا كِتَابِي",
+   "arti": "Ini bukuku.",
+   "ket": "ya sambung berarti milik saya",
+   "status": "diperiksa-penyusun",
+   "baca": "haadzaa kitaabii"
+  },
+  {
+   "ar": "تِلْكَ مَدْرَسَتُنَا",
+   "arti": "Itu sekolah kami.",
+   "ket": "muannats dan jauh",
+   "status": "diperiksa-penyusun",
+   "baca": "tilka madrasatunaa"
+  },
+  {
+   "ar": "هَؤُلَاءِ مُعَلِّمُونَ",
+   "arti": "Mereka ini para guru.",
+   "ket": "",
+   "status": "diperiksa-penyusun",
+   "baca": "haa'ulaa'i mu'allimuuna"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Memakai هَذَا untuk semua benda",
+   "salah": "هَذَا سَيَّارَةٌ",
+   "benar": "هَذِهِ سَيَّارَةٌ",
+   "alasan": "Kata tunjuk mengikuti jenis benda. سَيَّارَةٌ muannats."
+  },
+  {
+   "judul": "Menggabungkan alif lam dengan dhamir",
+   "salah": "الْكِتَابُهُ",
+   "benar": "كِتَابُهُ",
+   "alasan": "Keduanya sama-sama membuat kata menjadi tertentu, jadi tidak dipakai bersamaan."
+  },
+  {
+   "judul": "Tertukar هُمْ dan هُمَا",
+   "salah": "هُمْ untuk dua orang",
+   "benar": "هُمَا untuk dua, هُمْ untuk tiga atau lebih",
+   "alasan": "Bahasa Arab membedakan dua dan banyak."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L04-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Dhamir untuk \"mereka (banyak perempuan)\" adalah ...",
+   "pilihan": [
+    {
+     "teks": "هُنَّ",
+     "alasan": "Orang ketiga, perempuan, tiga atau lebih."
+    },
+    {
+     "teks": "هُمْ",
+     "alasan": "Ini untuk banyak laki-laki."
+    },
+    {
+     "teks": "أَنْتُنَّ",
+     "alasan": "Ini \"kalian perempuan\"."
+    },
+    {
+     "teks": "هُمَا",
+     "alasan": "Ini untuk dua orang."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "isyarah"
+   ],
+   "tanya": "Mengapa \"ini buku-buku\" memakai هَذِهِ, bukan هَؤُلَاءِ?",
+   "pilihan": [
+    {
+     "teks": "Jamak benda mati diperlakukan seperti muannats mufrad",
+     "alasan": "Contohnya هَذِهِ كُتُبٌ."
+    },
+    {
+     "teks": "Karena كِتَابٌ muannats",
+     "alasan": "كِتَابٌ mudzakkar."
+    },
+    {
+     "teks": "Karena bukunya hanya satu",
+     "alasan": "كُتُبٌ adalah jamak."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Siapa yang dimaksud?",
+   "ar": "هُوَ",
+   "pilihan": [
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Orang ketiga, satu, laki-laki."
+    },
+    {
+     "teks": "saya",
+     "alasan": "Belum tepat. Orang ketiga, satu, laki-laki."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. Orang ketiga, satu, laki-laki."
+    },
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Belum tepat. Orang ketiga, satu, laki-laki."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Dhamir sambung ini menunjuk siapa?",
+   "ar": "رَبُّنَا",
+   "arti": "Tuhan kami",
+   "pilihan": [
+    {
+     "teks": "kami atau kita",
+     "alasan": "نَا berasal dari نَحْنُ."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. نَا berasal dari نَحْنُ."
+    },
+    {
+     "teks": "dia perempuan",
+     "alasan": "Belum tepat. نَا berasal dari نَحْنُ."
+    },
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Belum tepat. نَا berasal dari نَحْنُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: siapa yang dimaksud?",
+   "pasangan": [
+    {
+     "kiri": "هُنَّ",
+     "kanan": "mereka perempuan",
+     "alasan": "Orang ketiga, banyak, perempuan."
+    },
+    {
+     "kiri": "أَنْتَ",
+     "kanan": "kamu laki-laki",
+     "alasan": "Orang kedua, satu, laki-laki."
+    },
+    {
+     "kiri": "نَحْنُ",
+     "kanan": "kami atau kita",
+     "alasan": "Orang pertama, lebih dari satu."
+    },
+    {
+     "kiri": "هُوَ",
+     "kanan": "dia laki-laki",
+     "alasan": "Orang ketiga, satu, laki-laki."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l06",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "هَؤُلَاءِ",
+     "kanan": "mereka ini",
+     "alasan": "Dibaca haa'ulaa'i."
+    },
+    {
+     "kiri": "أُولَئِكَ",
+     "kanan": "mereka itu",
+     "alasan": "Dibaca ulaa'ika."
+    },
+    {
+     "kiri": "نَصَرَ",
+     "kanan": "telah menolong",
+     "alasan": "Dibaca nashara."
+    },
+    {
+     "kiri": "لَكَ",
+     "kanan": "untukmu",
+     "alasan": "Dibaca laka."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l07",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "isyarah"
+   ],
+   "tanya": "Susun kalimat: \"Ini bukuku.\"",
+   "potongan": [
+    "هَذَا",
+    "كِتَابِي"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "كِتَابٌ mudzakkar, jadi memakai هَذَا.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l08",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Beri harakat agar dibaca \"tilka\" (itu (pr))",
+   "jawabanSah": [
+    "تِلْكَ"
+   ],
+   "penjelasan": "تِلْكَ berarti itu (pr).",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "ذَلِكَ",
+   "pilihan": [
+    {
+     "teks": "itu (lk)",
+     "alasan": "ذَلِكَ berarti itu (lk)."
+    },
+    {
+     "teks": "ini (pr)",
+     "alasan": "Itu arti هَذِهِ."
+    },
+    {
+     "teks": "ini (lk)",
+     "alasan": "Itu arti هَذَا."
+    },
+    {
+     "teks": "untukmu",
+     "alasan": "Itu arti لَكَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "تِلْكَ",
+   "pilihan": [
+    {
+     "teks": "itu (pr)",
+     "alasan": "تِلْكَ berarti itu (pr)."
+    },
+    {
+     "teks": "untukmu",
+     "alasan": "Itu arti لَكَ."
+    },
+    {
+     "teks": "ini (lk)",
+     "alasan": "Itu arti هَذَا."
+    },
+    {
+     "teks": "mereka ini",
+     "alasan": "Itu arti هَؤُلَاءِ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "هَؤُلَاءِ",
+   "pilihan": [
+    {
+     "teks": "mereka ini",
+     "alasan": "هَؤُلَاءِ berarti mereka ini."
+    },
+    {
+     "teks": "itu (lk)",
+     "alasan": "Itu arti ذَلِكَ."
+    },
+    {
+     "teks": "telah menolong",
+     "alasan": "Itu arti نَصَرَ."
+    },
+    {
+     "teks": "ini (pr)",
+     "alasan": "Itu arti هَذِهِ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Apa beda أَنْتَ dan أَنْتِ?",
+   "pilihan": [
+    {
+     "teks": "أَنْتَ untuk laki-laki, أَنْتِ untuk perempuan",
+     "alasan": "Hanya harakat terakhirnya yang membedakan."
+    },
+    {
+     "teks": "أَنْتَ satu orang, أَنْتِ banyak",
+     "alasan": "Keduanya untuk satu orang."
+    },
+    {
+     "teks": "Tidak ada bedanya",
+     "alasan": "Fathah dan kasrah di akhir membedakan jenis kelamin."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Bagaimana menulis \"rumah kami\"?",
+   "pilihan": [
+    {
+     "teks": "بَيْتُنَا",
+     "alasan": "نَا adalah bentuk sambung dari نَحْنُ."
+    },
+    {
+     "teks": "بَيْتُهُمْ",
+     "alasan": "Ini rumah mereka."
+    },
+    {
+     "teks": "الْبَيْتُنَا",
+     "alasan": "Isim yang ditempeli dhamir tidak beralif lam."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "مَدْرَسَتُهَا berarti apa?",
+   "pilihan": [
+    {
+     "teks": "Sekolahnya (milik perempuan)",
+     "alasan": "هَا adalah bentuk sambung dari هِيَ."
+    },
+    {
+     "teks": "Sekolahnya (milik laki-laki)",
+     "alasan": "Itu مَدْرَسَتُهُ."
+    },
+    {
+     "teks": "Sekolahku",
+     "alasan": "Itu مَدْرَسَتِي."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Dhamir pada كِتَابُكِ menunjuk siapa?",
+   "pilihan": [
+    {
+     "teks": "Kamu perempuan",
+     "alasan": "Kasrah pada كِ menandakan perempuan."
+    },
+    {
+     "teks": "Kamu laki-laki",
+     "alasan": "Itu كَ dengan fathah."
+    },
+    {
+     "teks": "Dia perempuan",
+     "alasan": "Itu هَا."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "isyarah"
+   ],
+   "tanya": "Lengkapi: ... مَدْرَسَةٌ (ini sekolah)",
+   "pilihan": [
+    {
+     "teks": "هَذِهِ",
+     "alasan": "مَدْرَسَةٌ muannats dan dekat."
+    },
+    {
+     "teks": "هَذَا",
+     "alasan": "Ini untuk mudzakkar."
+    },
+    {
+     "teks": "هَؤُلَاءِ",
+     "alasan": "Ini untuk orang banyak."
+    },
+    {
+     "teks": "ذَلِكَ",
+     "alasan": "Ini untuk mudzakkar yang jauh."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "isyarah"
+   ],
+   "tanya": "Kata tunjuk apa untuk \"itu (banyak orang)\"?",
+   "pilihan": [
+    {
+     "teks": "أُولَئِكَ",
+     "alasan": "Untuk jamak yang jauh."
+    },
+    {
+     "teks": "هَؤُلَاءِ",
+     "alasan": "Ini untuk jamak yang dekat."
+    },
+    {
+     "teks": "تِلْكَ",
+     "alasan": "Ini untuk satu muannats yang jauh."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Siapa yang dimaksud?",
+   "ar": "هِيَ",
+   "pilihan": [
+    {
+     "teks": "dia perempuan",
+     "alasan": "Orang ketiga, satu, perempuan."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. Orang ketiga, satu, perempuan."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. Orang ketiga, satu, perempuan."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. Orang ketiga, satu, perempuan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Siapa yang dimaksud?",
+   "ar": "هُمْ",
+   "pilihan": [
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Orang ketiga, banyak, laki-laki."
+    },
+    {
+     "teks": "dia perempuan",
+     "alasan": "Belum tepat. Orang ketiga, banyak, laki-laki."
+    },
+    {
+     "teks": "saya",
+     "alasan": "Belum tepat. Orang ketiga, banyak, laki-laki."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. Orang ketiga, banyak, laki-laki."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Siapa yang dimaksud?",
+   "ar": "أَنْتَ",
+   "pilihan": [
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Orang kedua, satu, laki-laki."
+    },
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Belum tepat. Orang kedua, satu, laki-laki."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. Orang kedua, satu, laki-laki."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. Orang kedua, satu, laki-laki."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Siapa yang dimaksud?",
+   "ar": "أَنْتُمْ",
+   "pilihan": [
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Orang kedua, banyak, laki-laki."
+    },
+    {
+     "teks": "mereka perempuan",
+     "alasan": "Belum tepat. Orang kedua, banyak, laki-laki."
+    },
+    {
+     "teks": "dia perempuan",
+     "alasan": "Belum tepat. Orang kedua, banyak, laki-laki."
+    },
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Belum tepat. Orang kedua, banyak, laki-laki."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Siapa yang dimaksud?",
+   "ar": "نَحْنُ",
+   "pilihan": [
+    {
+     "teks": "kami atau kita",
+     "alasan": "Orang pertama, lebih dari satu."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. Orang pertama, lebih dari satu."
+    },
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Belum tepat. Orang pertama, lebih dari satu."
+    },
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Belum tepat. Orang pertama, lebih dari satu."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Siapa yang dimaksud?",
+   "ar": "أَنَا",
+   "pilihan": [
+    {
+     "teks": "saya",
+     "alasan": "Orang pertama, satu."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. Orang pertama, satu."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. Orang pertama, satu."
+    },
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Belum tepat. Orang pertama, satu."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Siapa yang dimaksud?",
+   "ar": "هُنَّ",
+   "pilihan": [
+    {
+     "teks": "mereka perempuan",
+     "alasan": "Orang ketiga, banyak, perempuan."
+    },
+    {
+     "teks": "dia perempuan",
+     "alasan": "Belum tepat. Orang ketiga, banyak, perempuan."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. Orang ketiga, banyak, perempuan."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. Orang ketiga, banyak, perempuan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Dhamir sambung ini menunjuk siapa?",
+   "ar": "قَلَمُهُ",
+   "arti": "penanya",
+   "pilihan": [
+    {
+     "teks": "dia laki-laki",
+     "alasan": "هُ berasal dari هُوَ."
+    },
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Belum tepat. هُ berasal dari هُوَ."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. هُ berasal dari هُوَ."
+    },
+    {
+     "teks": "saya",
+     "alasan": "Belum tepat. هُ berasal dari هُوَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Dhamir sambung ini menunjuk siapa?",
+   "ar": "قَلَمُهَا",
+   "arti": "penanya",
+   "pilihan": [
+    {
+     "teks": "dia perempuan",
+     "alasan": "هَا berasal dari هِيَ."
+    },
+    {
+     "teks": "saya",
+     "alasan": "Belum tepat. هَا berasal dari هِيَ."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. هَا berasal dari هِيَ."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. هَا berasal dari هِيَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Dhamir sambung ini menunjuk siapa?",
+   "ar": "قَلَمِي",
+   "arti": "penaku",
+   "pilihan": [
+    {
+     "teks": "saya",
+     "alasan": "Ya di akhir berarti milik saya."
+    },
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Belum tepat. Ya di akhir berarti milik saya."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. Ya di akhir berarti milik saya."
+    },
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Belum tepat. Ya di akhir berarti milik saya."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Dhamir sambung ini menunjuk siapa?",
+   "ar": "بَيْتُكَ",
+   "arti": "rumahmu",
+   "pilihan": [
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "كَ dengan fathah untuk laki-laki."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. كَ dengan fathah untuk laki-laki."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. كَ dengan fathah untuk laki-laki."
+    },
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Belum tepat. كَ dengan fathah untuk laki-laki."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k18",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Dhamir sambung ini menunjuk siapa?",
+   "ar": "بَيْتُهُمْ",
+   "arti": "rumah mereka",
+   "pilihan": [
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "هُمْ untuk banyak laki-laki."
+    },
+    {
+     "teks": "dia perempuan",
+     "alasan": "Belum tepat. هُمْ untuk banyak laki-laki."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. هُمْ untuk banyak laki-laki."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. هُمْ untuk banyak laki-laki."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k19",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "dhamir-pisah"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: siapa yang dimaksud?",
+   "pasangan": [
+    {
+     "kiri": "نَحْنُ",
+     "kanan": "kami atau kita",
+     "alasan": "Orang pertama, lebih dari satu."
+    },
+    {
+     "kiri": "هُمْ",
+     "kanan": "mereka laki-laki",
+     "alasan": "Orang ketiga, banyak, laki-laki."
+    },
+    {
+     "kiri": "هُوَ",
+     "kanan": "dia laki-laki",
+     "alasan": "Orang ketiga, satu, laki-laki."
+    },
+    {
+     "kiri": "أَنَا",
+     "kanan": "saya",
+     "alasan": "Orang pertama, satu."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k20",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: dhamir sambung ini menunjuk siapa?",
+   "pasangan": [
+    {
+     "kiri": "رَبُّنَا",
+     "kanan": "kami atau kita",
+     "alasan": "نَا berasal dari نَحْنُ."
+    },
+    {
+     "kiri": "قَلَمُهَا",
+     "kanan": "dia perempuan",
+     "alasan": "هَا berasal dari هِيَ."
+    },
+    {
+     "kiri": "بَيْتُكَ",
+     "kanan": "kamu laki-laki",
+     "alasan": "كَ dengan fathah untuk laki-laki."
+    },
+    {
+     "kiri": "قَلَمِي",
+     "kanan": "saya",
+     "alasan": "Ya di akhir berarti milik saya."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k21",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "dhamir-sambung"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: dhamir sambung ini menunjuk siapa?",
+   "pasangan": [
+    {
+     "kiri": "قَلَمُهَا",
+     "kanan": "dia perempuan",
+     "alasan": "هَا berasal dari هِيَ."
+    },
+    {
+     "kiri": "بَيْتُكَ",
+     "kanan": "kamu laki-laki",
+     "alasan": "كَ dengan fathah untuk laki-laki."
+    },
+    {
+     "kiri": "قَلَمِي",
+     "kanan": "saya",
+     "alasan": "Ya di akhir berarti milik saya."
+    },
+    {
+     "kiri": "بَيْتُهُمْ",
+     "kanan": "mereka laki-laki",
+     "alasan": "هُمْ untuk banyak laki-laki."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k22",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "هَذَا",
+     "kanan": "ini (lk)",
+     "alasan": "Dibaca haadzaa."
+    },
+    {
+     "kiri": "هَذِهِ",
+     "kanan": "ini (pr)",
+     "alasan": "Dibaca haadzihi."
+    },
+    {
+     "kiri": "ذَلِكَ",
+     "kanan": "itu (lk)",
+     "alasan": "Dibaca dzaalika."
+    },
+    {
+     "kiri": "تِلْكَ",
+     "kanan": "itu (pr)",
+     "alasan": "Dibaca tilka."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k23",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "isyarah"
+   ],
+   "tanya": "Susun kalimat: \"Itu sekolah kami.\"",
+   "potongan": [
+    "تِلْكَ",
+    "مَدْرَسَتُنَا"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "مَدْرَسَةٌ muannats dan jauh, jadi memakai تِلْكَ.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k24",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "isyarah"
+   ],
+   "tanya": "Susun kalimat: \"Kami orang-orang muslim.\"",
+   "potongan": [
+    "نَحْنُ",
+    "مُسْلِمُونَ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "نَحْنُ jamak, jadi kata sesudahnya juga jamak.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k25",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Beri harakat agar dibaca \"nashara\" (telah menolong)",
+   "jawabanSah": [
+    "نَصَرَ"
+   ],
+   "penjelasan": "نَصَرَ berarti telah menolong.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k26",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Beri harakat agar dibaca \"laka\" (untukmu)",
+   "jawabanSah": [
+    "لَكَ"
+   ],
+   "penjelasan": "لَكَ berarti untukmu.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k27",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "هَذَا",
+   "pilihan": [
+    {
+     "teks": "ini (lk)",
+     "alasan": "هَذَا berarti ini (lk)."
+    },
+    {
+     "teks": "itu (lk)",
+     "alasan": "Itu arti ذَلِكَ."
+    },
+    {
+     "teks": "mereka itu",
+     "alasan": "Itu arti أُولَئِكَ."
+    },
+    {
+     "teks": "untukmu",
+     "alasan": "Itu arti لَكَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k28",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "هَذِهِ",
+   "pilihan": [
+    {
+     "teks": "ini (pr)",
+     "alasan": "هَذِهِ berarti ini (pr)."
+    },
+    {
+     "teks": "itu (lk)",
+     "alasan": "Itu arti ذَلِكَ."
+    },
+    {
+     "teks": "telah menolong",
+     "alasan": "Itu arti نَصَرَ."
+    },
+    {
+     "teks": "mereka itu",
+     "alasan": "Itu arti أُولَئِكَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "ذَلِكَ",
+   "pilihan": [
+    {
+     "teks": "itu (lk)",
+     "alasan": "ذَلِكَ berarti itu (lk)."
+    },
+    {
+     "teks": "ini (pr)",
+     "alasan": "Itu arti هَذِهِ."
+    },
+    {
+     "teks": "ini (lk)",
+     "alasan": "Itu arti هَذَا."
+    },
+    {
+     "teks": "untukmu",
+     "alasan": "Itu arti لَكَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "تِلْكَ",
+   "pilihan": [
+    {
+     "teks": "itu (pr)",
+     "alasan": "تِلْكَ berarti itu (pr)."
+    },
+    {
+     "teks": "untukmu",
+     "alasan": "Itu arti لَكَ."
+    },
+    {
+     "teks": "ini (lk)",
+     "alasan": "Itu arti هَذَا."
+    },
+    {
+     "teks": "mereka ini",
+     "alasan": "Itu arti هَؤُلَاءِ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k31",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "هَؤُلَاءِ",
+   "pilihan": [
+    {
+     "teks": "mereka ini",
+     "alasan": "هَؤُلَاءِ berarti mereka ini."
+    },
+    {
+     "teks": "itu (lk)",
+     "alasan": "Itu arti ذَلِكَ."
+    },
+    {
+     "teks": "telah menolong",
+     "alasan": "Itu arti نَصَرَ."
+    },
+    {
+     "teks": "ini (pr)",
+     "alasan": "Itu arti هَذِهِ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L04-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-04"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "أُولَئِكَ",
+   "pilihan": [
+    {
+     "teks": "mereka itu",
+     "alasan": "أُولَئِكَ berarti mereka itu."
+    },
+    {
+     "teks": "itu (lk)",
+     "alasan": "Itu arti ذَلِكَ."
+    },
+    {
+     "teks": "untukmu",
+     "alasan": "Itu arti لَكَ."
+    },
+    {
+     "teks": "mereka ini",
+     "alasan": "Itu arti هَؤُلَاءِ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Dia, mereka**: هُوَ هِيَ هُمْ",
+    "هُوَ"
+   ],
+   [
+    "**Kamu, kalian**: أَنْتَ أَنْتِ أَنْتُمْ",
+    "أَنْتَ"
+   ],
+   [
+    "**Saya, kami**: أَنَا نَحْنُ",
+    "أَنَا"
+   ],
+   [
+    "**Milik**: هُ هَا كَ ي نَا",
+    "كِتَابُهُ"
+   ],
+   [
+    "**Ini**: هَذَا هَذِهِ هَؤُلَاءِ",
+    "هَذَا"
+   ],
+   [
+    "**Itu**: ذَلِكَ تِلْكَ أُولَئِكَ",
+    "ذَلِكَ"
+   ]
+  ]
+ }
+}

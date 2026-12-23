@@ -1,0 +1,1735 @@
+{
+ "id": 6,
+ "jenjang": "dasar",
+ "judul": "Fi'il madhi: tasrif 14 dhamir",
+ "prasyarat": [
+  4
+ ],
+ "tujuan": [
+  "Mentasrif fi'il madhi untuk 14 dhamir.",
+  "Mengetahui pelaku hanya dari akhiran fi'il."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Amtsilah At-Tashrifiyyah",
+   "bab": "tashrif lughawi fi'il madhi"
+  },
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab af'al"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Apa itu fi'il madhi?",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[fi'il madhi]] adalah kata kerja untuk perbuatan yang **sudah terjadi**. Bentuk dasarnya untuk \"dia laki-laki\": كَتَبَ, artinya \"dia telah menulis\"."
+    },
+    {
+     "t": "p",
+     "isi": "Fi'il madhi bersifat [[mabni]]. Huruf akhirnya berubah hanya karena akhiran yang menempel, bukan karena kedudukan dalam kalimat."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Akhir",
+      "Kapan",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "fathah",
+       "tanpa akhiran, atau dengan alif dan ta sukun",
+       "كَتَبَ، كَتَبَتْ"
+      ],
+      [
+       "dhammah",
+       "bertemu wau jamak",
+       "كَتَبُوا"
+      ],
+      [
+       "sukun",
+       "bertemu akhiran berharakat",
+       "كَتَبْتُ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Alif di akhir كَتَبُوا tidak dibaca. Fungsinya hanya pembeda bahwa wau itu wau jamak."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Akhiran untuk \"dia\" dan \"mereka\"",
+   "isi": [
+    {
+     "t": "tabel",
+     "kepala": [
+      "Dhamir",
+      "Akhiran",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "هُوَ",
+       "tanpa akhiran",
+       "كَتَبَ"
+      ],
+      [
+       "هُمَا (lk)",
+       "ا",
+       "كَتَبَا"
+      ],
+      [
+       "هُمْ",
+       "وا",
+       "كَتَبُوا"
+      ],
+      [
+       "هِيَ",
+       "تْ",
+       "كَتَبَتْ"
+      ],
+      [
+       "هُمَا (pr)",
+       "تَا",
+       "كَتَبَتَا"
+      ],
+      [
+       "هُنَّ",
+       "نَ",
+       "كَتَبْنَ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Akhiran selain ta sukun adalah dhamir yang menjadi pelaku."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Akhiran untuk \"kamu\", \"saya\", \"kami\"",
+   "isi": [
+    {
+     "t": "tabel",
+     "kepala": [
+      "Dhamir",
+      "Akhiran",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "أَنْتَ",
+       "تَ",
+       "كَتَبْتَ"
+      ],
+      [
+       "أَنْتُمَا",
+       "تُمَا",
+       "كَتَبْتُمَا"
+      ],
+      [
+       "أَنْتُمْ",
+       "تُمْ",
+       "كَتَبْتُمْ"
+      ],
+      [
+       "أَنْتِ",
+       "تِ",
+       "كَتَبْتِ"
+      ],
+      [
+       "أَنْتُنَّ",
+       "تُنَّ",
+       "كَتَبْتُنَّ"
+      ],
+      [
+       "أَنَا",
+       "تُ",
+       "كَتَبْتُ"
+      ],
+      [
+       "نَحْنُ",
+       "نَا",
+       "كَتَبْنَا"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Kuncinya ada pada harakat ta: **تُ saya, تَ kamu laki-laki, تِ kamu perempuan**."
+    },
+    {
+     "t": "catatan",
+     "isi": "Bedakan كَتَبَتْ (dia perempuan) dengan كَتَبْتَ (kamu laki-laki). Letak sukunnya berbeda."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "كَتَبَتْ زَيْنَبُ الدَّرْسَ",
+   "arti": "Zainab telah menulis pelajaran.",
+   "ket": "",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "ذَهَبْتُ إِلَى الْمَدْرَسَةِ",
+   "arti": "Saya telah pergi ke sekolah.",
+   "ket": "",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "جَلَسُوا فِي الْمَسْجِدِ",
+   "arti": "Mereka telah duduk di masjid.",
+   "ket": "",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "هَلْ فَهِمْتَ الدَّرْسَ",
+   "arti": "Apakah kamu telah memahami pelajaran itu?",
+   "ket": "",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "خَرَجْنَا مِنَ الْبَيْتِ",
+   "arti": "Kami telah keluar dari rumah.",
+   "ket": "",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Tertukar نَ dan نَا",
+   "salah": "كَتَبْنَ untuk \"kami\"",
+   "benar": "كَتَبْنَا untuk \"kami\"",
+   "alasan": "نَ pendek untuk mereka perempuan, نَا panjang untuk kami."
+  },
+  {
+   "judul": "Lupa alif pada wau jamak",
+   "salah": "كَتَبُو",
+   "benar": "كَتَبُوا",
+   "alasan": "Alif ditulis walaupun tidak dibaca."
+  },
+  {
+   "judul": "Tidak menyukun huruf sebelum ta",
+   "salah": "كَتَبَتُ untuk \"saya\"",
+   "benar": "كَتَبْتُ",
+   "alasan": "Huruf akhir fi'il disukun jika bertemu akhiran berharakat."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L06-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi"
+   ],
+   "tanya": "Fi'il madhi كَتَبُوا mabni atas apa?",
+   "pilihan": [
+    {
+     "teks": "Dhammah",
+     "alasan": "Karena bertemu wau jamak."
+    },
+    {
+     "teks": "Fathah",
+     "alasan": "Fathah untuk bentuk seperti كَتَبَ."
+    },
+    {
+     "teks": "Sukun",
+     "alasan": "Sukun untuk bentuk seperti كَتَبْتُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Apa beda جَلَسَتْ dan جَلَسْتَ?",
+   "pilihan": [
+    {
+     "teks": "Yang pertama dia (pr), yang kedua kamu (lk)",
+     "alasan": "Ta sukun untuk هِيَ, ta berfathah untuk أَنْتَ."
+    },
+    {
+     "teks": "Keduanya sama",
+     "alasan": "Letak sukunnya berbeda."
+    },
+    {
+     "teks": "Yang pertama saya, yang kedua kamu",
+     "alasan": "\"Saya\" memakai تُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "خَرَجُوا",
+   "arti": "telah keluar",
+   "pilihan": [
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Wau jamak menunjukkan هُمْ."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. Wau jamak menunjukkan هُمْ."
+    },
+    {
+     "teks": "dia perempuan",
+     "alasan": "Belum tepat. Wau jamak menunjukkan هُمْ."
+    },
+    {
+     "teks": "mereka berdua laki-laki",
+     "alasan": "Belum tepat. Wau jamak menunjukkan هُمْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "جَلَسْتِ",
+   "arti": "telah duduk",
+   "pilihan": [
+    {
+     "teks": "kamu perempuan",
+     "alasan": "Ta berkasrah untuk أَنْتِ."
+    },
+    {
+     "teks": "saya",
+     "alasan": "Belum tepat. Ta berkasrah untuk أَنْتِ."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. Ta berkasrah untuk أَنْتِ."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. Ta berkasrah untuk أَنْتِ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: siapa pelakunya?",
+   "pasangan": [
+    {
+     "kiri": "نَصَرْنَا",
+     "kanan": "kami atau kita",
+     "alasan": "نَا untuk نَحْنُ."
+    },
+    {
+     "kiri": "جَلَسْتِ",
+     "kanan": "kamu perempuan",
+     "alasan": "Ta berkasrah untuk أَنْتِ."
+    },
+    {
+     "kiri": "خَرَجَتْ",
+     "kanan": "dia perempuan",
+     "alasan": "Ta sukun menunjukkan هِيَ."
+    },
+    {
+     "kiri": "فَهِمَ",
+     "kanan": "dia laki-laki",
+     "alasan": "Tanpa akhiran, pelakunya هُوَ."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l06",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Lengkapi tasrif كَتَبَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "كَتَبَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "كَتَبَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "كَتَبُوا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "كَتَبَتْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "كَتَبَتَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "كَتَبْنَ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "كَتَبْتُنَّ",
+    "كَتَبْتُ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l07",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Lengkapi tasrif كَتَبَ: madhi",
+   "baris": [
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "كَتَبْتَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "كَتَبْتُمَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "كَتَبْتُمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "كَتَبْتِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "كَتَبْتُمَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "كَتَبْتُنَّ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنَا",
+     "arti": "saya",
+     "bentuk": "كَتَبْتُ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "كَتَبَا",
+    "كَتَبَتْ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l08",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Lengkapi tasrif نَصَرَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "نَصَرَتَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "نَصَرْنَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "نَصَرْتَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "نَصَرْتُمَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "نَصَرْتُمْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "نَصَرْتِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "نَصَرْتُمَا",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "نَصَرْتُ",
+    "نَصَرُوا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "فَهِمَ",
+   "pilihan": [
+    {
+     "teks": "telah memahami",
+     "alasan": "فَهِمَ berarti telah memahami."
+    },
+    {
+     "teks": "telah menolong",
+     "alasan": "Itu arti نَصَرَ."
+    },
+    {
+     "teks": "telah keluar",
+     "alasan": "Itu arti خَرَجَ."
+    },
+    {
+     "teks": "pelajaran itu",
+     "alasan": "Itu arti الدَّرْسُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "الدَّرْسُ",
+   "pilihan": [
+    {
+     "teks": "pelajaran itu",
+     "alasan": "الدَّرْسُ berarti pelajaran itu."
+    },
+    {
+     "teks": "mereka telah duduk",
+     "alasan": "Itu arti جَلَسُوا."
+    },
+    {
+     "teks": "telah keluar",
+     "alasan": "Itu arti خَرَجَ."
+    },
+    {
+     "teks": "telah menolong",
+     "alasan": "Itu arti نَصَرَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "ذَهَبْنَا",
+   "pilihan": [
+    {
+     "teks": "kami telah pergi",
+     "alasan": "ذَهَبْنَا berarti kami telah pergi."
+    },
+    {
+     "teks": "mereka telah duduk",
+     "alasan": "Itu arti جَلَسُوا."
+    },
+    {
+     "teks": "telah menolong",
+     "alasan": "Itu arti نَصَرَ."
+    },
+    {
+     "teks": "pelajaran itu",
+     "alasan": "Itu arti الدَّرْسُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi"
+   ],
+   "tanya": "Mengapa ada alif di akhir ذَهَبُوا?",
+   "pilihan": [
+    {
+     "teks": "Pembeda wau jamak, tidak dibaca",
+     "alasan": "Dibaca dzahabuu."
+    },
+    {
+     "teks": "Tanda dua orang",
+     "alasan": "Untuk dua orang: ذَهَبَا."
+    },
+    {
+     "teks": "Tanda bacaan panjang aa",
+     "alasan": "Yang dibaca panjang adalah uu."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Apa bentuk madhi جَلَسَ untuk هُنَّ?",
+   "pilihan": [
+    {
+     "teks": "جَلَسْنَ",
+     "alasan": "Huruf akhir disukun lalu ditambah نَ."
+    },
+    {
+     "teks": "جَلَسُوا",
+     "alasan": "Ini untuk هُمْ."
+    },
+    {
+     "teks": "جَلَسَتْ",
+     "alasan": "Ini untuk هِيَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "فَهِمْتِ berarti apa?",
+   "pilihan": [
+    {
+     "teks": "Kamu (pr) telah memahami",
+     "alasan": "Ta berkasrah untuk أَنْتِ."
+    },
+    {
+     "teks": "Saya telah memahami",
+     "alasan": "Itu فَهِمْتُ."
+    },
+    {
+     "teks": "Dia (pr) telah memahami",
+     "alasan": "Itu فَهِمَتْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "\"Kami telah pergi\" adalah ...",
+   "pilihan": [
+    {
+     "teks": "ذَهَبْنَا",
+     "alasan": "نَا untuk نَحْنُ."
+    },
+    {
+     "teks": "ذَهَبْنَ",
+     "alasan": "Ini untuk هُنَّ."
+    },
+    {
+     "teks": "ذَهَبْتُمْ",
+     "alasan": "Ini untuk أَنْتُمْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "خَرَجَتْ",
+   "arti": "telah keluar",
+   "pilihan": [
+    {
+     "teks": "dia perempuan",
+     "alasan": "Ta sukun menunjukkan هِيَ."
+    },
+    {
+     "teks": "mereka perempuan",
+     "alasan": "Belum tepat. Ta sukun menunjukkan هِيَ."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. Ta sukun menunjukkan هِيَ."
+    },
+    {
+     "teks": "mereka berdua laki-laki",
+     "alasan": "Belum tepat. Ta sukun menunjukkan هِيَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "خَرَجْنَ",
+   "arti": "telah keluar",
+   "pilihan": [
+    {
+     "teks": "mereka perempuan",
+     "alasan": "Nun menunjukkan هُنَّ."
+    },
+    {
+     "teks": "mereka berdua laki-laki",
+     "alasan": "Belum tepat. Nun menunjukkan هُنَّ."
+    },
+    {
+     "teks": "dia perempuan",
+     "alasan": "Belum tepat. Nun menunjukkan هُنَّ."
+    },
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Belum tepat. Nun menunjukkan هُنَّ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "فَهِمَا",
+   "arti": "telah memahami",
+   "pilihan": [
+    {
+     "teks": "mereka berdua laki-laki",
+     "alasan": "Alif menunjukkan dua orang."
+    },
+    {
+     "teks": "mereka perempuan",
+     "alasan": "Belum tepat. Alif menunjukkan dua orang."
+    },
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Belum tepat. Alif menunjukkan dua orang."
+    },
+    {
+     "teks": "mereka laki-laki",
+     "alasan": "Belum tepat. Alif menunjukkan dua orang."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "فَهِمَ",
+   "arti": "telah memahami",
+   "pilihan": [
+    {
+     "teks": "dia laki-laki",
+     "alasan": "Tanpa akhiran, pelakunya هُوَ."
+    },
+    {
+     "teks": "mereka berdua laki-laki",
+     "alasan": "Belum tepat. Tanpa akhiran, pelakunya هُوَ."
+    },
+    {
+     "teks": "mereka perempuan",
+     "alasan": "Belum tepat. Tanpa akhiran, pelakunya هُوَ."
+    },
+    {
+     "teks": "dia perempuan",
+     "alasan": "Belum tepat. Tanpa akhiran, pelakunya هُوَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "نَصَرْتُ",
+   "arti": "telah menolong",
+   "pilihan": [
+    {
+     "teks": "saya",
+     "alasan": "Ta berdhammah untuk أَنَا."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. Ta berdhammah untuk أَنَا."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. Ta berdhammah untuk أَنَا."
+    },
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Belum tepat. Ta berdhammah untuk أَنَا."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "نَصَرْتُمْ",
+   "arti": "telah menolong",
+   "pilihan": [
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "تُمْ untuk أَنْتُمْ."
+    },
+    {
+     "teks": "kamu perempuan",
+     "alasan": "Belum tepat. تُمْ untuk أَنْتُمْ."
+    },
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Belum tepat. تُمْ untuk أَنْتُمْ."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. تُمْ untuk أَنْتُمْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "نَصَرْنَا",
+   "arti": "telah menolong",
+   "pilihan": [
+    {
+     "teks": "kami atau kita",
+     "alasan": "نَا untuk نَحْنُ."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. نَا untuk نَحْنُ."
+    },
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Belum tepat. نَا untuk نَحْنُ."
+    },
+    {
+     "teks": "saya",
+     "alasan": "Belum tepat. نَا untuk نَحْنُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Siapa pelakunya?",
+   "ar": "جَلَسْتَ",
+   "arti": "telah duduk",
+   "pilihan": [
+    {
+     "teks": "kamu laki-laki",
+     "alasan": "Ta berfathah untuk أَنْتَ."
+    },
+    {
+     "teks": "kami atau kita",
+     "alasan": "Belum tepat. Ta berfathah untuk أَنْتَ."
+    },
+    {
+     "teks": "kamu perempuan",
+     "alasan": "Belum tepat. Ta berfathah untuk أَنْتَ."
+    },
+    {
+     "teks": "kalian laki-laki",
+     "alasan": "Belum tepat. Ta berfathah untuk أَنْتَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k13",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Lengkapi tasrif كَتَبَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "كَتَبَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "كَتَبَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "كَتَبُوا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "كَتَبَتْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "كَتَبَتَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "كَتَبْنَ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "كَتَبْتُمَا",
+    "كَتَبْتُ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k14",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Lengkapi tasrif جَلَسَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "جَلَسَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "جَلَسَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "جَلَسُوا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "جَلَسَتْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "جَلَسَتَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "جَلَسْنَ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "جَلَسْتُنَّ",
+    "جَلَسْتُمَا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k15",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Lengkapi tasrif جَلَسَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "جَلَسَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "جَلَسَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "جَلَسُوا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "جَلَسَتْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "جَلَسَتَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "جَلَسْنَ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "جَلَسْتُ",
+    "جَلَسْنَا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k16",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Lengkapi tasrif كَتَبَ: madhi",
+   "baris": [
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "كَتَبْتَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "كَتَبْتُمَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "كَتَبْتُمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "كَتَبْتِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "كَتَبْتُمَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "كَتَبْتُنَّ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنَا",
+     "arti": "saya",
+     "bentuk": "كَتَبْتُ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "كَتَبَا",
+    "كَتَبْنَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k17",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Lengkapi tasrif فَهِمَ: madhi",
+   "baris": [
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "فَهِمْتَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "فَهِمْتُمَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "فَهِمْتُمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "فَهِمْتِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "فَهِمْتُمَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "فَهِمْتُنَّ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنَا",
+     "arti": "saya",
+     "bentuk": "فَهِمْتُ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "فَهِمَ",
+    "فَهِمُوا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k18",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Lengkapi tasrif فَهِمَ: madhi",
+   "baris": [
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "فَهِمْتَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "فَهِمْتُمَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "فَهِمْتُمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "فَهِمْتِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "فَهِمْتُمَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "فَهِمْتُنَّ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنَا",
+     "arti": "saya",
+     "bentuk": "فَهِمْتُ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "فَهِمْنَا",
+    "فَهِمَتْ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k19",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Lengkapi tasrif نَصَرَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "نَصَرَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "نَصَرَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "نَصَرُوا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "نَصَرَتْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "نَصَرَتَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "نَصَرْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "نَصَرْتَ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "نَصَرْتِ",
+    "نَصَرْتُنَّ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k20",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Lengkapi tasrif نَصَرَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "نَصَرَتْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "نَصَرَتَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "نَصَرْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "نَصَرْتَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "نَصَرْتُمَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "نَصَرْتُمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "نَصَرْتِ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "نَصَرَا",
+    "نَصَرُوا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k21",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "madhi-ghaib"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: siapa pelakunya?",
+   "pasangan": [
+    {
+     "kiri": "فَهِمَ",
+     "kanan": "dia laki-laki",
+     "alasan": "Tanpa akhiran, pelakunya هُوَ."
+    },
+    {
+     "kiri": "نَصَرْتُ",
+     "kanan": "saya",
+     "alasan": "Ta berdhammah untuk أَنَا."
+    },
+    {
+     "kiri": "جَلَسْتِ",
+     "kanan": "kamu perempuan",
+     "alasan": "Ta berkasrah untuk أَنْتِ."
+    },
+    {
+     "kiri": "خَرَجُوا",
+     "kanan": "mereka laki-laki",
+     "alasan": "Wau jamak menunjukkan هُمْ."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k22",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "خَرَجَ",
+     "kanan": "telah keluar",
+     "alasan": "Dibaca kharaja."
+    },
+    {
+     "kiri": "نَصَرَ",
+     "kanan": "telah menolong",
+     "alasan": "Dibaca nashara."
+    },
+    {
+     "kiri": "فَهِمَ",
+     "kanan": "telah memahami",
+     "alasan": "Dibaca fahima."
+    },
+    {
+     "kiri": "الدَّرْسُ",
+     "kanan": "pelajaran itu",
+     "alasan": "Dibaca ad-darsu."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k23",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Susun kalimat: \"Saya telah pergi ke sekolah.\"",
+   "potongan": [
+    "ذَهَبْتُ",
+    "إِلَى",
+    "الْمَدْرَسَةِ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Pelaku \"saya\" sudah ada pada تُ, jadi أَنَا tidak wajib ditulis.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k24",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "madhi-mukhathab"
+   ],
+   "tanya": "Susun kalimat: \"Mereka telah duduk di masjid.\"",
+   "potongan": [
+    "جَلَسُوا",
+    "فِي",
+    "الْمَسْجِدِ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Pelakunya wau jamak pada جَلَسُوا.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k25",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "خَرَجَ",
+   "pilihan": [
+    {
+     "teks": "telah keluar",
+     "alasan": "خَرَجَ berarti telah keluar."
+    },
+    {
+     "teks": "telah memahami",
+     "alasan": "Itu arti فَهِمَ."
+    },
+    {
+     "teks": "pelajaran itu",
+     "alasan": "Itu arti الدَّرْسُ."
+    },
+    {
+     "teks": "mereka telah duduk",
+     "alasan": "Itu arti جَلَسُوا."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k26",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "نَصَرَ",
+   "pilihan": [
+    {
+     "teks": "telah menolong",
+     "alasan": "نَصَرَ berarti telah menolong."
+    },
+    {
+     "teks": "kami telah pergi",
+     "alasan": "Itu arti ذَهَبْنَا."
+    },
+    {
+     "teks": "telah keluar",
+     "alasan": "Itu arti خَرَجَ."
+    },
+    {
+     "teks": "telah memahami",
+     "alasan": "Itu arti فَهِمَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k27",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "فَهِمَ",
+   "pilihan": [
+    {
+     "teks": "telah memahami",
+     "alasan": "فَهِمَ berarti telah memahami."
+    },
+    {
+     "teks": "telah menolong",
+     "alasan": "Itu arti نَصَرَ."
+    },
+    {
+     "teks": "telah keluar",
+     "alasan": "Itu arti خَرَجَ."
+    },
+    {
+     "teks": "pelajaran itu",
+     "alasan": "Itu arti الدَّرْسُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k28",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "الدَّرْسُ",
+   "pilihan": [
+    {
+     "teks": "pelajaran itu",
+     "alasan": "الدَّرْسُ berarti pelajaran itu."
+    },
+    {
+     "teks": "mereka telah duduk",
+     "alasan": "Itu arti جَلَسُوا."
+    },
+    {
+     "teks": "telah keluar",
+     "alasan": "Itu arti خَرَجَ."
+    },
+    {
+     "teks": "telah menolong",
+     "alasan": "Itu arti نَصَرَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "ذَهَبْنَا",
+   "pilihan": [
+    {
+     "teks": "kami telah pergi",
+     "alasan": "ذَهَبْنَا berarti kami telah pergi."
+    },
+    {
+     "teks": "mereka telah duduk",
+     "alasan": "Itu arti جَلَسُوا."
+    },
+    {
+     "teks": "telah menolong",
+     "alasan": "Itu arti نَصَرَ."
+    },
+    {
+     "teks": "pelajaran itu",
+     "alasan": "Itu arti الدَّرْسُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L06-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-06"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "جَلَسُوا",
+   "pilihan": [
+    {
+     "teks": "mereka telah duduk",
+     "alasan": "جَلَسُوا berarti mereka telah duduk."
+    },
+    {
+     "teks": "telah keluar",
+     "alasan": "Itu arti خَرَجَ."
+    },
+    {
+     "teks": "telah memahami",
+     "alasan": "Itu arti فَهِمَ."
+    },
+    {
+     "teks": "pelajaran itu",
+     "alasan": "Itu arti الدَّرْسُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**هُوَ, هِيَ**: tanpa akhiran, تْ",
+    "كَتَبَتْ"
+   ],
+   [
+    "**هُمْ, هُنَّ**: وا, نَ",
+    "كَتَبُوا"
+   ],
+   [
+    "**أَنْتَ, أَنْتِ**: تَ, تِ",
+    "كَتَبْتَ"
+   ],
+   [
+    "**أَنْتُمْ**: تُمْ",
+    "كَتَبْتُمْ"
+   ],
+   [
+    "**أَنَا, نَحْنُ**: تُ, نَا",
+    "كَتَبْتُ"
+   ]
+  ]
+ }
+}

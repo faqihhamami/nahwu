@@ -1,0 +1,2168 @@
+{
+ "id": 21,
+ "jenjang": "lanjut",
+ "judul": "Mamnu' minash sharf",
+ "prasyarat": [
+  11,
+  12,
+  19
+ ],
+ "tujuan": [
+  "Menemukan isim yang tidak menerima tanwin beserta sebabnya.",
+  "Memberi i'rab jarnya dengan fathah."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab tanda-tanda i'rab (isim yang tidak bertanwin)"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab isim yang tidak menerima tanwin"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Apa itu mamnu' minash sharf?",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[mamnu' minash sharf]] adalah isim mu'rab yang **tidak bertanwin**, dan jarnya memakai **fathah** sebagai pengganti kasrah."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Hukum",
+      "Tanda",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "Rafa'",
+       "dhammah",
+       "جَاءَ أَحْمَدُ"
+      ],
+      [
+       "Nashab",
+       "fathah",
+       "رَأَيْتُ أَحْمَدَ"
+      ],
+      [
+       "Jar",
+       "**fathah**",
+       "سَلَّمْتُ عَلَى أَحْمَدَ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Jika beralif lam atau menjadi mudhaf, jarnya kembali memakai kasrah: فِي الْمَسَاجِدِ، فِي مَسَاجِدِ الْمَدِينَةِ."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Cukup satu sebab",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Dua kelompok ini langsung tidak bertanwin:"
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Sebab",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "berakhir alif ta'nits (ى atau اء)",
+       "حُبْلَى، صَحْرَاءُ"
+      ],
+      [
+       "shighat muntahal jumu': jamak dengan alif ketiga yang diikuti dua huruf, atau tiga huruf bertengah sukun",
+       "مَسَاجِدُ، مَصَابِيحُ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Bukan semua jamak taksir. كُتُبٌ dan رِجَالٌ tetap bertanwin."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Perlu dua sebab",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Kelompok ini perlu dua sebab sekaligus: menjadi **nama** atau **sifat**, ditambah sebab lain."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Nama ditambah",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "muannats",
+       "فَاطِمَةُ، مَكَّةُ، زَيْنَبُ"
+      ],
+      [
+       "asing ('ajam), lebih dari tiga huruf",
+       "إِبْرَاهِيمُ"
+      ],
+      [
+       "wazan fi'il",
+       "أَحْمَدُ، يَزِيدُ"
+      ],
+      [
+       "tambahan alif dan nun",
+       "عُثْمَانُ، رَمَضَانُ"
+      ],
+      [
+       "perubahan bentuk ('adl)",
+       "عُمَرُ"
+      ],
+      [
+       "gabungan dua kata",
+       "حَضْرَمَوْتُ"
+      ]
+     ]
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Sifat ditambah",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "wazan أَفْعَلُ",
+       "أَكْبَرُ، أَحْمَرُ"
+      ],
+      [
+       "tambahan alif dan nun",
+       "عَطْشَانُ"
+      ],
+      [
+       "perubahan bentuk",
+       "أُخَرُ، مَثْنَى"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Nama asing tiga huruf dengan tengah sukun tetap bertanwin: نُوحٌ، لُوطٌ. Nama muannats seperti هِنْدٌ boleh keduanya."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "سَافَرَ زَيْدٌ إِلَى مَكَّةَ",
+   "arti": "Zaid bepergian ke Makkah.",
+   "ket": "زَيْدٌ fa'il, مَكَّةَ isim majrur.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "سَلَّمَ الطَّالِبُ عَلَى أَحْمَدَ",
+   "arti": "Siswa itu memberi salam kepada Ahmad.",
+   "ket": "الطَّالِبُ fa'il, أَحْمَدَ isim majrur.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "صَلَّى الرَّجُلُ فِي الْمَسَاجِدِ",
+   "arti": "Laki-laki itu shalat di masjid-masjid.",
+   "ket": "الرَّجُلُ fa'il, الْمَسَاجِدِ isim majrur. Beralif lam, jadi jar dengan kasrah.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "قَرَأَ الطَّالِبُ فِي مَدَارِسَ كَثِيرَةٍ",
+   "arti": "Siswa itu belajar di banyak sekolah.",
+   "ket": "الطَّالِبُ fa'il, مَدَارِسَ isim majrur, كَثِيرَةٍ na'at. Na'atnya bertanda kasrah karena ia bertanwin.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "زَارَ إِبْرَاهِيمُ عُثْمَانَ",
+   "arti": "Ibrahim mengunjungi Utsman.",
+   "ket": "إِبْرَاهِيمُ fa'il, عُثْمَانَ maf'ul bih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "هَذَا كِتَابُ فَاطِمَةَ",
+   "arti": "Ini buku Fatimah.",
+   "ket": "هَذَا mubtada, كِتَابُ khabar, فَاطِمَةَ mudhaf ilaih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "جَاءَ أَحْمَدُ وَعُمَرُ",
+   "arti": "Ahmad dan Umar telah datang.",
+   "ket": "أَحْمَدُ fa'il, وَعُمَرُ ma'thuf.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "سَمِعَ الْوَلَدُ مِنْ عَائِشَةَ",
+   "arti": "Anak itu mendengar dari Aisyah.",
+   "ket": "الْوَلَدُ fa'il, عَائِشَةَ isim majrur.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Memberi kasrah saat jar",
+   "salah": "مِنْ أَحْمَدِ",
+   "benar": "مِنْ أَحْمَدَ",
+   "alasan": "Jarnya memakai fathah."
+  },
+  {
+   "judul": "Tetap memberi fathah walaupun beralif lam",
+   "salah": "فِي الْمَدَارِسَ",
+   "benar": "فِي الْمَدَارِسِ",
+   "alasan": "Alif lam mengembalikan kasrah."
+  },
+  {
+   "judul": "Menganggap semua nama tidak bertanwin",
+   "salah": "مُحَمَّدُ tanpa tanwin",
+   "benar": "مُحَمَّدٌ، زَيْدٌ، خَالِدٌ",
+   "alasan": "Nama hanya menjadi satu sebab. Perlu sebab kedua."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L21-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Apa tanda jar مَكَّةَ pada ذَهَبْتُ إِلَى مَكَّةَ?",
+   "pilihan": [
+    {
+     "teks": "Fathah, pengganti kasrah",
+     "alasan": "مَكَّةُ nama muannats."
+    },
+    {
+     "teks": "Kasrah",
+     "alasan": "Kasrah hanya jika beralif lam atau mudhaf."
+    },
+    {
+     "teks": "Ya",
+     "alasan": "Ya untuk mutsanna dan jamak mudzakkar salim."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "نُوحٌ nama asing, tetapi mengapa bertanwin?",
+   "pilihan": [
+    {
+     "teks": "Hanya tiga huruf dan tengahnya sukun",
+     "alasan": "Ringan diucapkan, jadi tetap bertanwin."
+    },
+    {
+     "teks": "Karena bukan nama",
+     "alasan": "نُوحٌ nama nabi."
+    },
+    {
+     "teks": "Karena beralif lam",
+     "alasan": "Tidak ada alif lam di sini."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "عَائِشَةُ",
+   "arti": "Aisyah",
+   "pilihan": [
+    {
+     "teks": "nama muannats",
+     "alasan": "Nama orang yang berakhir ta marbuthah."
+    },
+    {
+     "teks": "nama asing",
+     "alasan": "Belum tepat. Nama orang yang berakhir ta marbuthah."
+    },
+    {
+     "teks": "nama berwazan fi'il",
+     "alasan": "Belum tepat. Nama orang yang berakhir ta marbuthah."
+    },
+    {
+     "teks": "muntahal jumu'",
+     "alasan": "Belum tepat. Nama orang yang berakhir ta marbuthah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "إِبْرَاهِيمُ",
+   "arti": "Ibrahim",
+   "pilihan": [
+    {
+     "teks": "nama asing",
+     "alasan": "Nama asing lebih dari tiga huruf."
+    },
+    {
+     "teks": "sifat berwazan أَفْعَلُ",
+     "alasan": "Belum tepat. Nama asing lebih dari tiga huruf."
+    },
+    {
+     "teks": "alif ta'nits",
+     "alasan": "Belum tepat. Nama asing lebih dari tiga huruf."
+    },
+    {
+     "teks": "tambahan alif dan nun",
+     "alasan": "Belum tepat. Nama asing lebih dari tiga huruf."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: mengapa kata ini tidak bertanwin?",
+   "pasangan": [
+    {
+     "kiri": "دَفَاتِرُ",
+     "kanan": "muntahal jumu'",
+     "alasan": "Setelah alif jamak ada dua huruf."
+    },
+    {
+     "kiri": "ذِكْرَى",
+     "kanan": "alif ta'nits",
+     "alasan": "Berakhir alif maqshurah untuk muannats."
+    },
+    {
+     "kiri": "إِبْرَاهِيمُ",
+     "kanan": "nama asing",
+     "alasan": "Nama asing lebih dari tiga huruf."
+    },
+    {
+     "kiri": "أَحْمَدُ",
+     "kanan": "nama berwazan fi'il",
+     "alasan": "Bentuknya sama dengan fi'il mudhari' أَحْمَدُ."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l06",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Apa kedudukan زَيْدٌ dalam kalimat ini?",
+   "ar": "سَافَرَ زَيْدٌ إِلَى مَكَّةَ",
+   "arti": "Zaid bepergian ke Makkah.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l07",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "سَافَرَ زَيْدٌ إِلَى مَكَّةَ",
+   "arti": "Zaid bepergian ke Makkah.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "maf'ul bih",
+       "ma'thuf",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "ya",
+       "wau",
+       "dhammah"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Didahului huruf jar",
+       "Sasaran perbuatan",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "ma'thuf",
+       "maf'ul bih",
+       "mubtada",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah pengganti kasrah",
+       "wau",
+       "dhammah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Mengikuti kata sebelumnya lewat huruf 'athaf",
+       "Sasaran perbuatan",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "fathah pengganti kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Isim majrur, majrur dengan fathah pengganti kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l08",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "سَمِعَ الْوَلَدُ مِنْ عَائِشَةَ",
+   "arti": "Anak itu mendengar dari Aisyah.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "maf'ul bih",
+       "fa'il",
+       "ma'thuf"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "alif",
+       "wau"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf",
+       "Sasaran perbuatan",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "ma'thuf",
+       "mubtada",
+       "mudhaf ilaih",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah pengganti kasrah",
+       "dhammah",
+       "ya",
+       "kasrah"
+      ],
+      "alasan": [
+       "Didahului huruf jar",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sandaran bagi isim sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "fathah pengganti kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Isim majrur, majrur dengan fathah pengganti kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-21"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَفَاتِيحُ",
+   "pilihan": [
+    {
+     "teks": "kunci-kunci",
+     "alasan": "مَفَاتِيحُ berarti kunci-kunci."
+    },
+    {
+     "teks": "merah",
+     "alasan": "Itu arti أَحْمَرُ."
+    },
+    {
+     "teks": "Ramadan",
+     "alasan": "Itu arti رَمَضَانُ."
+    },
+    {
+     "teks": "sekolah-sekolah",
+     "alasan": "Itu arti مَدَارِسُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-21"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "رَمَضَانُ",
+   "pilihan": [
+    {
+     "teks": "Ramadan",
+     "alasan": "رَمَضَانُ berarti Ramadan."
+    },
+    {
+     "teks": "kunci-kunci",
+     "alasan": "Itu arti مَفَاتِيحُ."
+    },
+    {
+     "teks": "buku-buku tulis",
+     "alasan": "Itu arti دَفَاتِرُ."
+    },
+    {
+     "teks": "putih (pr)",
+     "alasan": "Itu arti بَيْضَاءُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-21"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "أَحْمَرُ",
+   "pilihan": [
+    {
+     "teks": "merah",
+     "alasan": "أَحْمَرُ berarti merah."
+    },
+    {
+     "teks": "Ramadan",
+     "alasan": "Itu arti رَمَضَانُ."
+    },
+    {
+     "teks": "putih (pr)",
+     "alasan": "Itu arti بَيْضَاءُ."
+    },
+    {
+     "teks": "sekolah-sekolah",
+     "alasan": "Itu arti مَدَارِسُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Mana yang benar?",
+   "pilihan": [
+    {
+     "teks": "صَلَّيْتُ فِي الْمَسَاجِدِ",
+     "alasan": "Beralif lam, jadi kembali memakai kasrah."
+    },
+    {
+     "teks": "صَلَّيْتُ فِي الْمَسَاجِدَ",
+     "alasan": "Fathah hanya jika tanpa alif lam dan bukan mudhaf."
+    },
+    {
+     "teks": "صَلَّيْتُ فِي مَسَاجِدٍ",
+     "alasan": "مَسَاجِدُ tidak bertanwin."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "satu-sebab"
+   ],
+   "tanya": "Mengapa مَفَاتِيحُ tidak bertanwin?",
+   "pilihan": [
+    {
+     "teks": "Shighat muntahal jumu'",
+     "alasan": "Setelah alif jamak ada tiga huruf dan tengahnya sukun."
+    },
+    {
+     "teks": "Karena nama orang",
+     "alasan": "Artinya kunci-kunci."
+    },
+    {
+     "teks": "Karena berakhir alif ta'nits",
+     "alasan": "Tidak ada alif di akhirnya."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "satu-sebab"
+   ],
+   "tanya": "Kata mana yang bertanwin?",
+   "pilihan": [
+    {
+     "teks": "أَقْلَامٌ",
+     "alasan": "Wazan أَفْعَالٌ bukan muntahal jumu'."
+    },
+    {
+     "teks": "مَدَارِسُ",
+     "alasan": "Muntahal jumu'."
+    },
+    {
+     "teks": "حَمْرَاءُ",
+     "alasan": "Berakhir alif ta'nits."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa عُثْمَانُ tidak bertanwin?",
+   "pilihan": [
+    {
+     "teks": "Nama dengan tambahan alif dan nun",
+     "alasan": "Dua sebab berkumpul."
+    },
+    {
+     "teks": "Nama asing",
+     "alasan": "عُثْمَانُ nama Arab."
+    },
+    {
+     "teks": "Muannats",
+     "alasan": "Nama laki-laki tanpa tanda muannats."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "إِسْمَاعِيلُ",
+   "arti": "Ismail",
+   "pilihan": [
+    {
+     "teks": "nama asing",
+     "alasan": "Nama asing lebih dari tiga huruf."
+    },
+    {
+     "teks": "nama berwazan fi'il",
+     "alasan": "Belum tepat. Nama asing lebih dari tiga huruf."
+    },
+    {
+     "teks": "sifat berwazan أَفْعَلُ",
+     "alasan": "Belum tepat. Nama asing lebih dari tiga huruf."
+    },
+    {
+     "teks": "muntahal jumu'",
+     "alasan": "Belum tepat. Nama asing lebih dari tiga huruf."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "أَحْمَدُ",
+   "arti": "Ahmad",
+   "pilihan": [
+    {
+     "teks": "nama berwazan fi'il",
+     "alasan": "Bentuknya sama dengan fi'il mudhari' أَحْمَدُ."
+    },
+    {
+     "teks": "tambahan alif dan nun",
+     "alasan": "Belum tepat. Bentuknya sama dengan fi'il mudhari' أَحْمَدُ."
+    },
+    {
+     "teks": "nama muannats",
+     "alasan": "Belum tepat. Bentuknya sama dengan fi'il mudhari' أَحْمَدُ."
+    },
+    {
+     "teks": "nama asing",
+     "alasan": "Belum tepat. Bentuknya sama dengan fi'il mudhari' أَحْمَدُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "سُلَيْمَانُ",
+   "arti": "Sulaiman",
+   "pilihan": [
+    {
+     "teks": "tambahan alif dan nun",
+     "alasan": "Nama yang berakhir alif dan nun tambahan."
+    },
+    {
+     "teks": "nama muannats",
+     "alasan": "Belum tepat. Nama yang berakhir alif dan nun tambahan."
+    },
+    {
+     "teks": "sifat berwazan أَفْعَلُ",
+     "alasan": "Belum tepat. Nama yang berakhir alif dan nun tambahan."
+    },
+    {
+     "teks": "muntahal jumu'",
+     "alasan": "Belum tepat. Nama yang berakhir alif dan nun tambahan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "قَنَادِيلُ",
+   "arti": "lampu-lampu",
+   "pilihan": [
+    {
+     "teks": "muntahal jumu'",
+     "alasan": "Setelah alif jamak ada tiga huruf bertengah sukun."
+    },
+    {
+     "teks": "nama muannats",
+     "alasan": "Belum tepat. Setelah alif jamak ada tiga huruf bertengah sukun."
+    },
+    {
+     "teks": "nama asing",
+     "alasan": "Belum tepat. Setelah alif jamak ada tiga huruf bertengah sukun."
+    },
+    {
+     "teks": "alif ta'nits",
+     "alasan": "Belum tepat. Setelah alif jamak ada tiga huruf bertengah sukun."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "بَيْضَاءُ",
+   "arti": "putih (pr)",
+   "pilihan": [
+    {
+     "teks": "alif ta'nits",
+     "alasan": "Berakhir alif mamdudah."
+    },
+    {
+     "teks": "muntahal jumu'",
+     "alasan": "Belum tepat. Berakhir alif mamdudah."
+    },
+    {
+     "teks": "nama asing",
+     "alasan": "Belum tepat. Berakhir alif mamdudah."
+    },
+    {
+     "teks": "tambahan alif dan nun",
+     "alasan": "Belum tepat. Berakhir alif mamdudah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "أَسْوَدُ",
+   "arti": "hitam",
+   "pilihan": [
+    {
+     "teks": "sifat berwazan أَفْعَلُ",
+     "alasan": "Kata sifat berwazan أَفْعَلُ."
+    },
+    {
+     "teks": "tambahan alif dan nun",
+     "alasan": "Belum tepat. Kata sifat berwazan أَفْعَلُ."
+    },
+    {
+     "teks": "muntahal jumu'",
+     "alasan": "Belum tepat. Kata sifat berwazan أَفْعَلُ."
+    },
+    {
+     "teks": "alif ta'nits",
+     "alasan": "Belum tepat. Kata sifat berwazan أَفْعَلُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "دَفَاتِرُ",
+   "arti": "buku-buku tulis",
+   "pilihan": [
+    {
+     "teks": "muntahal jumu'",
+     "alasan": "Setelah alif jamak ada dua huruf."
+    },
+    {
+     "teks": "nama berwazan fi'il",
+     "alasan": "Belum tepat. Setelah alif jamak ada dua huruf."
+    },
+    {
+     "teks": "alif ta'nits",
+     "alasan": "Belum tepat. Setelah alif jamak ada dua huruf."
+    },
+    {
+     "teks": "nama asing",
+     "alasan": "Belum tepat. Setelah alif jamak ada dua huruf."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Mengapa kata ini tidak bertanwin?",
+   "ar": "ذِكْرَى",
+   "arti": "peringatan",
+   "pilihan": [
+    {
+     "teks": "alif ta'nits",
+     "alasan": "Berakhir alif maqshurah untuk muannats."
+    },
+    {
+     "teks": "nama asing",
+     "alasan": "Belum tepat. Berakhir alif maqshurah untuk muannats."
+    },
+    {
+     "teks": "nama muannats",
+     "alasan": "Belum tepat. Berakhir alif maqshurah untuk muannats."
+    },
+    {
+     "teks": "muntahal jumu'",
+     "alasan": "Belum tepat. Berakhir alif maqshurah untuk muannats."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Apa kedudukan مَكَّةَ dalam kalimat ini?",
+   "ar": "سَافَرَ زَيْدٌ إِلَى مَكَّةَ",
+   "arti": "Zaid bepergian ke Makkah.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur, majrur dengan fathah pengganti kasrah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Apa kedudukan الطَّالِبُ dalam kalimat ini?",
+   "ar": "سَلَّمَ الطَّالِبُ عَلَى أَحْمَدَ",
+   "arti": "Siswa itu memberi salam kepada Ahmad.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Apa kedudukan أَحْمَدَ dalam kalimat ini?",
+   "ar": "سَلَّمَ الطَّالِبُ عَلَى أَحْمَدَ",
+   "arti": "Siswa itu memberi salam kepada Ahmad.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur, majrur dengan fathah pengganti kasrah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Apa kedudukan الرَّجُلُ dalam kalimat ini?",
+   "ar": "صَلَّى الرَّجُلُ فِي الْمَسَاجِدِ",
+   "arti": "Laki-laki itu shalat di masjid-masjid.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Apa kedudukan الْمَسَاجِدِ dalam kalimat ini?",
+   "ar": "صَلَّى الرَّجُلُ فِي الْمَسَاجِدِ",
+   "arti": "Laki-laki itu shalat di masjid-masjid.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur, majrur dengan kasrah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k18",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "satu-sebab"
+   ],
+   "tanya": "Apa kedudukan الطَّالِبُ dalam kalimat ini?",
+   "ar": "قَرَأَ الطَّالِبُ فِي مَدَارِسَ كَثِيرَةٍ",
+   "arti": "Siswa itu belajar di banyak sekolah.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k19",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "satu-sebab"
+   ],
+   "tanya": "Apa kedudukan مَدَارِسَ dalam kalimat ini?",
+   "ar": "قَرَأَ الطَّالِبُ فِي مَدَارِسَ كَثِيرَةٍ",
+   "arti": "Siswa itu belajar di banyak sekolah.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur, majrur dengan fathah pengganti kasrah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k20",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Apa kedudukan إِبْرَاهِيمُ dalam kalimat ini?",
+   "ar": "زَارَ إِبْرَاهِيمُ عُثْمَانَ",
+   "arti": "Ibrahim mengunjungi Utsman.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k21",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Apa kedudukan عُثْمَانَ dalam kalimat ini?",
+   "ar": "زَارَ إِبْرَاهِيمُ عُثْمَانَ",
+   "arti": "Ibrahim mengunjungi Utsman.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k22",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Apa kedudukan فَاطِمَةَ dalam kalimat ini?",
+   "ar": "هَذَا كِتَابُ فَاطِمَةَ",
+   "arti": "Ini buku Fatimah.",
+   "pilihan": [
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih, majrur dengan fathah pengganti kasrah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k23",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Apa kedudukan وَعُمَرُ dalam kalimat ini?",
+   "ar": "جَاءَ أَحْمَدُ وَعُمَرُ",
+   "arti": "Ahmad dan Umar telah datang.",
+   "pilihan": [
+    {
+     "teks": "ma'thuf",
+     "alasan": "Wau huruf 'athaf. Ma'thuf, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k24",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Apa kedudukan الْوَلَدُ dalam kalimat ini?",
+   "ar": "سَمِعَ الْوَلَدُ مِنْ عَائِشَةَ",
+   "arti": "Anak itu mendengar dari Aisyah.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k25",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Apa kedudukan عَائِشَةَ dalam kalimat ini?",
+   "ar": "سَمِعَ الْوَلَدُ مِنْ عَائِشَةَ",
+   "arti": "Anak itu mendengar dari Aisyah.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur, majrur dengan fathah pengganti kasrah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k26",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "سَلَّمَ الطَّالِبُ عَلَى أَحْمَدَ",
+   "arti": "Siswa itu memberi salam kepada Ahmad.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "ma'thuf",
+       "mudhaf ilaih",
+       "khabar",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "ya",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Sandaran bagi isim sebelumnya",
+       "Pelaku setelah fi'il ma'lum",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "ma'thuf",
+       "khabar",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "fathah pengganti kasrah",
+       "dhammah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Didahului huruf jar",
+       "Sandaran bagi isim sebelumnya",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "fathah pengganti kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Isim majrur, majrur dengan fathah pengganti kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k27",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "صَلَّى الرَّجُلُ فِي الْمَسَاجِدِ",
+   "arti": "Laki-laki itu shalat di masjid-masjid.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "khabar",
+       "fa'il",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Sandaran bagi isim sebelumnya",
+       "Menerangkan mubtada",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah. Beralif lam, jadi jar dengan kasrah."
+    },
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "maf'ul bih",
+       "ma'thuf",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "kasrah",
+       "fathah"
+      ],
+      "alasan": [
+       "Sasaran perbuatan",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf",
+       "Sandaran bagi isim sebelumnya",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Isim majrur, majrur dengan kasrah. Beralif lam, jadi jar dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k28",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "satu-sebab"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "قَرَأَ الطَّالِبُ فِي مَدَارِسَ كَثِيرَةٍ",
+   "arti": "Siswa itu belajar di banyak sekolah.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "khabar",
+       "fa'il",
+       "ma'thuf"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "alif",
+       "fathah",
+       "wau"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Menerangkan mubtada",
+       "Didahului huruf jar",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah. Na'atnya bertanda kasrah karena ia bertanwin."
+    },
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "fa'il",
+       "isim majrur",
+       "ma'thuf"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "fathah pengganti kasrah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Didahului huruf jar",
+       "Menerangkan mubtada",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "fathah pengganti kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Isim majrur, majrur dengan fathah pengganti kasrah. Na'atnya bertanda kasrah karena ia bertanwin."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k29",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "زَارَ إِبْرَاهِيمُ عُثْمَانَ",
+   "arti": "Ibrahim mengunjungi Utsman.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar",
+       "fa'il",
+       "ma'thuf"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "ya",
+       "dhammah",
+       "alif"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Menerangkan mubtada",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "khabar",
+       "fa'il",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "wau",
+       "fathah",
+       "dhammah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Sasaran perbuatan",
+       "Sandaran bagi isim sebelumnya",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Sasaran perbuatan"
+      }
+     ],
+     "penjelasan": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k30",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "هَذَا كِتَابُ فَاطِمَةَ",
+   "arti": "Ini buku Fatimah.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "mudhaf ilaih",
+       "khabar",
+       "ma'thuf"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "fathah pengganti kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Sandaran bagi isim sebelumnya",
+       "Didahului huruf jar",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mudhaf ilaih",
+       "hukum": "jar",
+       "tanda": "fathah pengganti kasrah",
+       "alasan": "Sandaran bagi isim sebelumnya"
+      }
+     ],
+     "penjelasan": "Mudhaf ilaih, majrur dengan fathah pengganti kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k31",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "جَاءَ أَحْمَدُ وَعُمَرُ",
+   "arti": "Ahmad dan Umar telah datang.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "ma'thuf",
+       "isim majrur",
+       "maf'ul bih",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "kasrah",
+       "alif",
+       "ya"
+      ],
+      "alasan": [
+       "Mengikuti kata sebelumnya lewat huruf 'athaf",
+       "Sasaran perbuatan",
+       "Didahului huruf jar",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "ma'thuf",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      }
+     ],
+     "penjelasan": "Wau huruf 'athaf. Ma'thuf, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k32",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: mengapa kata ini tidak bertanwin?",
+   "pasangan": [
+    {
+     "kiri": "أَحْمَدُ",
+     "kanan": "nama berwazan fi'il",
+     "alasan": "Bentuknya sama dengan fi'il mudhari' أَحْمَدُ."
+    },
+    {
+     "kiri": "ذِكْرَى",
+     "kanan": "alif ta'nits",
+     "alasan": "Berakhir alif maqshurah untuk muannats."
+    },
+    {
+     "kiri": "عَائِشَةُ",
+     "kanan": "nama muannats",
+     "alasan": "Nama orang yang berakhir ta marbuthah."
+    },
+    {
+     "kiri": "إِسْمَاعِيلُ",
+     "kanan": "nama asing",
+     "alasan": "Nama asing lebih dari tiga huruf."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k33",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-21"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "مَسَاجِدُ",
+     "kanan": "masjid-masjid",
+     "alasan": "Dibaca masaajidu."
+    },
+    {
+     "kiri": "مَدَارِسُ",
+     "kanan": "sekolah-sekolah",
+     "alasan": "Dibaca madaarisu."
+    },
+    {
+     "kiri": "مَفَاتِيحُ",
+     "kanan": "kunci-kunci",
+     "alasan": "Dibaca mafaatiihu."
+    },
+    {
+     "kiri": "رَمَضَانُ",
+     "kanan": "Ramadan",
+     "alasan": "Dibaca ramadhaanu."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k34",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-21"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "أَحْمَرُ",
+     "kanan": "merah",
+     "alasan": "Dibaca ahmaru."
+    },
+    {
+     "kiri": "أَسْوَدُ",
+     "kanan": "hitam",
+     "alasan": "Dibaca aswadu."
+    },
+    {
+     "kiri": "بَيْضَاءُ",
+     "kanan": "putih (pr)",
+     "alasan": "Dibaca baidhaa'u."
+    },
+    {
+     "kiri": "دَفَاتِرُ",
+     "kanan": "buku-buku tulis",
+     "alasan": "Dibaca dafaatiru."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k35",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Zaid bepergian ke Makkah.\"",
+   "potongan": [
+    "سَافَرَ",
+    "زَيْدٌ",
+    "إِلَى",
+    "مَكَّةَ"
+   ],
+   "pengecoh": [
+    "زَيْدٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "زَيْدٌ fa'il, مَكَّةَ isim majrur. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k36",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Ibrahim mengunjungi Utsman.\"",
+   "potongan": [
+    "زَارَ",
+    "إِبْرَاهِيمُ",
+    "عُثْمَانَ"
+   ],
+   "pengecoh": [
+    "عُثْمَانُ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "إِبْرَاهِيمُ fa'il, عُثْمَانَ maf'ul bih. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k37",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "mamnu"
+   ],
+   "tanya": "Beri harakat: \"Zaid bepergian ke Makkah.\"",
+   "jawabanSah": [
+    "سَافَرَ زَيْدٌ إِلَى مَكَّةَ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "سَافَرَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "زَيْدٌ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "إِلَى",
+     "isi": "Huruf jar, mabni."
+    },
+    {
+     "kata": "مَكَّةَ",
+     "isi": "Isim majrur, majrur dengan fathah pengganti kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k38",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "dua-sebab"
+   ],
+   "tanya": "Beri harakat: \"Ini buku Fatimah.\"",
+   "jawabanSah": [
+    "هَذَا كِتَابُ فَاطِمَةَ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "هَذَا",
+     "isi": "Mubtada, mabni atas sukun, menempati kedudukan rafa'."
+    },
+    {
+     "kata": "كِتَابُ",
+     "isi": "Khabar, marfu' dengan dhammah."
+    },
+    {
+     "kata": "فَاطِمَةَ",
+     "isi": "Mudhaf ilaih, majrur dengan fathah pengganti kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k39",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-21"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَسَاجِدُ",
+   "pilihan": [
+    {
+     "teks": "masjid-masjid",
+     "alasan": "مَسَاجِدُ berarti masjid-masjid."
+    },
+    {
+     "teks": "sekolah-sekolah",
+     "alasan": "Itu arti مَدَارِسُ."
+    },
+    {
+     "teks": "kunci-kunci",
+     "alasan": "Itu arti مَفَاتِيحُ."
+    },
+    {
+     "teks": "hitam",
+     "alasan": "Itu arti أَسْوَدُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L21-k40",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-21"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَدَارِسُ",
+   "pilihan": [
+    {
+     "teks": "sekolah-sekolah",
+     "alasan": "مَدَارِسُ berarti sekolah-sekolah."
+    },
+    {
+     "teks": "kunci-kunci",
+     "alasan": "Itu arti مَفَاتِيحُ."
+    },
+    {
+     "teks": "masjid-masjid",
+     "alasan": "Itu arti مَسَاجِدُ."
+    },
+    {
+     "teks": "merah",
+     "alasan": "Itu arti أَحْمَرُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Jar**: fathah, tanpa tanwin",
+    "مَكَّةَ"
+   ],
+   [
+    "**Satu sebab**: muntahal jumu', alif ta'nits",
+    "مَسَاجِدُ"
+   ],
+   [
+    "**Nama + sebab**: muannats, asing, wazan, ان",
+    "عُثْمَانُ"
+   ],
+   [
+    "**Sifat + sebab**: أَفْعَلُ, فَعْلَانُ",
+    "أَحْمَرُ"
+   ],
+   [
+    "**Beralif lam, mudhaf**: kembali kasrah",
+    "الْمَسَاجِدِ"
+   ]
+  ]
+ }
+}

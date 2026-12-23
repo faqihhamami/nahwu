@@ -1,0 +1,1675 @@
+{
+ "id": 19,
+ "jenjang": "lanjut",
+ "judul": "Isim musytaq",
+ "prasyarat": [
+  10,
+  17,
+  18
+ ],
+ "tujuan": [
+  "Mengenali tujuh isim musytaq dari bentuknya.",
+  "Menentukan akar, wazan, dan artinya."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Amtsilah At-Tashrifiyyah",
+   "bab": "bentuk isim dalam tashrif istilahi"
+  },
+  {
+   "kitab": "Jami' ad-Durus al-'Arabiyyah",
+   "bab": "pembahasan isim-isim musytaq"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Isim fa'il dan isim maf'ul",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[isim musytaq]] adalah isim yang dibentuk dari akar fi'il. [[isim fa'il]] menunjukkan pelaku, [[isim maf'ul]] menunjukkan yang dikenai."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Asal",
+      "Isim fa'il",
+      "Isim maf'ul"
+     ],
+     "baris": [
+      [
+       "tsulatsi: كَتَبَ",
+       "كَاتِبٌ",
+       "مَكْتُوبٌ"
+      ],
+      [
+       "mazid: أَرْسَلَ",
+       "مُرْسِلٌ",
+       "مُرْسَلٌ"
+      ],
+      [
+       "ajwaf: بَاعَ",
+       "بَائِعٌ",
+       "مَبِيعٌ"
+      ],
+      [
+       "naqish: دَعَا",
+       "دَاعٍ",
+       "مَدْعُوٌّ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Isim fa'il naqish kehilangan ya saat bertanwin: دَاعٍ. Ya itu kembali saat beralif lam: الدَّاعِي."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Sifat musyabbahah dan shighat mubalaghah",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[sifat musyabbahah]] menunjukkan sifat yang **menetap**, bukan perbuatan sesaat."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Wazan",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "فَعِيلٌ",
+       "كَرِيمٌ (dermawan)"
+      ],
+      [
+       "فَعَلٌ",
+       "حَسَنٌ (baik)"
+      ],
+      [
+       "أَفْعَلُ",
+       "أَحْمَرُ (merah)"
+      ],
+      [
+       "فَعْلَانُ",
+       "عَطْشَانُ (haus)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "[[shighat mubalaghah]] menunjukkan \"sangat\" atau \"sering\": غَفَّارٌ (Maha Pengampun), صَبُورٌ (sangat sabar), عَلَّامَةٌ (sangat berilmu)."
+    },
+    {
+     "t": "catatan",
+     "isi": "أَحْمَرُ berwazan أَفْعَلُ, tetapi bukan tafdhil. Muannatsnya حَمْرَاءُ."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Isim tafdhil: lebih dan paling",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[isim tafdhil]] berwazan **أَفْعَلُ** (muannats فُعْلَى)."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Cara pakai",
+      "Contoh",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "dengan مِنْ",
+       "زَيْدٌ أَكْبَرُ مِنْ عَمْرٍو",
+       "lebih besar daripada"
+      ],
+      [
+       "dengan alif lam",
+       "الطَّالِبُ الْأَكْبَرُ",
+       "siswa yang paling besar"
+      ],
+      [
+       "mudhaf",
+       "زَيْدٌ أَفْضَلُ طَالِبٍ",
+       "siswa yang paling utama"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "خَيْرٌ (lebih baik) dan شَرٌّ (lebih buruk) juga tafdhil, tetapi hamzahnya dibuang karena sering dipakai."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Isim zaman, makan, dan alat",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[isim zaman]] dan [[isim makan]] bentuknya sama. Konteks yang membedakan."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Bentuk",
+      "Wazan",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "ain mudhari' dhammah atau fathah",
+       "مَفْعَلٌ",
+       "مَكْتَبٌ، مَلْعَبٌ"
+      ],
+      [
+       "ain mudhari' kasrah, atau mitsal",
+       "مَفْعِلٌ",
+       "مَجْلِسٌ، مَوْعِدٌ"
+      ],
+      [
+       "mazid",
+       "seperti isim maf'ulnya",
+       "مُجْتَمَعٌ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Beberapa kata menyalahi kaidah, seperti مَسْجِدٌ dan مَشْرِقٌ."
+    },
+    {
+     "t": "p",
+     "isi": "[[isim alat]] berwazan **مِفْعَلٌ** (مِبْرَدٌ, kikir), **مِفْعَلَةٌ** (مِكْنَسَةٌ, sapu), dan **مِفْعَالٌ** (مِفْتَاحٌ, kunci)."
+    },
+    {
+     "t": "catatan",
+     "isi": "Perhatikan harakat mim: مَـ untuk tempat, مِـ untuk alat, مُـ untuk bentuk mazid."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "الْكَاتِبُ مَشْهُورٌ",
+   "arti": "Penulis itu terkenal.",
+   "ket": "isim fa'il dan isim maf'ul",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "زَيْدٌ أَطْوَلُ مِنْ أَخِيهِ",
+   "arti": "Zaid lebih tinggi daripada saudaranya.",
+   "ket": "isim tafdhil",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الرَّجُلُ كَرِيمٌ",
+   "arti": "Laki-laki itu dermawan.",
+   "ket": "sifat musyabbahah",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْمِفْتَاحُ فِي الْمَكْتَبِ",
+   "arti": "Kunci itu di kantor.",
+   "ket": "isim alat dan isim makan",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْمَوْعِدُ قَرِيبٌ",
+   "arti": "Waktu janjinya dekat.",
+   "ket": "isim zaman",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Menganggap semua أَفْعَلُ sebagai tafdhil",
+   "salah": "أَحْمَرُ berarti lebih merah",
+   "benar": "أَحْمَرُ berarti merah",
+   "alasan": "Warna memakai أَفْعَلُ sebagai sifat musyabbahah."
+  },
+  {
+   "judul": "Tertukar harakat mim",
+   "salah": "مَكْنَسَةٌ untuk sapu",
+   "benar": "مِكْنَسَةٌ",
+   "alasan": "Isim alat berawalan mim kasrah."
+  },
+  {
+   "judul": "Menyesuaikan tafdhil ber-مِنْ dengan jenis",
+   "salah": "زَيْنَبُ كُبْرَى مِنْ هِنْدٍ",
+   "benar": "زَيْنَبُ أَكْبَرُ مِنْ هِنْدٍ",
+   "alasan": "Dengan مِنْ, tafdhil tetap أَفْعَلُ."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L19-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "fail-maful"
+   ],
+   "tanya": "Apa isim fa'il dari صَامَ (berpuasa)?",
+   "pilihan": [
+    {
+     "teks": "صَائِمٌ",
+     "alasan": "Huruf illat menjadi hamzah setelah alif."
+    },
+    {
+     "teks": "صَاوِمٌ",
+     "alasan": "Wau harus diganti hamzah."
+    },
+    {
+     "teks": "مَصُومٌ",
+     "alasan": "Ini berwazan isim maf'ul."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Mengapa مَجْلِسٌ berkasrah pada lam?",
+   "pilihan": [
+    {
+     "teks": "Karena mudhari'nya يَجْلِسُ berkasrah",
+     "alasan": "Ain kasrah menghasilkan مَفْعِلٌ."
+    },
+    {
+     "teks": "Karena ia isim alat",
+     "alasan": "Isim alat diawali مِـ."
+    },
+    {
+     "teks": "Karena didahului huruf jar",
+     "alasan": "Kasrah ini di tengah kata, bukan i'rab."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "مَلْعَبٌ",
+   "arti": "tempat bermain",
+   "pilihan": [
+    {
+     "teks": "isim zaman/makan",
+     "alasan": "Wazan مَفْعَلٌ dengan mim fathah."
+    },
+    {
+     "teks": "isim maf'ul",
+     "alasan": "Belum tepat. Wazan مَفْعَلٌ dengan mim fathah."
+    },
+    {
+     "teks": "isim fa'il",
+     "alasan": "Belum tepat. Wazan مَفْعَلٌ dengan mim fathah."
+    },
+    {
+     "teks": "sifat musyabbahah",
+     "alasan": "Belum tepat. Wazan مَفْعَلٌ dengan mim fathah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "مِنْشَارٌ",
+   "arti": "gergaji",
+   "pilihan": [
+    {
+     "teks": "isim alat",
+     "alasan": "Wazan مِفْعَالٌ."
+    },
+    {
+     "teks": "isim maf'ul",
+     "alasan": "Belum tepat. Wazan مِفْعَالٌ."
+    },
+    {
+     "teks": "sifat musyabbahah",
+     "alasan": "Belum tepat. Wazan مِفْعَالٌ."
+    },
+    {
+     "teks": "isim tafdhil",
+     "alasan": "Belum tepat. Wazan مِفْعَالٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk isim apa?",
+   "pasangan": [
+    {
+     "kiri": "شُجَاعٌ",
+     "kanan": "sifat musyabbahah",
+     "alasan": "Sifat yang menetap dari شَجُعَ."
+    },
+    {
+     "kiri": "سَامِعٌ",
+     "kanan": "isim fa'il",
+     "alasan": "Wazan فَاعِلٌ."
+    },
+    {
+     "kiri": "مَسْمُوعٌ",
+     "kanan": "isim maf'ul",
+     "alasan": "Wazan مَفْعُولٌ."
+    },
+    {
+     "kiri": "مَلْعَبٌ",
+     "kanan": "isim zaman/makan",
+     "alasan": "Wazan مَفْعَلٌ dengan mim fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-l06",
+   "untuk": "latihan",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "fail-maful"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "دَاعٍ",
+   "arti": "yang memanggil",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "د ع ي",
+       "د ع و",
+       "د ع ا"
+      ],
+      "wazan": [
+       "فَاعِلٌ",
+       "مَفْعِلٌ",
+       "مُسْتَفْعَلٌ"
+      ],
+      "shighat": [
+       "isim fa'il",
+       "isim tafdhil",
+       "isim alat"
+      ],
+      "proses": [
+       "Tidak ada i'lal",
+       "Huruf illat di akhir dibuang karena bertemu tanwin",
+       "Harakat wau dipindah, lalu satu wau dibuang"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "د ع و",
+       "wazan": "فَاعِلٌ",
+       "shighat": "isim fa'il",
+       "proses": "Huruf illat di akhir dibuang karena bertemu tanwin"
+      }
+     ],
+     "penjelasan": "saat beralif lam menjadi الدَّاعِي. Prosesnya: huruf illat di akhir dibuang karena bertemu tanwin."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-l07",
+   "untuk": "latihan",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "مَكَانٌ",
+   "arti": "tempat",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ك ا ن",
+       "ك و ن",
+       "ك ي ن"
+      ],
+      "wazan": [
+       "مَفْعُولٌ",
+       "مُسْتَفْعَلٌ",
+       "مَفْعَلٌ"
+      ],
+      "shighat": [
+       "isim zaman/makan",
+       "sifat musyabbahah",
+       "isim tafdhil"
+      ],
+      "proses": [
+       "Harakat wau dipindah, lalu satu wau dibuang",
+       "Harakat wau dipindah, lalu wau diganti alif",
+       "Huruf illat di akhir dibuang karena bertemu tanwin"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ك و ن",
+       "wazan": "مَفْعَلٌ",
+       "shighat": "isim zaman/makan",
+       "proses": "Harakat wau dipindah, lalu wau diganti alif"
+      }
+     ],
+     "penjelasan": "asalnya مَكْوَنٌ. Prosesnya: harakat wau dipindah, lalu wau diganti alif. Sebagian ahli bahasa mengambil akarnya dari م ك ن."
+    }
+   ],
+   "status": "PERLU DIPERIKSA"
+  },
+  {
+   "id": "L19-l08",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "أَفْضَلُ",
+   "pilihan": [
+    {
+     "teks": "lebih utama",
+     "alasan": "أَفْضَلُ berarti lebih utama."
+    },
+    {
+     "teks": "haus",
+     "alasan": "Itu arti عَطْشَانُ."
+    },
+    {
+     "teks": "pemberani",
+     "alasan": "Itu arti شُجَاعٌ."
+    },
+    {
+     "teks": "sapu",
+     "alasan": "Itu arti مِكْنَسَةٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَجْلِسٌ",
+   "pilihan": [
+    {
+     "teks": "tempat duduk, majelis",
+     "alasan": "مَجْلِسٌ berarti tempat duduk, majelis."
+    },
+    {
+     "teks": "pemberani",
+     "alasan": "Itu arti شُجَاعٌ."
+    },
+    {
+     "teks": "sapu",
+     "alasan": "Itu arti مِكْنَسَةٌ."
+    },
+    {
+     "teks": "janji temu",
+     "alasan": "Itu arti مَوْعِدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَوْعِدٌ",
+   "pilihan": [
+    {
+     "teks": "janji temu",
+     "alasan": "مَوْعِدٌ berarti janji temu."
+    },
+    {
+     "teks": "penulis",
+     "alasan": "Itu arti كَاتِبٌ."
+    },
+    {
+     "teks": "lebih utama",
+     "alasan": "Itu arti أَفْضَلُ."
+    },
+    {
+     "teks": "tempat duduk, majelis",
+     "alasan": "Itu arti مَجْلِسٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مِكْنَسَةٌ",
+   "pilihan": [
+    {
+     "teks": "sapu",
+     "alasan": "مِكْنَسَةٌ berarti sapu."
+    },
+    {
+     "teks": "janji temu",
+     "alasan": "Itu arti مَوْعِدٌ."
+    },
+    {
+     "teks": "pemberani",
+     "alasan": "Itu arti شُجَاعٌ."
+    },
+    {
+     "teks": "tempat duduk, majelis",
+     "alasan": "Itu arti مَجْلِسٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "fail-maful"
+   ],
+   "tanya": "الْمُعَلَّمُ berarti apa?",
+   "pilihan": [
+    {
+     "teks": "Yang diajar",
+     "alasan": "Fathah pada lam menunjukkan isim maf'ul."
+    },
+    {
+     "teks": "Yang mengajar",
+     "alasan": "Itu الْمُعَلِّمُ."
+    },
+    {
+     "teks": "Tempat mengajar",
+     "alasan": "Bentuk ini orang yang dikenai perbuatan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "musyabbahah"
+   ],
+   "tanya": "Apa beda كَاتِبٌ dan كَرِيمٌ?",
+   "pilihan": [
+    {
+     "teks": "كَاتِبٌ perbuatan, كَرِيمٌ sifat yang menetap",
+     "alasan": "Itulah beda isim fa'il dan sifat musyabbahah."
+    },
+    {
+     "teks": "Keduanya isim maf'ul",
+     "alasan": "Isim maf'ul berwazan مَفْعُولٌ."
+    },
+    {
+     "teks": "كَرِيمٌ menunjukkan tempat",
+     "alasan": "Isim makan berwazan مَفْعَلٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "musyabbahah"
+   ],
+   "tanya": "صَبَّارٌ, dari صَبَرَ, bermakna apa?",
+   "pilihan": [
+    {
+     "teks": "Sangat sabar",
+     "alasan": "فَعَّالٌ wazan mubalaghah."
+    },
+    {
+     "teks": "Lebih sabar",
+     "alasan": "Itu أَصْبَرُ."
+    },
+    {
+     "teks": "Tempat bersabar",
+     "alasan": "Bukan wazan makan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tafdhil"
+   ],
+   "tanya": "Lengkapi: السَّيَّارَةُ ... مِنَ الدَّرَّاجَةِ (lebih cepat)",
+   "pilihan": [
+    {
+     "teks": "أَسْرَعُ",
+     "alasan": "Dengan مِنْ, tafdhil tetap mufrad mudzakkar."
+    },
+    {
+     "teks": "سَرِيعَةٌ",
+     "alasan": "Ini \"cepat\", bukan \"lebih cepat\"."
+    },
+    {
+     "teks": "سُرْعَى",
+     "alasan": "Dengan مِنْ tidak dimuannatskan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tafdhil"
+   ],
+   "tanya": "Apa muannats dari الْأَكْبَرُ?",
+   "pilihan": [
+    {
+     "teks": "الْكُبْرَى",
+     "alasan": "Wazan فُعْلَى."
+    },
+    {
+     "teks": "الْكَبِيرَةُ",
+     "alasan": "Ini \"yang besar\"."
+    },
+    {
+     "teks": "الْأَكْبَرَةُ",
+     "alasan": "Tafdhil tidak memakai ta marbuthah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Apa arti مِفْتَاحٌ dilihat dari wazannya?",
+   "pilihan": [
+    {
+     "teks": "Alat untuk membuka",
+     "alasan": "Mim berkasrah, wazan مِفْعَالٌ."
+    },
+    {
+     "teks": "Tempat membuka",
+     "alasan": "Isim makan diawali مَـ."
+    },
+    {
+     "teks": "Yang dibuka",
+     "alasan": "Itu مَفْتُوحٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "مِكْنَسَةٌ",
+   "arti": "sapu",
+   "pilihan": [
+    {
+     "teks": "isim alat",
+     "alasan": "Wazan مِفْعَلَةٌ dengan mim kasrah."
+    },
+    {
+     "teks": "isim zaman/makan",
+     "alasan": "Belum tepat. Wazan مِفْعَلَةٌ dengan mim kasrah."
+    },
+    {
+     "teks": "isim maf'ul",
+     "alasan": "Belum tepat. Wazan مِفْعَلَةٌ dengan mim kasrah."
+    },
+    {
+     "teks": "sifat musyabbahah",
+     "alasan": "Belum tepat. Wazan مِفْعَلَةٌ dengan mim kasrah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "أَفْضَلُ",
+   "arti": "lebih utama",
+   "pilihan": [
+    {
+     "teks": "isim tafdhil",
+     "alasan": "Wazan أَفْعَلُ dengan makna lebih."
+    },
+    {
+     "teks": "isim zaman/makan",
+     "alasan": "Belum tepat. Wazan أَفْعَلُ dengan makna lebih."
+    },
+    {
+     "teks": "sifat musyabbahah",
+     "alasan": "Belum tepat. Wazan أَفْعَلُ dengan makna lebih."
+    },
+    {
+     "teks": "isim alat",
+     "alasan": "Belum tepat. Wazan أَفْعَلُ dengan makna lebih."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "سَامِعٌ",
+   "arti": "yang mendengar",
+   "pilihan": [
+    {
+     "teks": "isim fa'il",
+     "alasan": "Wazan فَاعِلٌ."
+    },
+    {
+     "teks": "isim alat",
+     "alasan": "Belum tepat. Wazan فَاعِلٌ."
+    },
+    {
+     "teks": "isim maf'ul",
+     "alasan": "Belum tepat. Wazan فَاعِلٌ."
+    },
+    {
+     "teks": "isim tafdhil",
+     "alasan": "Belum tepat. Wazan فَاعِلٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "مَسْمُوعٌ",
+   "arti": "yang didengar",
+   "pilihan": [
+    {
+     "teks": "isim maf'ul",
+     "alasan": "Wazan مَفْعُولٌ."
+    },
+    {
+     "teks": "isim alat",
+     "alasan": "Belum tepat. Wazan مَفْعُولٌ."
+    },
+    {
+     "teks": "isim tafdhil",
+     "alasan": "Belum tepat. Wazan مَفْعُولٌ."
+    },
+    {
+     "teks": "isim zaman/makan",
+     "alasan": "Belum tepat. Wazan مَفْعُولٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "شُجَاعٌ",
+   "arti": "pemberani",
+   "pilihan": [
+    {
+     "teks": "sifat musyabbahah",
+     "alasan": "Sifat yang menetap dari شَجُعَ."
+    },
+    {
+     "teks": "isim tafdhil",
+     "alasan": "Belum tepat. Sifat yang menetap dari شَجُعَ."
+    },
+    {
+     "teks": "isim maf'ul",
+     "alasan": "Belum tepat. Sifat yang menetap dari شَجُعَ."
+    },
+    {
+     "teks": "isim alat",
+     "alasan": "Belum tepat. Sifat yang menetap dari شَجُعَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "مُؤْمِنٌ",
+   "arti": "orang beriman",
+   "pilihan": [
+    {
+     "teks": "isim fa'il",
+     "alasan": "Awalan مُـ dan kasrah sebelum akhir."
+    },
+    {
+     "teks": "isim zaman/makan",
+     "alasan": "Belum tepat. Awalan مُـ dan kasrah sebelum akhir."
+    },
+    {
+     "teks": "isim maf'ul",
+     "alasan": "Belum tepat. Awalan مُـ dan kasrah sebelum akhir."
+    },
+    {
+     "teks": "isim tafdhil",
+     "alasan": "Belum tepat. Awalan مُـ dan kasrah sebelum akhir."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "مُحْتَرَمٌ",
+   "arti": "yang dihormati",
+   "pilihan": [
+    {
+     "teks": "isim maf'ul",
+     "alasan": "Awalan مُـ dan fathah sebelum akhir."
+    },
+    {
+     "teks": "isim tafdhil",
+     "alasan": "Belum tepat. Awalan مُـ dan fathah sebelum akhir."
+    },
+    {
+     "teks": "isim fa'il",
+     "alasan": "Belum tepat. Awalan مُـ dan fathah sebelum akhir."
+    },
+    {
+     "teks": "sifat musyabbahah",
+     "alasan": "Belum tepat. Awalan مُـ dan fathah sebelum akhir."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Termasuk isim apa?",
+   "ar": "مَوْعِدٌ",
+   "arti": "waktu atau tempat janji",
+   "pilihan": [
+    {
+     "teks": "isim zaman/makan",
+     "alasan": "Mitsal berwazan مَفْعِلٌ."
+    },
+    {
+     "teks": "sifat musyabbahah",
+     "alasan": "Belum tepat. Mitsal berwazan مَفْعِلٌ."
+    },
+    {
+     "teks": "isim alat",
+     "alasan": "Belum tepat. Mitsal berwazan مَفْعِلٌ."
+    },
+    {
+     "teks": "isim fa'il",
+     "alasan": "Belum tepat. Mitsal berwazan مَفْعِلٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k15",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "fail-maful"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "مَقُولٌ",
+   "arti": "yang dikatakan",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ق ي ل",
+       "ق و ل",
+       "ق ا ل"
+      ],
+      "wazan": [
+       "فَعِيلٌ",
+       "مِفْعَالٌ",
+       "مَفْعُولٌ"
+      ],
+      "shighat": [
+       "sifat musyabbahah",
+       "isim zaman/makan",
+       "isim maf'ul"
+      ],
+      "proses": [
+       "Harakat wau dipindah, lalu satu wau dibuang",
+       "Tidak ada i'lal",
+       "Huruf illat di akhir dibuang karena bertemu tanwin"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ق و ل",
+       "wazan": "مَفْعُولٌ",
+       "shighat": "isim maf'ul",
+       "proses": "Harakat wau dipindah, lalu satu wau dibuang"
+      }
+     ],
+     "penjelasan": "ada dua wau, salah satunya dibuang. Prosesnya: harakat wau dipindah, lalu satu wau dibuang."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k16",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "fail-maful"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "مُسْتَخْرَجٌ",
+   "arti": "yang dikeluarkan",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "خ ر ج",
+       "م س ت",
+       "س ت خ"
+      ],
+      "wazan": [
+       "مُسْتَفْعَلٌ",
+       "فَعَّلَ",
+       "فَاعِلٌ"
+      ],
+      "shighat": [
+       "fi'il madhi",
+       "isim maf'ul",
+       "isim zaman/makan"
+      ],
+      "proses": [
+       "Harakat wau dipindah, lalu satu wau dibuang",
+       "Tidak ada i'lal",
+       "Harakat wau dipindah, lalu wau diganti alif"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "خ ر ج",
+       "wazan": "مُسْتَفْعَلٌ",
+       "shighat": "isim maf'ul",
+       "proses": "Tidak ada i'lal"
+      }
+     ],
+     "penjelasan": "dari اِسْتَخْرَجَ, ra berfathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k17",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "مِفْتَاحٌ",
+   "arti": "kunci",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ف ت ح",
+       "ت ف ح",
+       "م ف ت"
+      ],
+      "wazan": [
+       "أَفْعَلُ",
+       "مِفْعَالٌ",
+       "مُسْتَفْعَلٌ"
+      ],
+      "shighat": [
+       "isim alat",
+       "isim tafdhil",
+       "isim fa'il"
+      ],
+      "proses": [
+       "Harakat wau dipindah, lalu satu wau dibuang",
+       "Huruf illat di akhir dibuang karena bertemu tanwin",
+       "Tidak ada i'lal"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ف ت ح",
+       "wazan": "مِفْعَالٌ",
+       "shighat": "isim alat",
+       "proses": "Tidak ada i'lal"
+      }
+     ],
+     "penjelasan": "mim berkasrah menandakan alat."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k18",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "مَجْلِسٌ",
+   "arti": "tempat duduk",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ل ج س",
+       "ج ل س",
+       "م ج ل"
+      ],
+      "wazan": [
+       "فَاعِلٌ",
+       "أَفْعَلُ",
+       "مَفْعِلٌ"
+      ],
+      "shighat": [
+       "isim alat",
+       "sifat musyabbahah",
+       "isim zaman/makan"
+      ],
+      "proses": [
+       "Huruf illat di akhir dibuang karena bertemu tanwin",
+       "Harakat wau dipindah, lalu satu wau dibuang",
+       "Tidak ada i'lal"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ج ل س",
+       "wazan": "مَفْعِلٌ",
+       "shighat": "isim zaman/makan",
+       "proses": "Tidak ada i'lal"
+      }
+     ],
+     "penjelasan": "ain mudhari'nya kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k19",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "أَسْرَعُ",
+   "arti": "lebih cepat",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ر س ع",
+       "س ر ع",
+       "أ س ر"
+      ],
+      "wazan": [
+       "مَفْعُولٌ",
+       "أَفْعَلُ",
+       "مِفْعَالٌ"
+      ],
+      "shighat": [
+       "isim fa'il",
+       "fi'il madhi",
+       "isim tafdhil"
+      ],
+      "proses": [
+       "Huruf illat di akhir dibuang karena bertemu tanwin",
+       "Harakat wau dipindah, lalu satu wau dibuang",
+       "Tidak ada i'lal"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "س ر ع",
+       "wazan": "أَفْعَلُ",
+       "shighat": "isim tafdhil",
+       "proses": "Tidak ada i'lal"
+      }
+     ],
+     "penjelasan": "bermakna perbandingan."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k20",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "شَدِيدٌ",
+   "arti": "sangat kuat",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ش د د",
+       "ش د ي",
+       "د ي د"
+      ],
+      "wazan": [
+       "فَاعِلٌ",
+       "فَعِيلٌ",
+       "أَفْعَلُ"
+      ],
+      "shighat": [
+       "fi'il madhi",
+       "sifat musyabbahah",
+       "isim fa'il"
+      ],
+      "proses": [
+       "Harakat wau dipindah, lalu satu wau dibuang",
+       "Tidak ada i'lal",
+       "Harakat wau dipindah, lalu wau diganti alif"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ش د د",
+       "wazan": "فَعِيلٌ",
+       "shighat": "sifat musyabbahah",
+       "proses": "Tidak ada i'lal"
+      }
+     ],
+     "penjelasan": "dua dal terpisah oleh ya, jadi tidak dilebur."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k21",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk isim apa?",
+   "pasangan": [
+    {
+     "kiri": "مُحْتَرَمٌ",
+     "kanan": "isim maf'ul",
+     "alasan": "Awalan مُـ dan fathah sebelum akhir."
+    },
+    {
+     "kiri": "مَوْعِدٌ",
+     "kanan": "isim zaman/makan",
+     "alasan": "Mitsal berwazan مَفْعِلٌ."
+    },
+    {
+     "kiri": "مِكْنَسَةٌ",
+     "kanan": "isim alat",
+     "alasan": "Wazan مِفْعَلَةٌ dengan mim kasrah."
+    },
+    {
+     "kiri": "شُجَاعٌ",
+     "kanan": "sifat musyabbahah",
+     "alasan": "Sifat yang menetap dari شَجُعَ."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k22",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "كَاتِبٌ",
+     "kanan": "penulis",
+     "alasan": "Dibaca kaatibun."
+    },
+    {
+     "kiri": "أَكْبَرُ",
+     "kanan": "lebih besar",
+     "alasan": "Dibaca akbaru."
+    },
+    {
+     "kiri": "أَفْضَلُ",
+     "kanan": "lebih utama",
+     "alasan": "Dibaca afdhalu."
+    },
+    {
+     "kiri": "مَجْلِسٌ",
+     "kanan": "tempat duduk, majelis",
+     "alasan": "Dibaca majlisun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k23",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "مَوْعِدٌ",
+     "kanan": "janji temu",
+     "alasan": "Dibaca mau'idun."
+    },
+    {
+     "kiri": "مِكْنَسَةٌ",
+     "kanan": "sapu",
+     "alasan": "Dibaca miknasatun."
+    },
+    {
+     "kiri": "شُجَاعٌ",
+     "kanan": "pemberani",
+     "alasan": "Dibaca syujaa'un."
+    },
+    {
+     "kiri": "عَطْشَانُ",
+     "kanan": "haus",
+     "alasan": "Dibaca 'athsyaanu."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k24",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Susun kalimat: \"Zaid lebih tinggi daripada saudaranya.\"",
+   "potongan": [
+    "زَيْدٌ",
+    "أَطْوَلُ",
+    "مِنْ",
+    "أَخِيهِ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Tafdhil diikuti مِنْ, dan أَخِيهِ jar dengan ya.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k25",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "zaman-alat"
+   ],
+   "tanya": "Susun kalimat: \"Kunci itu di kantor.\"",
+   "potongan": [
+    "الْمِفْتَاحُ",
+    "فِي",
+    "الْمَكْتَبِ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Isim alat menjadi mubtada.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k26",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "كَاتِبٌ",
+   "pilihan": [
+    {
+     "teks": "penulis",
+     "alasan": "كَاتِبٌ berarti penulis."
+    },
+    {
+     "teks": "haus",
+     "alasan": "Itu arti عَطْشَانُ."
+    },
+    {
+     "teks": "pemberani",
+     "alasan": "Itu arti شُجَاعٌ."
+    },
+    {
+     "teks": "janji temu",
+     "alasan": "Itu arti مَوْعِدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k27",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "أَكْبَرُ",
+   "pilihan": [
+    {
+     "teks": "lebih besar",
+     "alasan": "أَكْبَرُ berarti lebih besar."
+    },
+    {
+     "teks": "sapu",
+     "alasan": "Itu arti مِكْنَسَةٌ."
+    },
+    {
+     "teks": "tempat duduk, majelis",
+     "alasan": "Itu arti مَجْلِسٌ."
+    },
+    {
+     "teks": "pemberani",
+     "alasan": "Itu arti شُجَاعٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k28",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "أَفْضَلُ",
+   "pilihan": [
+    {
+     "teks": "lebih utama",
+     "alasan": "أَفْضَلُ berarti lebih utama."
+    },
+    {
+     "teks": "haus",
+     "alasan": "Itu arti عَطْشَانُ."
+    },
+    {
+     "teks": "pemberani",
+     "alasan": "Itu arti شُجَاعٌ."
+    },
+    {
+     "teks": "sapu",
+     "alasan": "Itu arti مِكْنَسَةٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَجْلِسٌ",
+   "pilihan": [
+    {
+     "teks": "tempat duduk, majelis",
+     "alasan": "مَجْلِسٌ berarti tempat duduk, majelis."
+    },
+    {
+     "teks": "pemberani",
+     "alasan": "Itu arti شُجَاعٌ."
+    },
+    {
+     "teks": "sapu",
+     "alasan": "Itu arti مِكْنَسَةٌ."
+    },
+    {
+     "teks": "janji temu",
+     "alasan": "Itu arti مَوْعِدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَوْعِدٌ",
+   "pilihan": [
+    {
+     "teks": "janji temu",
+     "alasan": "مَوْعِدٌ berarti janji temu."
+    },
+    {
+     "teks": "penulis",
+     "alasan": "Itu arti كَاتِبٌ."
+    },
+    {
+     "teks": "lebih utama",
+     "alasan": "Itu arti أَفْضَلُ."
+    },
+    {
+     "teks": "tempat duduk, majelis",
+     "alasan": "Itu arti مَجْلِسٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k31",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مِكْنَسَةٌ",
+   "pilihan": [
+    {
+     "teks": "sapu",
+     "alasan": "مِكْنَسَةٌ berarti sapu."
+    },
+    {
+     "teks": "janji temu",
+     "alasan": "Itu arti مَوْعِدٌ."
+    },
+    {
+     "teks": "pemberani",
+     "alasan": "Itu arti شُجَاعٌ."
+    },
+    {
+     "teks": "tempat duduk, majelis",
+     "alasan": "Itu arti مَجْلِسٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L19-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-19"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "شُجَاعٌ",
+   "pilihan": [
+    {
+     "teks": "pemberani",
+     "alasan": "شُجَاعٌ berarti pemberani."
+    },
+    {
+     "teks": "sapu",
+     "alasan": "Itu arti مِكْنَسَةٌ."
+    },
+    {
+     "teks": "janji temu",
+     "alasan": "Itu arti مَوْعِدٌ."
+    },
+    {
+     "teks": "haus",
+     "alasan": "Itu arti عَطْشَانُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Isim fa'il**: pelaku",
+    "كَاتِبٌ"
+   ],
+   [
+    "**Isim maf'ul**: yang dikenai",
+    "مَكْتُوبٌ"
+   ],
+   [
+    "**Musyabbahah**: sifat menetap",
+    "كَرِيمٌ"
+   ],
+   [
+    "**Tafdhil**: lebih, paling",
+    "أَكْبَرُ"
+   ],
+   [
+    "**Zaman, makan**: مَـ",
+    "مَجْلِسٌ"
+   ],
+   [
+    "**Alat**: مِـ",
+    "مِفْتَاحٌ"
+   ]
+  ]
+ }
+}

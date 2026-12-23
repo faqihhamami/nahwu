@@ -1,0 +1,2621 @@
+{
+ "id": 13,
+ "jenjang": "menengah",
+ "judul": "Kana, inna, zhanna, dan saudara-saudaranya",
+ "prasyarat": [
+  5,
+  11
+ ],
+ "tujuan": [
+  "Mengubah i'rab mubtada dan khabar sesuai 'amil yang masuk.",
+  "Membedakan kelompok kana, inna, dan zhanna."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab 'amil yang masuk pada mubtada dan khabar"
+  },
+  {
+   "kitab": "Al-'Imrithi",
+   "bab": "bab 'amil nawasikh"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Kana dan saudaranya",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Ada kata yang masuk ke jumlah ismiyah lalu mengubah i'rabnya. Kata itu disebut [[nawasikh]]. Kelompok pertama adalah **كَانَ**."
+    },
+    {
+     "t": "p",
+     "isi": "Kana **merafa'kan mubtada** (menjadi [[isim kana]]) dan **menashabkan khabar** (menjadi [[khabar kana]])."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Sebelum",
+      "Sesudah"
+     ],
+     "baris": [
+      [
+       "الْجَوُّ بَارِدٌ",
+       "كَانَ الْجَوُّ بَارِدًا"
+      ]
+     ]
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Saudara kana",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "أَصْبَحَ",
+       "menjadi, di waktu pagi"
+      ],
+      [
+       "صَارَ",
+       "menjadi"
+      ],
+      [
+       "لَيْسَ",
+       "bukan, tidak"
+      ],
+      [
+       "مَا زَالَ",
+       "masih"
+      ],
+      [
+       "ظَلَّ، بَاتَ، أَمْسَى، أَضْحَى",
+       "tetap, bermalam, di waktu sore, di waktu dhuha"
+      ],
+      [
+       "مَا دَامَ",
+       "selama"
+      ]
+     ]
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Inna dan saudaranya",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Kelompok **إِنَّ** kebalikan dari kana: **menashabkan mubtada** ([[isim inna]]) dan **merafa'kan khabar** ([[khabar inna]])."
+    },
+    {
+     "t": "matan",
+     "ar": "إِنَّ الْعِلْمَ نُورٌ",
+     "ket": "Sesungguhnya ilmu itu cahaya."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Huruf",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "إِنَّ، أَنَّ",
+       "sesungguhnya, bahwa"
+      ],
+      [
+       "كَأَنَّ",
+       "seakan-akan"
+      ],
+      [
+       "لَكِنَّ",
+       "tetapi"
+      ],
+      [
+       "لَيْتَ",
+       "andai saja"
+      ],
+      [
+       "لَعَلَّ",
+       "semoga, mungkin"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Kana dan saudaranya adalah fi'il. Inna dan saudaranya adalah harf."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Zhanna dan saudaranya",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Kelompok **ظَنَّ** adalah fi'il yang punya fa'il sendiri, lalu **menashabkan mubtada dan khabar** sebagai maf'ul bih pertama dan kedua."
+    },
+    {
+     "t": "matan",
+     "ar": "ظَنَنْتُ زَيْدًا طَالِبًا",
+     "ket": "Saya mengira Zaid seorang siswa."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Fi'il",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "ظَنَّ، حَسِبَ، زَعَمَ",
+       "mengira, menyangka, mengaku"
+      ],
+      [
+       "رَأَى، عَلِمَ، وَجَدَ",
+       "memandang, mengetahui, mendapati"
+      ],
+      [
+       "جَعَلَ، اِتَّخَذَ",
+       "menjadikan"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "رَأَى di sini berarti \"memandang, berpendapat\". Jika berarti melihat dengan mata, ia hanya punya satu maf'ul bih."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "كَانَ الْجَوُّ بَارِدًا",
+   "arti": "Cuaca tadinya dingin.",
+   "ket": "الْجَوُّ isim kana, بَارِدًا khabar kana.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "أَصْبَحَ الْمَرِيضُ صَحِيحًا",
+   "arti": "Orang sakit itu menjadi sehat.",
+   "ket": "الْمَرِيضُ isim kana, صَحِيحًا khabar kana.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "لَيْسَ الْبَابُ مَفْتُوحًا",
+   "arti": "Pintu itu tidak terbuka.",
+   "ket": "الْبَابُ isim kana, مَفْتُوحًا khabar kana.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "كَانَ الْمُسْلِمُونَ صَادِقِينَ",
+   "arti": "Orang-orang muslim itu jujur.",
+   "ket": "الْمُسْلِمُونَ isim kana, صَادِقِينَ khabar kana. Jamak mudzakkar salim: rafa' dengan wau, nashab dengan ya.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "إِنَّ الْعِلْمَ نُورٌ",
+   "arti": "Sesungguhnya ilmu itu cahaya.",
+   "ket": "الْعِلْمَ isim inna, نُورٌ khabar inna.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "لَعَلَّ الْمَرِيضَ نَائِمٌ",
+   "arti": "Mungkin orang sakit itu tidur.",
+   "ket": "الْمَرِيضَ isim inna, نَائِمٌ khabar inna.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "كَأَنَّ الْبَيْتَ قَصْرٌ",
+   "arti": "Rumah itu seakan-akan istana.",
+   "ket": "الْبَيْتَ isim inna, قَصْرٌ khabar inna.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "إِنَّ أَبَاكَ كَرِيمٌ",
+   "arti": "Sesungguhnya ayahmu dermawan.",
+   "ket": "أَبَاكَ isim inna, كَرِيمٌ khabar inna. أَبَاكَ nashab dengan alif.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Menukar kerja kana dan inna",
+   "salah": "إِنَّ الْعِلْمُ نُورًا",
+   "benar": "إِنَّ الْعِلْمَ نُورٌ",
+   "alasan": "Inna: isim nashab, khabar rafa'."
+  },
+  {
+   "judul": "Mengira khabar yang didahulukan adalah isim kana",
+   "salah": "فِي الْبَيْتِ disebut isim pada كَانَ فِي الْبَيْتِ رَجُلٌ",
+   "benar": "رَجُلٌ isim kana yang diakhirkan",
+   "alasan": "Jar dan majrur berkaitan dengan khabar yang didahulukan."
+  },
+  {
+   "judul": "Memperlakukan لَيْسَ seperti inna",
+   "salah": "لَيْسَ الْبَيْتَ كَبِيرٌ",
+   "benar": "لَيْسَ الْبَيْتُ كَبِيرًا",
+   "alasan": "لَيْسَ saudara kana."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L13-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Lengkapi: كَانَ الطَّالِبُ ... (Siswa itu dulu malas)",
+   "pilihan": [
+    {
+     "teks": "كَسُولًا",
+     "alasan": "Khabar kana nashab."
+    },
+    {
+     "teks": "كَسُولٌ",
+     "alasan": "Rafa' hanya jika tanpa kana."
+    },
+    {
+     "teks": "كَسُولٍ",
+     "alasan": "Tidak ada yang menjarkan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Berapa maf'ul bih yang diperlukan ظَنَّ?",
+   "pilihan": [
+    {
+     "teks": "Dua",
+     "alasan": "Asalnya mubtada dan khabar."
+    },
+    {
+     "teks": "Satu",
+     "alasan": "Itu fi'il muta'addi biasa."
+    },
+    {
+     "teks": "Tidak ada",
+     "alasan": "ظَنَّ termasuk muta'addi."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Termasuk kelompok mana?",
+   "ar": "صَارَ",
+   "arti": "menjadi",
+   "pilihan": [
+    {
+     "teks": "kana",
+     "alasan": "Merafa'kan isim dan menashabkan khabar."
+    },
+    {
+     "teks": "zhanna",
+     "alasan": "Belum tepat. Merafa'kan isim dan menashabkan khabar."
+    },
+    {
+     "teks": "inna",
+     "alasan": "Belum tepat. Merafa'kan isim dan menashabkan khabar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Termasuk kelompok mana?",
+   "ar": "زَعَمَ",
+   "arti": "mengaku",
+   "pilihan": [
+    {
+     "teks": "zhanna",
+     "alasan": "Menashabkan dua maf'ul bih."
+    },
+    {
+     "teks": "inna",
+     "alasan": "Belum tepat. Menashabkan dua maf'ul bih."
+    },
+    {
+     "teks": "kana",
+     "alasan": "Belum tepat. Menashabkan dua maf'ul bih."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk kelompok mana?",
+   "pasangan": [
+    {
+     "kiri": "بَاتَ",
+     "kanan": "kana",
+     "alasan": "Merafa'kan isim dan menashabkan khabar."
+    },
+    {
+     "kiri": "زَعَمَ",
+     "kanan": "zhanna",
+     "alasan": "Menashabkan dua maf'ul bih."
+    },
+    {
+     "kiri": "لَكِنَّ",
+     "kanan": "inna",
+     "alasan": "Harf yang menashabkan isimnya."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l06",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Apa kedudukan الْجَوُّ dalam kalimat ini?",
+   "ar": "كَانَ الْجَوُّ بَارِدًا",
+   "arti": "Cuaca tadinya dingin.",
+   "pilihan": [
+    {
+     "teks": "isim kana",
+     "alasan": "Isim kana, marfu' dengan dhammah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: asalnya khabar, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l07",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "كَانَ الْجَوُّ بَارِدًا",
+   "arti": "Cuaca tadinya dingin.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih kedua",
+       "mudhaf ilaih",
+       "fa'il",
+       "isim kana"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "alif",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Asalnya mubtada, dimasuki kana atau saudaranya",
+       "Asalnya khabar, dimasuki zhanna atau saudaranya",
+       "Sandaran bagi isim sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim kana",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Asalnya mubtada, dimasuki kana atau saudaranya"
+      }
+     ],
+     "penjelasan": "Isim kana, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "isim kana",
+       "maf'ul bih kedua",
+       "khabar kana",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Asalnya khabar, dimasuki zhanna atau saudaranya",
+       "Asalnya khabar, dimasuki kana atau saudaranya",
+       "Asalnya mubtada, dimasuki kana atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar kana",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya khabar, dimasuki kana atau saudaranya"
+      }
+     ],
+     "penjelasan": "Khabar kana, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l08",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "لَعَلَّ الْمَرِيضَ نَائِمٌ",
+   "arti": "Mungkin orang sakit itu tidur.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "isim inna",
+       "khabar inna",
+       "maf'ul bih",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "ya",
+       "fathah",
+       "wau"
+      ],
+      "alasan": [
+       "Asalnya khabar, dimasuki inna atau saudaranya",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Asalnya mubtada, dimasuki inna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim inna",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya mubtada, dimasuki inna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Isim inna, manshub dengan fathah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "fa'il",
+       "khabar inna",
+       "mudhaf ilaih",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "dhammah",
+       "alif",
+       "kasrah"
+      ],
+      "alasan": [
+       "Asalnya khabar, dimasuki inna atau saudaranya",
+       "Pelaku setelah fi'il ma'lum",
+       "Sandaran bagi isim sebelumnya",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar inna",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Asalnya khabar, dimasuki inna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Khabar inna, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l09",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "جَعَلَ النَّجَّارُ الْخَشَبَ بَابًا",
+   "arti": "Tukang kayu itu menjadikan kayu sebagai pintu.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih kedua",
+       "khabar kana",
+       "maf'ul bih pertama",
+       "khabar inna"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "fathah",
+       "wau",
+       "kasrah"
+      ],
+      "alasan": [
+       "Asalnya khabar, dimasuki inna atau saudaranya",
+       "Asalnya mubtada, dimasuki zhanna atau saudaranya",
+       "Asalnya khabar, dimasuki kana atau saudaranya",
+       "Asalnya khabar, dimasuki zhanna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih pertama",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya mubtada, dimasuki zhanna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Maf'ul bih pertama, manshub dengan fathah."
+    },
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih pertama",
+       "isim majrur",
+       "maf'ul bih kedua",
+       "khabar inna"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "wau",
+       "dhammah",
+       "kasrah",
+       "fathah"
+      ],
+      "alasan": [
+       "Didahului huruf jar",
+       "Asalnya khabar, dimasuki zhanna atau saudaranya",
+       "Asalnya mubtada, dimasuki zhanna atau saudaranya",
+       "Asalnya khabar, dimasuki inna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih kedua",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya khabar, dimasuki zhanna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Maf'ul bih kedua, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l10",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Cuaca tadinya dingin.\"",
+   "potongan": [
+    "كَانَ",
+    "الْجَوُّ",
+    "بَارِدًا"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "الْجَوُّ isim kana, بَارِدًا khabar kana. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-l11",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Beri harakat: \"Cuaca tadinya dingin.\"",
+   "jawabanSah": [
+    "كَانَ الْجَوُّ بَارِدًا"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "كَانَ",
+     "isi": "Fi'il naqish, kana atau saudaranya, mabni atas fathah."
+    },
+    {
+     "kata": "الْجَوُّ",
+     "isi": "Isim kana, marfu' dengan dhammah."
+    },
+    {
+     "kata": "بَارِدًا",
+     "isi": "Khabar kana, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Mana yang benar untuk \"Rumah itu tidak luas\"?",
+   "pilihan": [
+    {
+     "teks": "لَيْسَ الْبَيْتُ وَاسِعًا",
+     "alasan": "Isimnya rafa', khabarnya nashab."
+    },
+    {
+     "teks": "لَيْسَ الْبَيْتَ وَاسِعٌ",
+     "alasan": "Ini pola inna, bukan kana."
+    },
+    {
+     "teks": "لَيْسَ الْبَيْتُ وَاسِعٌ",
+     "alasan": "Khabarnya harus nashab."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Lengkapi: إِنَّ ... مُجْتَهِدُونَ (Sesungguhnya para guru itu rajin)",
+   "pilihan": [
+    {
+     "teks": "الْمُعَلِّمِينَ",
+     "alasan": "Isim inna nashab dengan ya."
+    },
+    {
+     "teks": "الْمُعَلِّمُونَ",
+     "alasan": "Wau untuk rafa'."
+    },
+    {
+     "teks": "الْمُعَلِّمَانِ",
+     "alasan": "Ini dua guru dan berhukum rafa'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Apa beda kerja kana dan inna?",
+   "pilihan": [
+    {
+     "teks": "Kana merafa'kan isimnya, inna menashabkan isimnya",
+     "alasan": "Khabarnya juga berkebalikan."
+    },
+    {
+     "teks": "Keduanya sama",
+     "alasan": "Hasil i'rabnya berkebalikan."
+    },
+    {
+     "teks": "Kana menjarkan khabarnya",
+     "alasan": "Tidak ada jar pada kedua kelompok ini."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "لَعَلَّ bermakna apa?",
+   "pilihan": [
+    {
+     "teks": "Semoga atau mungkin",
+     "alasan": "Dipakai untuk harapan yang mungkin terjadi."
+    },
+    {
+     "teks": "Seakan-akan",
+     "alasan": "Itu كَأَنَّ."
+    },
+    {
+     "teks": "Tetapi",
+     "alasan": "Itu لَكِنَّ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Lengkapi: وَجَدْتُ الْعِلْمَ ... (Saya mendapati ilmu itu bermanfaat)",
+   "pilihan": [
+    {
+     "teks": "نَافِعًا",
+     "alasan": "Maf'ul bih kedua, nashab."
+    },
+    {
+     "teks": "نَافِعٌ",
+     "alasan": "Setelah وَجَدَ, khabar menjadi nashab."
+    },
+    {
+     "teks": "نَافِعٍ",
+     "alasan": "Tidak ada yang menjarkan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Termasuk kelompok mana?",
+   "ar": "لَيْتَ",
+   "arti": "andai saja",
+   "pilihan": [
+    {
+     "teks": "inna",
+     "alasan": "Menashabkan isim dan merafa'kan khabar."
+    },
+    {
+     "teks": "kana",
+     "alasan": "Belum tepat. Menashabkan isim dan merafa'kan khabar."
+    },
+    {
+     "teks": "zhanna",
+     "alasan": "Belum tepat. Menashabkan isim dan merafa'kan khabar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Termasuk kelompok mana?",
+   "ar": "حَسِبَ",
+   "arti": "menyangka",
+   "pilihan": [
+    {
+     "teks": "zhanna",
+     "alasan": "Menashabkan dua maf'ul bih."
+    },
+    {
+     "teks": "inna",
+     "alasan": "Belum tepat. Menashabkan dua maf'ul bih."
+    },
+    {
+     "teks": "kana",
+     "alasan": "Belum tepat. Menashabkan dua maf'ul bih."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Termasuk kelompok mana?",
+   "ar": "لَكِنَّ",
+   "arti": "tetapi",
+   "pilihan": [
+    {
+     "teks": "inna",
+     "alasan": "Harf yang menashabkan isimnya."
+    },
+    {
+     "teks": "kana",
+     "alasan": "Belum tepat. Harf yang menashabkan isimnya."
+    },
+    {
+     "teks": "zhanna",
+     "alasan": "Belum tepat. Harf yang menashabkan isimnya."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Termasuk kelompok mana?",
+   "ar": "بَاتَ",
+   "arti": "bermalam",
+   "pilihan": [
+    {
+     "teks": "kana",
+     "alasan": "Merafa'kan isim dan menashabkan khabar."
+    },
+    {
+     "teks": "inna",
+     "alasan": "Belum tepat. Merafa'kan isim dan menashabkan khabar."
+    },
+    {
+     "teks": "zhanna",
+     "alasan": "Belum tepat. Merafa'kan isim dan menashabkan khabar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Apa kedudukan بَارِدًا dalam kalimat ini?",
+   "ar": "كَانَ الْجَوُّ بَارِدًا",
+   "arti": "Cuaca tadinya dingin.",
+   "pilihan": [
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana, manshub dengan fathah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim kana",
+     "alasan": "Isim kana: asalnya mubtada, dimasuki kana atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: asalnya khabar, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Apa kedudukan الْمَرِيضُ dalam kalimat ini?",
+   "ar": "أَصْبَحَ الْمَرِيضُ صَحِيحًا",
+   "arti": "Orang sakit itu menjadi sehat.",
+   "pilihan": [
+    {
+     "teks": "isim kana",
+     "alasan": "Isim kana, marfu' dengan dhammah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: asalnya khabar, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Apa kedudukan صَحِيحًا dalam kalimat ini?",
+   "ar": "أَصْبَحَ الْمَرِيضُ صَحِيحًا",
+   "arti": "Orang sakit itu menjadi sehat.",
+   "pilihan": [
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana, manshub dengan fathah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Apa kedudukan الْبَابُ dalam kalimat ini?",
+   "ar": "لَيْسَ الْبَابُ مَفْتُوحًا",
+   "arti": "Pintu itu tidak terbuka.",
+   "pilihan": [
+    {
+     "teks": "isim kana",
+     "alasan": "Isim kana, marfu' dengan dhammah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: asalnya khabar, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Apa kedudukan مَفْتُوحًا dalam kalimat ini?",
+   "ar": "لَيْسَ الْبَابُ مَفْتُوحًا",
+   "arti": "Pintu itu tidak terbuka.",
+   "pilihan": [
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana, manshub dengan fathah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna: asalnya khabar, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Apa kedudukan الْمُسْلِمُونَ dalam kalimat ini?",
+   "ar": "كَانَ الْمُسْلِمُونَ صَادِقِينَ",
+   "arti": "Orang-orang muslim itu jujur.",
+   "pilihan": [
+    {
+     "teks": "isim kana",
+     "alasan": "Isim kana, marfu' dengan wau."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna: asalnya khabar, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: asalnya khabar, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Apa kedudukan صَادِقِينَ dalam kalimat ini?",
+   "ar": "كَانَ الْمُسْلِمُونَ صَادِقِينَ",
+   "arti": "Orang-orang muslim itu jujur.",
+   "pilihan": [
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana, manshub dengan ya."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih pertama",
+     "alasan": "Maf'ul bih pertama: asalnya mubtada, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Apa kedudukan الْعِلْمَ dalam kalimat ini?",
+   "ar": "إِنَّ الْعِلْمَ نُورٌ",
+   "arti": "Sesungguhnya ilmu itu cahaya.",
+   "pilihan": [
+    {
+     "teks": "isim inna",
+     "alasan": "Isim inna, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna: asalnya khabar, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k18",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Apa kedudukan نُورٌ dalam kalimat ini?",
+   "ar": "إِنَّ الْعِلْمَ نُورٌ",
+   "arti": "Sesungguhnya ilmu itu cahaya.",
+   "pilihan": [
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna, marfu' dengan dhammah."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim kana",
+     "alasan": "Isim kana: asalnya mubtada, dimasuki kana atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana: asalnya khabar, dimasuki kana atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k19",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Apa kedudukan الْمَرِيضَ dalam kalimat ini?",
+   "ar": "لَعَلَّ الْمَرِيضَ نَائِمٌ",
+   "arti": "Mungkin orang sakit itu tidur.",
+   "pilihan": [
+    {
+     "teks": "isim inna",
+     "alasan": "Isim inna, manshub dengan fathah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna: asalnya khabar, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k20",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Apa kedudukan نَائِمٌ dalam kalimat ini?",
+   "ar": "لَعَلَّ الْمَرِيضَ نَائِمٌ",
+   "arti": "Mungkin orang sakit itu tidur.",
+   "pilihan": [
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna, marfu' dengan dhammah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k21",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Apa kedudukan الْبَيْتَ dalam kalimat ini?",
+   "ar": "كَأَنَّ الْبَيْتَ قَصْرٌ",
+   "arti": "Rumah itu seakan-akan istana.",
+   "pilihan": [
+    {
+     "teks": "isim inna",
+     "alasan": "Isim inna, manshub dengan fathah."
+    },
+    {
+     "teks": "isim kana",
+     "alasan": "Isim kana: asalnya mubtada, dimasuki kana atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna: asalnya khabar, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih pertama",
+     "alasan": "Maf'ul bih pertama: asalnya mubtada, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k22",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Apa kedudukan قَصْرٌ dalam kalimat ini?",
+   "ar": "كَأَنَّ الْبَيْتَ قَصْرٌ",
+   "arti": "Rumah itu seakan-akan istana.",
+   "pilihan": [
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna, marfu' dengan dhammah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana: asalnya khabar, dimasuki kana atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k23",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Apa kedudukan أَبَاكَ dalam kalimat ini?",
+   "ar": "إِنَّ أَبَاكَ كَرِيمٌ",
+   "arti": "Sesungguhnya ayahmu dermawan.",
+   "pilihan": [
+    {
+     "teks": "isim inna",
+     "alasan": "Isim inna, manshub dengan alif. Dhamir di akhirnya mudhaf ilaih."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna: asalnya khabar, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k24",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Apa kedudukan كَرِيمٌ dalam kalimat ini?",
+   "ar": "إِنَّ أَبَاكَ كَرِيمٌ",
+   "arti": "Sesungguhnya ayahmu dermawan.",
+   "pilihan": [
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna, marfu' dengan dhammah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana: asalnya khabar, dimasuki kana atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k25",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Apa kedudukan الْقَمَرَ dalam kalimat ini?",
+   "ar": "ظَنَّ الْوَلَدُ الْقَمَرَ قَرِيبًا",
+   "arti": "Anak itu mengira bulan itu dekat.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih pertama",
+     "alasan": "Maf'ul bih pertama, manshub dengan fathah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana: asalnya khabar, dimasuki kana atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: asalnya khabar, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k26",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Apa kedudukan قَرِيبًا dalam kalimat ini?",
+   "ar": "ظَنَّ الْوَلَدُ الْقَمَرَ قَرِيبًا",
+   "arti": "Anak itu mengira bulan itu dekat.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua, manshub dengan fathah."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana: asalnya khabar, dimasuki kana atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih pertama",
+     "alasan": "Maf'ul bih pertama: asalnya mubtada, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k27",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Apa kedudukan الدَّرْسَ dalam kalimat ini?",
+   "ar": "وَجَدَ الطَّالِبُ الدَّرْسَ سَهْلًا",
+   "arti": "Siswa itu mendapati pelajaran itu mudah.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih pertama",
+     "alasan": "Maf'ul bih pertama, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim inna",
+     "alasan": "Isim inna: asalnya mubtada, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k28",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Apa kedudukan سَهْلًا dalam kalimat ini?",
+   "ar": "وَجَدَ الطَّالِبُ الدَّرْسَ سَهْلًا",
+   "arti": "Siswa itu mendapati pelajaran itu mudah.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua, manshub dengan fathah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna: asalnya khabar, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Apa kedudukan الْخَشَبَ dalam kalimat ini?",
+   "ar": "جَعَلَ النَّجَّارُ الْخَشَبَ بَابًا",
+   "arti": "Tukang kayu itu menjadikan kayu sebagai pintu.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih pertama",
+     "alasan": "Maf'ul bih pertama, manshub dengan fathah."
+    },
+    {
+     "teks": "khabar kana",
+     "alasan": "Khabar kana: asalnya khabar, dimasuki kana atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna: asalnya khabar, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua: asalnya khabar, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Apa kedudukan بَابًا dalam kalimat ini?",
+   "ar": "جَعَلَ النَّجَّارُ الْخَشَبَ بَابًا",
+   "arti": "Tukang kayu itu menjadikan kayu sebagai pintu.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih kedua",
+     "alasan": "Maf'ul bih kedua, manshub dengan fathah."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar inna",
+     "alasan": "Khabar inna: asalnya khabar, dimasuki inna atau saudaranya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih pertama",
+     "alasan": "Maf'ul bih pertama: asalnya mubtada, dimasuki zhanna atau saudaranya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k31",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "أَصْبَحَ الْمَرِيضُ صَحِيحًا",
+   "arti": "Orang sakit itu menjadi sehat.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "isim kana",
+       "maf'ul bih kedua",
+       "isim majrur",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Asalnya khabar, dimasuki zhanna atau saudaranya",
+       "Pelaku setelah fi'il ma'lum",
+       "Asalnya mubtada, dimasuki kana atau saudaranya",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim kana",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Asalnya mubtada, dimasuki kana atau saudaranya"
+      }
+     ],
+     "penjelasan": "Isim kana, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "khabar kana",
+       "mudhaf ilaih",
+       "isim majrur",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "fathah",
+       "wau",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Didahului huruf jar",
+       "Pelaku setelah fi'il ma'lum",
+       "Asalnya khabar, dimasuki kana atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar kana",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya khabar, dimasuki kana atau saudaranya"
+      }
+     ],
+     "penjelasan": "Khabar kana, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k32",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "لَيْسَ الْبَابُ مَفْتُوحًا",
+   "arti": "Pintu itu tidak terbuka.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "fa'il",
+       "isim kana",
+       "maf'ul bih kedua"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "alif",
+       "wau",
+       "dhammah"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Didahului huruf jar",
+       "Asalnya khabar, dimasuki zhanna atau saudaranya",
+       "Asalnya mubtada, dimasuki kana atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim kana",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Asalnya mubtada, dimasuki kana atau saudaranya"
+      }
+     ],
+     "penjelasan": "Isim kana, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "khabar",
+       "khabar inna",
+       "khabar kana"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Asalnya khabar, dimasuki inna atau saudaranya",
+       "Didahului huruf jar",
+       "Menerangkan mubtada",
+       "Asalnya khabar, dimasuki kana atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar kana",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya khabar, dimasuki kana atau saudaranya"
+      }
+     ],
+     "penjelasan": "Khabar kana, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k33",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "كَانَ الْمُسْلِمُونَ صَادِقِينَ",
+   "arti": "Orang-orang muslim itu jujur.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "maf'ul bih kedua",
+       "isim kana",
+       "khabar inna"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "fathah",
+       "wau",
+       "dhammah"
+      ],
+      "alasan": [
+       "Asalnya khabar, dimasuki inna atau saudaranya",
+       "Asalnya khabar, dimasuki zhanna atau saudaranya",
+       "Sandaran bagi isim sebelumnya",
+       "Asalnya mubtada, dimasuki kana atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim kana",
+       "hukum": "rafa'",
+       "tanda": "wau",
+       "alasan": "Asalnya mubtada, dimasuki kana atau saudaranya"
+      }
+     ],
+     "penjelasan": "Isim kana, marfu' dengan wau. Jamak mudzakkar salim: rafa' dengan wau, nashab dengan ya."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "khabar",
+       "maf'ul bih pertama",
+       "khabar kana"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "dhammah",
+       "fathah",
+       "ya"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Menerangkan mubtada",
+       "Asalnya khabar, dimasuki kana atau saudaranya",
+       "Asalnya mubtada, dimasuki zhanna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar kana",
+       "hukum": "nashab",
+       "tanda": "ya",
+       "alasan": "Asalnya khabar, dimasuki kana atau saudaranya"
+      }
+     ],
+     "penjelasan": "Khabar kana, manshub dengan ya. Jamak mudzakkar salim: rafa' dengan wau, nashab dengan ya."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k34",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "إِنَّ الْعِلْمَ نُورٌ",
+   "arti": "Sesungguhnya ilmu itu cahaya.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar inna",
+       "isim inna",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "dhammah",
+       "fathah",
+       "wau"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Asalnya mubtada, dimasuki inna atau saudaranya",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Asalnya khabar, dimasuki inna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim inna",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya mubtada, dimasuki inna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Isim inna, manshub dengan fathah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "khabar kana",
+       "isim majrur",
+       "khabar inna",
+       "isim kana"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Asalnya mubtada, dimasuki kana atau saudaranya",
+       "Asalnya khabar, dimasuki kana atau saudaranya",
+       "Didahului huruf jar",
+       "Asalnya khabar, dimasuki inna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar inna",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Asalnya khabar, dimasuki inna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Khabar inna, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k35",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "كَأَنَّ الْبَيْتَ قَصْرٌ",
+   "arti": "Rumah itu seakan-akan istana.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "isim inna",
+       "isim kana",
+       "maf'ul bih pertama",
+       "khabar inna"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "kasrah",
+       "fathah"
+      ],
+      "alasan": [
+       "Asalnya mubtada, dimasuki inna atau saudaranya",
+       "Asalnya mubtada, dimasuki zhanna atau saudaranya",
+       "Asalnya mubtada, dimasuki kana atau saudaranya",
+       "Asalnya khabar, dimasuki inna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim inna",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya mubtada, dimasuki inna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Isim inna, manshub dengan fathah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "khabar inna",
+       "mudhaf ilaih",
+       "khabar kana",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Asalnya khabar, dimasuki inna atau saudaranya",
+       "Pelaku setelah fi'il ma'lum",
+       "Asalnya khabar, dimasuki kana atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar inna",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Asalnya khabar, dimasuki inna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Khabar inna, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k36",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "إِنَّ أَبَاكَ كَرِيمٌ",
+   "arti": "Sesungguhnya ayahmu dermawan.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "isim inna",
+       "khabar inna",
+       "isim majrur",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "alif",
+       "ya",
+       "kasrah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Didahului huruf jar",
+       "Asalnya mubtada, dimasuki inna atau saudaranya",
+       "Asalnya khabar, dimasuki inna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim inna",
+       "hukum": "nashab",
+       "tanda": "alif",
+       "alasan": "Asalnya mubtada, dimasuki inna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Isim inna, manshub dengan alif. Dhamir di akhirnya mudhaf ilaih. أَبَاكَ nashab dengan alif."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "isim majrur",
+       "khabar kana",
+       "khabar inna"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "alif",
+       "fathah",
+       "wau"
+      ],
+      "alasan": [
+       "Asalnya khabar, dimasuki inna atau saudaranya",
+       "Didahului huruf jar",
+       "Asalnya khabar, dimasuki kana atau saudaranya",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "khabar inna",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Asalnya khabar, dimasuki inna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Khabar inna, marfu' dengan dhammah. أَبَاكَ nashab dengan alif."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k37",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "ظَنَّ الْوَلَدُ الْقَمَرَ قَرِيبًا",
+   "arti": "Anak itu mengira bulan itu dekat.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih pertama",
+       "fa'il",
+       "khabar kana",
+       "maf'ul bih kedua"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Asalnya khabar, dimasuki kana atau saudaranya",
+       "Asalnya mubtada, dimasuki zhanna atau saudaranya",
+       "Asalnya khabar, dimasuki zhanna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih pertama",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya mubtada, dimasuki zhanna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Maf'ul bih pertama, manshub dengan fathah."
+    },
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih kedua",
+       "maf'ul bih pertama",
+       "khabar kana",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Asalnya khabar, dimasuki zhanna atau saudaranya",
+       "Asalnya khabar, dimasuki kana atau saudaranya",
+       "Asalnya mubtada, dimasuki zhanna atau saudaranya",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih kedua",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya khabar, dimasuki zhanna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Maf'ul bih kedua, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k38",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "وَجَدَ الطَّالِبُ الدَّرْسَ سَهْلًا",
+   "arti": "Siswa itu mendapati pelajaran itu mudah.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih pertama",
+       "isim inna",
+       "khabar",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "alif",
+       "dhammah",
+       "wau"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Asalnya mubtada, dimasuki zhanna atau saudaranya",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Asalnya mubtada, dimasuki inna atau saudaranya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih pertama",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya mubtada, dimasuki zhanna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Maf'ul bih pertama, manshub dengan fathah."
+    },
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "maf'ul bih kedua",
+       "khabar inna",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "wau",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Asalnya khabar, dimasuki zhanna atau saudaranya",
+       "Asalnya khabar, dimasuki inna atau saudaranya",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih kedua",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Asalnya khabar, dimasuki zhanna atau saudaranya"
+      }
+     ],
+     "penjelasan": "Maf'ul bih kedua, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k39",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk kelompok mana?",
+   "pasangan": [
+    {
+     "kiri": "صَارَ",
+     "kanan": "kana",
+     "alasan": "Merafa'kan isim dan menashabkan khabar."
+    },
+    {
+     "kiri": "حَسِبَ",
+     "kanan": "zhanna",
+     "alasan": "Menashabkan dua maf'ul bih."
+    },
+    {
+     "kiri": "لَيْتَ",
+     "kanan": "inna",
+     "alasan": "Menashabkan isim dan merafa'kan khabar."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k40",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-13"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "بَارِدٌ",
+     "kanan": "dingin",
+     "alasan": "Dibaca baaridun."
+    },
+    {
+     "kiri": "مَرِيضٌ",
+     "kanan": "orang sakit",
+     "alasan": "Dibaca mariidhun."
+    },
+    {
+     "kiri": "وَاسِعٌ",
+     "kanan": "luas",
+     "alasan": "Dibaca waasi'un."
+    },
+    {
+     "kiri": "قَرِيبٌ",
+     "kanan": "dekat",
+     "alasan": "Dibaca qariibun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k41",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-13"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "سَهْلٌ",
+     "kanan": "mudah",
+     "alasan": "Dibaca sahlun."
+    },
+    {
+     "kiri": "نَافِعٌ",
+     "kanan": "bermanfaat",
+     "alasan": "Dibaca naafi'un."
+    },
+    {
+     "kiri": "قَصْرٌ",
+     "kanan": "istana",
+     "alasan": "Dibaca qashrun."
+    },
+    {
+     "kiri": "كَرِيمٌ",
+     "kanan": "dermawan",
+     "alasan": "Dibaca kariimun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k42",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "kana"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Pintu itu tidak terbuka.\"",
+   "potongan": [
+    "لَيْسَ",
+    "الْبَابُ",
+    "مَفْتُوحًا"
+   ],
+   "pengecoh": [
+    "الْبَابَ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْبَابُ isim kana, مَفْتُوحًا khabar kana. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k43",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Sesungguhnya ilmu itu cahaya.\"",
+   "potongan": [
+    "إِنَّ",
+    "الْعِلْمَ",
+    "نُورٌ"
+   ],
+   "pengecoh": [
+    "نُورٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْعِلْمَ isim inna, نُورٌ khabar inna. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k44",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Mungkin orang sakit itu tidur.\"",
+   "potongan": [
+    "لَعَلَّ",
+    "الْمَرِيضَ",
+    "نَائِمٌ"
+   ],
+   "pengecoh": [
+    "نَائِمٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْمَرِيضَ isim inna, نَائِمٌ khabar inna. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k45",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Anak itu mengira bulan itu dekat.\"",
+   "potongan": [
+    "ظَنَّ",
+    "الْوَلَدُ",
+    "الْقَمَرَ",
+    "قَرِيبًا"
+   ],
+   "pengecoh": [
+    "الْقَمَرُ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْوَلَدُ fa'il, الْقَمَرَ maf'ul bih pertama, قَرِيبًا maf'ul bih kedua. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k46",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "inna"
+   ],
+   "tanya": "Beri harakat: \"Sesungguhnya ilmu itu cahaya.\"",
+   "jawabanSah": [
+    "إِنَّ الْعِلْمَ نُورٌ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "إِنَّ",
+     "isi": "Huruf nasikh, inna atau saudaranya, mabni."
+    },
+    {
+     "kata": "الْعِلْمَ",
+     "isi": "Isim inna, manshub dengan fathah."
+    },
+    {
+     "kata": "نُورٌ",
+     "isi": "Khabar inna, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k47",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "zhanna"
+   ],
+   "tanya": "Beri harakat: \"Anak itu mengira bulan itu dekat.\"",
+   "jawabanSah": [
+    "ظَنَّ الْوَلَدُ الْقَمَرَ قَرِيبًا"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "ظَنَّ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "الْوَلَدُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "الْقَمَرَ",
+     "isi": "Maf'ul bih pertama, manshub dengan fathah."
+    },
+    {
+     "kata": "قَرِيبًا",
+     "isi": "Maf'ul bih kedua, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k48",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-13"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "بَارِدٌ",
+   "pilihan": [
+    {
+     "teks": "dingin",
+     "alasan": "بَارِدٌ berarti dingin."
+    },
+    {
+     "teks": "dekat",
+     "alasan": "Itu arti قَرِيبٌ."
+    },
+    {
+     "teks": "dermawan",
+     "alasan": "Itu arti كَرِيمٌ."
+    },
+    {
+     "teks": "mudah",
+     "alasan": "Itu arti سَهْلٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L13-k49",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-13"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَرِيضٌ",
+   "pilihan": [
+    {
+     "teks": "orang sakit",
+     "alasan": "مَرِيضٌ berarti orang sakit."
+    },
+    {
+     "teks": "dingin",
+     "alasan": "Itu arti بَارِدٌ."
+    },
+    {
+     "teks": "luas",
+     "alasan": "Itu arti وَاسِعٌ."
+    },
+    {
+     "teks": "bermanfaat",
+     "alasan": "Itu arti نَافِعٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Kana**: isim rafa', khabar nashab",
+    "كَانَ"
+   ],
+   [
+    "**Inna**: isim nashab, khabar rafa'",
+    "إِنَّ"
+   ],
+   [
+    "**Zhanna**: dua maf'ul nashab",
+    "ظَنَّ"
+   ],
+   [
+    "**لَيْسَ**: termasuk kana",
+    "لَيْسَ"
+   ],
+   [
+    "**لَعَلَّ**: termasuk inna",
+    "لَعَلَّ"
+   ]
+  ]
+ }
+}

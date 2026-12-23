@@ -1,0 +1,2053 @@
+{
+ "id": 18,
+ "jenjang": "menengah",
+ "judul": "Fi'il mu'tal, mahmuz, mudha'af, i'lal dan idgham",
+ "prasyarat": [
+  10,
+  12,
+  17
+ ],
+ "tujuan": [
+  "Mengenali jenis fi'il dari huruf akarnya.",
+  "Menjelaskan asal kata yang mengalami i'lal atau idgham."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Amtsilah At-Tashrifiyyah",
+   "bab": "contoh fi'il mu'tal, mahmuz, dan mudha'af"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab ibdal dan bab idgham"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Jenis fi'il menurut akarnya",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[huruf illat]] adalah و، ي، dan ا. Fi'il yang akarnya mengandung huruf illat disebut [[mu'tal]], dan bentuknya sering berubah."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Jenis",
+      "Letak",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "[[mitsal]]",
+       "illat di awal",
+       "وَعَدَ"
+      ],
+      [
+       "[[ajwaf]]",
+       "illat di tengah",
+       "قَالَ"
+      ],
+      [
+       "[[naqish]]",
+       "illat di akhir",
+       "رَمَى"
+      ],
+      [
+       "[[lafif]]",
+       "dua illat",
+       "رَوَى، وَقَى"
+      ],
+      [
+       "[[mahmuz]]",
+       "ada hamzah",
+       "أَكَلَ، سَأَلَ، قَرَأَ"
+      ],
+      [
+       "[[mudha'af]]",
+       "dua huruf kembar",
+       "مَدَّ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Alif pada fi'il tsulatsi tidak pernah asli. Ia selalu berasal dari wau atau ya."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Kaidah i'lal yang paling sering",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[i'lal]] adalah perubahan huruf illat agar kata ringan diucapkan. Lima kaidah ini menjelaskan sebagian besar kasus."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Kaidah",
+      "Asal",
+      "Menjadi"
+     ],
+     "baris": [
+      [
+       "Wau atau ya berharakat setelah fathah menjadi alif",
+       "قَوَلَ",
+       "قَالَ"
+      ],
+      [
+       "Harakat illat dipindah ke huruf mati sebelumnya",
+       "يَقْوُلُ",
+       "يَقُولُ"
+      ],
+      [
+       "Wau di antara ya dan kasrah dibuang",
+       "يَوْعِدُ",
+       "يَعِدُ"
+      ],
+      [
+       "Dhammah di ujung wau atau ya dibuang",
+       "يَدْعُوُ",
+       "يَدْعُو"
+      ],
+      [
+       "Wau bersukun setelah kasrah menjadi ya",
+       "مِوْزَانٌ",
+       "مِيزَانٌ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Jika dua huruf mati bertemu, huruf illatnya dibuang. Karena itu لَمْ يَقُولْ menjadi لَمْ يَقُلْ."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Idgham pada mudha'af",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[idgham]] melebur dua huruf kembar menjadi satu huruf bertasydid: مَدَدَ menjadi مَدَّ."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Keadaan",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "huruf kedua berharakat: dilebur",
+       "مَدَّ، يَمُدُّ"
+      ],
+      [
+       "huruf kedua mati karena akhiran: diurai",
+       "مَدَدْتُ، يَمْدُدْنَ"
+      ],
+      [
+       "jazm atau amr: boleh keduanya",
+       "لَمْ يَمُدَّ، لَمْ يَمْدُدْ"
+      ]
+     ]
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Tasrif mu'tal yang wajib dikenal",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Perhatikan huruf yang hilang dan yang kembali."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Dhamir",
+      "قَالَ",
+      "رَمَى",
+      "مَدَّ"
+     ],
+     "baris": [
+      [
+       "هُوَ",
+       "قَالَ",
+       "رَمَى",
+       "مَدَّ"
+      ],
+      [
+       "هُمْ",
+       "قَالُوا",
+       "رَمَوْا",
+       "مَدُّوا"
+      ],
+      [
+       "هِيَ",
+       "قَالَتْ",
+       "رَمَتْ",
+       "مَدَّتْ"
+      ],
+      [
+       "هُنَّ",
+       "قُلْنَ",
+       "رَمَيْنَ",
+       "مَدَدْنَ"
+      ],
+      [
+       "أَنَا",
+       "قُلْتُ",
+       "رَمَيْتُ",
+       "مَدَدْتُ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Pada naqish, wau jamak didahului fathah jika yang dibuang alif: رَمَوْا. Bandingkan dengan رَضُوا dari رَضِيَ."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "قَالَ الْمُعَلِّمُ الْحَقَّ",
+   "arti": "Guru itu mengatakan kebenaran.",
+   "ket": "ajwaf",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "يَصُومُ الْمُسْلِمُ رَمَضَانَ",
+   "arti": "Seorang muslim berpuasa Ramadan.",
+   "ket": "ajwaf",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "دَعَا الرَّجُلُ ضَيْفَهُ",
+   "arti": "Laki-laki itu mengundang tamunya.",
+   "ket": "naqish",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "يَصِلُ الْقِطَارُ غَدًا",
+   "arti": "Kereta itu tiba besok.",
+   "ket": "mitsal, asalnya wau dibuang",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "رَدَدْتُ الْكِتَابَ",
+   "arti": "Saya telah mengembalikan buku itu.",
+   "ket": "mudha'af, idgham diurai",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Mempertahankan huruf illat saat jazm",
+   "salah": "لَمْ يَقُولْ",
+   "benar": "لَمْ يَقُلْ",
+   "alasan": "Wau dan lam sama-sama mati, jadi wau dibuang."
+  },
+  {
+   "judul": "Mencari وَعَدَ di kamus pada huruf ع",
+   "salah": "akar يَعِدُ dianggap ع د د",
+   "benar": "akarnya و ع د",
+   "alasan": "Pada mudhari' mitsal wawi, wau aslinya hilang."
+  },
+  {
+   "judul": "Tetap melebur saat bertemu ta fa'il",
+   "salah": "مَدَّتُ",
+   "benar": "مَدَدْتُ",
+   "alasan": "Huruf kembar kedua mati, jadi harus diurai."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L18-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Bagaimana mengetahui alif قَالَ berasal dari wau?",
+   "pilihan": [
+    {
+     "teks": "Melihat mudhari'nya يَقُولُ atau mashdarnya قَوْلًا",
+     "alasan": "Di situ wau aslinya tampak."
+    },
+    {
+     "teks": "Semua alif berasal dari wau",
+     "alasan": "بَاعَ berasal dari ya."
+    },
+    {
+     "teks": "Dari huruf qafnya",
+     "alasan": "Huruf pertama tidak menentukan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Bentuk رَمَى untuk هُمْ adalah ...",
+   "pilihan": [
+    {
+     "teks": "رَمَوْا",
+     "alasan": "Alif dibuang, fathah mim tetap."
+    },
+    {
+     "teks": "رَمُوا",
+     "alasan": "Mim tetap berfathah sebagai petunjuk alif yang dibuang."
+    },
+    {
+     "teks": "رَمَيْنَ",
+     "alasan": "Ini untuk هُنَّ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "وَصَلَ",
+   "arti": "tiba",
+   "pilihan": [
+    {
+     "teks": "mitsal",
+     "alasan": "Huruf pertama akarnya wau."
+    },
+    {
+     "teks": "lafif",
+     "alasan": "Belum tepat. Huruf pertama akarnya wau."
+    },
+    {
+     "teks": "mahmuz",
+     "alasan": "Belum tepat. Huruf pertama akarnya wau."
+    },
+    {
+     "teks": "mudha'af",
+     "alasan": "Belum tepat. Huruf pertama akarnya wau."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "سَأَلَ",
+   "arti": "bertanya",
+   "pilihan": [
+    {
+     "teks": "mahmuz",
+     "alasan": "Huruf tengahnya hamzah."
+    },
+    {
+     "teks": "mitsal",
+     "alasan": "Belum tepat. Huruf tengahnya hamzah."
+    },
+    {
+     "teks": "shahih",
+     "alasan": "Belum tepat. Huruf tengahnya hamzah."
+    },
+    {
+     "teks": "ajwaf",
+     "alasan": "Belum tepat. Huruf tengahnya hamzah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk jenis fi'il apa?",
+   "pasangan": [
+    {
+     "kiri": "رَدَّ",
+     "kanan": "mudha'af",
+     "alasan": "Akarnya ر د د."
+    },
+    {
+     "kiri": "بَكَى",
+     "kanan": "naqish",
+     "alasan": "Huruf akhir akarnya ya: ب ك ي."
+    },
+    {
+     "kiri": "أَخَذَ",
+     "kanan": "mahmuz",
+     "alasan": "Huruf pertamanya hamzah."
+    },
+    {
+     "kiri": "وَصَلَ",
+     "kanan": "mitsal",
+     "alasan": "Huruf pertama akarnya wau."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l06",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif قَالَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "قَالَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "قَالَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "قَالُوا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "قَالَتْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "قَالَتَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "قُلْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "قُلْتَ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "قُلْتُنَّ",
+    "قُلْتُمَا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l07",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif رَمَى: madhi",
+   "baris": [
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "رَمَيْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "رَمَيْتَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "رَمَيْتُمَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "رَمَيْتُمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "رَمَيْتِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "رَمَيْتُمَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "رَمَيْتُنَّ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "رَمَيَا",
+    "رَمَى"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l08",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif قَالَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "يَقُولُونَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "تَقُولُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "تَقُولَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "يَقُلْنَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "تَقُولُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "تَقُولَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "تَقُولُونَ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "يَقُولُ",
+    "تَقُلْنَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l09",
+   "untuk": "latihan",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "قَالَ",
+   "arti": "telah berkata",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ق و ل",
+       "ق ا ل",
+       "ق ي ل"
+      ],
+      "wazan": [
+       "فَعَلَ",
+       "فَاعِلٌ",
+       "فَاعَلَ"
+      ],
+      "shighat": [
+       "fi'il madhi",
+       "isim fa'il",
+       "fi'il mudhari'"
+      ],
+      "proses": [
+       "Wau diganti ya",
+       "Harakat wau dipindah ke huruf sebelumnya",
+       "Wau diganti alif"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ق و ل",
+       "wazan": "فَعَلَ",
+       "shighat": "fi'il madhi",
+       "proses": "Wau diganti alif"
+      }
+     ],
+     "penjelasan": "wau berharakat dan didahului fathah. Prosesnya: wau diganti alif."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l10",
+   "untuk": "latihan",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "idgham"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "يَرُدُّ",
+   "arti": "mengembalikan",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "د ر د",
+       "ي ر د",
+       "ر د د"
+      ],
+      "wazan": [
+       "فَعَلَ",
+       "فَاعِلٌ",
+       "يَفْعُلُ"
+      ],
+      "shighat": [
+       "fi'il mudhari'",
+       "fi'il madhi",
+       "isim maf'ul"
+      ],
+      "proses": [
+       "Ya diganti alif",
+       "Dua huruf kembar dilebur",
+       "Wau dibuang"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ر د د",
+       "wazan": "يَفْعُلُ",
+       "shighat": "fi'il mudhari'",
+       "proses": "Dua huruf kembar dilebur"
+      }
+     ],
+     "penjelasan": "dhammah dal pertama dipindah ke ra, lalu dal dilebur. Prosesnya: dua huruf kembar dilebur."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-18"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "دَعَا",
+   "pilihan": [
+    {
+     "teks": "telah memanggil",
+     "alasan": "دَعَا berarti telah memanggil."
+    },
+    {
+     "teks": "telah menjual",
+     "alasan": "Itu arti بَاعَ."
+    },
+    {
+     "teks": "telah melempar",
+     "alasan": "Itu arti رَمَى."
+    },
+    {
+     "teks": "telah tiba",
+     "alasan": "Itu arti وَصَلَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Mengapa ajwaf قَالَ menjadi قُلْتُ, tanpa alif?",
+   "pilihan": [
+    {
+     "teks": "Alif bertemu lam yang mati, jadi dibuang",
+     "alasan": "Dhammah pada قُـ menunjukkan asalnya wau."
+    },
+    {
+     "teks": "Karena pelakunya perempuan",
+     "alasan": "Pelakunya saya."
+    },
+    {
+     "teks": "Karena majhul",
+     "alasan": "Majhulnya قِيلَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Mengapa يَعِدُ tidak ditulis يَوْعِدُ?",
+   "pilihan": [
+    {
+     "teks": "Wau dibuang karena berada di antara ya dan kasrah",
+     "alasan": "Ini kaidah mitsal wawi."
+    },
+    {
+     "teks": "Karena akarnya ع د د",
+     "alasan": "Akarnya و ع د."
+    },
+    {
+     "teks": "Karena didahului huruf jazm",
+     "alasan": "Akhirnya berdhammah, jadi rafa'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idgham"
+   ],
+   "tanya": "Apa bentuk رَدَّ untuk \"saya\"?",
+   "pilihan": [
+    {
+     "teks": "رَدَدْتُ",
+     "alasan": "Dal kedua mati, jadi idgham diurai."
+    },
+    {
+     "teks": "رَدَّتُ",
+     "alasan": "Huruf sebelum ta fa'il harus sukun."
+    },
+    {
+     "teks": "رَدَّتْ",
+     "alasan": "Ini untuk هِيَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idgham"
+   ],
+   "tanya": "Mana amr yang benar dari مَدَّ?",
+   "pilihan": [
+    {
+     "teks": "مُدَّ",
+     "alasan": "Juga sah: اُمْدُدْ."
+    },
+    {
+     "teks": "اِمْدَدْ",
+     "alasan": "Ain fi'ilnya dhammah."
+    },
+    {
+     "teks": "مَدَّ",
+     "alasan": "Ini fi'il madhi."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "بَاعَ",
+   "arti": "menjual",
+   "pilihan": [
+    {
+     "teks": "ajwaf",
+     "alasan": "Huruf tengah akarnya ya: ب ي ع."
+    },
+    {
+     "teks": "naqish",
+     "alasan": "Belum tepat. Huruf tengah akarnya ya: ب ي ع."
+    },
+    {
+     "teks": "shahih",
+     "alasan": "Belum tepat. Huruf tengah akarnya ya: ب ي ع."
+    },
+    {
+     "teks": "mudha'af",
+     "alasan": "Belum tepat. Huruf tengah akarnya ya: ب ي ع."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "دَعَا",
+   "arti": "memanggil",
+   "pilihan": [
+    {
+     "teks": "naqish",
+     "alasan": "Huruf akhir akarnya wau: د ع و."
+    },
+    {
+     "teks": "shahih",
+     "alasan": "Belum tepat. Huruf akhir akarnya wau: د ع و."
+    },
+    {
+     "teks": "mahmuz",
+     "alasan": "Belum tepat. Huruf akhir akarnya wau: د ع و."
+    },
+    {
+     "teks": "mitsal",
+     "alasan": "Belum tepat. Huruf akhir akarnya wau: د ع و."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "أَخَذَ",
+   "arti": "mengambil",
+   "pilihan": [
+    {
+     "teks": "mahmuz",
+     "alasan": "Huruf pertamanya hamzah."
+    },
+    {
+     "teks": "mudha'af",
+     "alasan": "Belum tepat. Huruf pertamanya hamzah."
+    },
+    {
+     "teks": "lafif",
+     "alasan": "Belum tepat. Huruf pertamanya hamzah."
+    },
+    {
+     "teks": "naqish",
+     "alasan": "Belum tepat. Huruf pertamanya hamzah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "رَدَّ",
+   "arti": "mengembalikan",
+   "pilihan": [
+    {
+     "teks": "mudha'af",
+     "alasan": "Akarnya ر د د."
+    },
+    {
+     "teks": "naqish",
+     "alasan": "Belum tepat. Akarnya ر د د."
+    },
+    {
+     "teks": "lafif",
+     "alasan": "Belum tepat. Akarnya ر د د."
+    },
+    {
+     "teks": "mitsal",
+     "alasan": "Belum tepat. Akarnya ر د د."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "جَلَسَ",
+   "arti": "duduk",
+   "pilihan": [
+    {
+     "teks": "shahih",
+     "alasan": "Tidak ada illat, hamzah, atau huruf kembar."
+    },
+    {
+     "teks": "mudha'af",
+     "alasan": "Belum tepat. Tidak ada illat, hamzah, atau huruf kembar."
+    },
+    {
+     "teks": "naqish",
+     "alasan": "Belum tepat. Tidak ada illat, hamzah, atau huruf kembar."
+    },
+    {
+     "teks": "ajwaf",
+     "alasan": "Belum tepat. Tidak ada illat, hamzah, atau huruf kembar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "وَقَى",
+   "arti": "menjaga",
+   "pilihan": [
+    {
+     "teks": "lafif",
+     "alasan": "Akarnya و ق ي, dua huruf illat."
+    },
+    {
+     "teks": "mahmuz",
+     "alasan": "Belum tepat. Akarnya و ق ي, dua huruf illat."
+    },
+    {
+     "teks": "shahih",
+     "alasan": "Belum tepat. Akarnya و ق ي, dua huruf illat."
+    },
+    {
+     "teks": "mudha'af",
+     "alasan": "Belum tepat. Akarnya و ق ي, dua huruf illat."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "صَامَ",
+   "arti": "berpuasa",
+   "pilihan": [
+    {
+     "teks": "ajwaf",
+     "alasan": "Huruf tengah akarnya wau: ص و م."
+    },
+    {
+     "teks": "mahmuz",
+     "alasan": "Belum tepat. Huruf tengah akarnya wau: ص و م."
+    },
+    {
+     "teks": "mudha'af",
+     "alasan": "Belum tepat. Huruf tengah akarnya wau: ص و م."
+    },
+    {
+     "teks": "mitsal",
+     "alasan": "Belum tepat. Huruf tengah akarnya wau: ص و م."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Termasuk jenis fi'il apa?",
+   "ar": "بَكَى",
+   "arti": "menangis",
+   "pilihan": [
+    {
+     "teks": "naqish",
+     "alasan": "Huruf akhir akarnya ya: ب ك ي."
+    },
+    {
+     "teks": "mahmuz",
+     "alasan": "Belum tepat. Huruf akhir akarnya ya: ب ك ي."
+    },
+    {
+     "teks": "lafif",
+     "alasan": "Belum tepat. Huruf akhir akarnya ya: ب ك ي."
+    },
+    {
+     "teks": "mitsal",
+     "alasan": "Belum tepat. Huruf akhir akarnya ya: ب ك ي."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k13",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "بَاعَ",
+   "arti": "telah menjual",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ب ي ع",
+       "ب ا ع",
+       "ب و ع"
+      ],
+      "wazan": [
+       "فَعَلَ",
+       "يَفْعِلُ",
+       "يَفْعُلُ"
+      ],
+      "shighat": [
+       "isim alat",
+       "fi'il madhi",
+       "isim maf'ul"
+      ],
+      "proses": [
+       "Ya diganti alif",
+       "Harakat ya dipindah ke huruf sebelumnya",
+       "Wau diganti hamzah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ب ي ع",
+       "wazan": "فَعَلَ",
+       "shighat": "fi'il madhi",
+       "proses": "Ya diganti alif"
+      }
+     ],
+     "penjelasan": "ya berharakat dan didahului fathah. Prosesnya: ya diganti alif."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k14",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "يَقُولُ",
+   "arti": "berkata",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ق ي ل",
+       "ق و ل",
+       "ق ا ل"
+      ],
+      "wazan": [
+       "فَعَّلَ",
+       "يَفْعُلُ",
+       "فَاعِلٌ"
+      ],
+      "shighat": [
+       "fi'il mudhari'",
+       "isim maf'ul",
+       "isim alat"
+      ],
+      "proses": [
+       "Harakat wau dipindah ke huruf sebelumnya",
+       "Harakat ya dipindah ke huruf sebelumnya",
+       "Wau diganti ya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ق و ل",
+       "wazan": "يَفْعُلُ",
+       "shighat": "fi'il mudhari'",
+       "proses": "Harakat wau dipindah ke huruf sebelumnya"
+      }
+     ],
+     "penjelasan": "dhammah wau berpindah ke qaf. Prosesnya: harakat wau dipindah ke huruf sebelumnya."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k15",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "يَبِيعُ",
+   "arti": "menjual",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ب ا ع",
+       "ب ي ع",
+       "ب و ع"
+      ],
+      "wazan": [
+       "فَعَلَ",
+       "يَفْعِلُ",
+       "مِفْعَالٌ"
+      ],
+      "shighat": [
+       "isim maf'ul",
+       "fi'il mudhari'",
+       "fi'il madhi"
+      ],
+      "proses": [
+       "Harakat ya dipindah ke huruf sebelumnya",
+       "Dua huruf kembar dilebur",
+       "Wau diganti alif"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ب ي ع",
+       "wazan": "يَفْعِلُ",
+       "shighat": "fi'il mudhari'",
+       "proses": "Harakat ya dipindah ke huruf sebelumnya"
+      }
+     ],
+     "penjelasan": "kasrah ya berpindah ke ba. Prosesnya: harakat ya dipindah ke huruf sebelumnya."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k16",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "يَعِدُ",
+   "arti": "berjanji",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "و ع د",
+       "ي ع د",
+       "ا ع د"
+      ],
+      "wazan": [
+       "فَعَّلَ",
+       "يَفْعِلُ",
+       "فَعَلَ"
+      ],
+      "shighat": [
+       "fi'il mudhari'",
+       "isim maf'ul",
+       "isim fa'il"
+      ],
+      "proses": [
+       "Dhammah di akhir dibuang",
+       "Wau dibuang",
+       "Dua huruf kembar dilebur"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "و ع د",
+       "wazan": "يَفْعِلُ",
+       "shighat": "fi'il mudhari'",
+       "proses": "Wau dibuang"
+      }
+     ],
+     "penjelasan": "wau berada di antara ya dan kasrah. Prosesnya: wau dibuang."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k17",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "يَرْمِي",
+   "arti": "melempar",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ر م و",
+       "ر م ي",
+       "ر م ا"
+      ],
+      "wazan": [
+       "فَاعِلٌ",
+       "يَفْعِلُ",
+       "فَعَّلَ"
+      ],
+      "shighat": [
+       "isim maf'ul",
+       "isim alat",
+       "fi'il mudhari'"
+      ],
+      "proses": [
+       "Harakat wau dipindah ke huruf sebelumnya",
+       "Dua huruf kembar dilebur",
+       "Dhammah di akhir dibuang"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ر م ي",
+       "wazan": "يَفْعِلُ",
+       "shighat": "fi'il mudhari'",
+       "proses": "Dhammah di akhir dibuang"
+      }
+     ],
+     "penjelasan": "dhammah berat diucapkan pada ya. Prosesnya: dhammah di akhir dibuang."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k18",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "مِيزَانٌ",
+   "arti": "timbangan",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ا ز ن",
+       "ي ز ن",
+       "و ز ن"
+      ],
+      "wazan": [
+       "فَاعِلٌ",
+       "مِفْعَالٌ",
+       "فَعَلَ"
+      ],
+      "shighat": [
+       "isim maf'ul",
+       "isim alat",
+       "fi'il madhi"
+      ],
+      "proses": [
+       "Wau diganti ya",
+       "Harakat ya dipindah ke huruf sebelumnya",
+       "Tidak ada i'lal"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "و ز ن",
+       "wazan": "مِفْعَالٌ",
+       "shighat": "isim alat",
+       "proses": "Wau diganti ya"
+      }
+     ],
+     "penjelasan": "wau bersukun setelah kasrah. Prosesnya: wau diganti ya."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k19",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "ilal"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "قَائِلٌ",
+   "arti": "yang berkata",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ق و ل",
+       "ق ي ل",
+       "ق ا ل"
+      ],
+      "wazan": [
+       "يَفْعِلُ",
+       "يَفْعُلُ",
+       "فَاعِلٌ"
+      ],
+      "shighat": [
+       "fi'il madhi",
+       "isim fa'il",
+       "fi'il mudhari'"
+      ],
+      "proses": [
+       "Harakat wau dipindah ke huruf sebelumnya",
+       "Wau diganti alif",
+       "Wau diganti hamzah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ق و ل",
+       "wazan": "فَاعِلٌ",
+       "shighat": "isim fa'il",
+       "proses": "Wau diganti hamzah"
+      }
+     ],
+     "penjelasan": "wau jatuh setelah alif wazan فَاعِلٌ. Prosesnya: wau diganti hamzah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k20",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "idgham"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "مَدَّ",
+   "arti": "memanjangkan",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "د م د",
+       "م د د"
+      ],
+      "wazan": [
+       "فَعَّلَ",
+       "فَعَلَ",
+       "فَاعِلٌ"
+      ],
+      "shighat": [
+       "isim fa'il",
+       "fi'il madhi",
+       "isim alat"
+      ],
+      "proses": [
+       "Dua huruf kembar dilebur",
+       "Ya diganti alif",
+       "Wau diganti hamzah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "م د د",
+       "wazan": "فَعَلَ",
+       "shighat": "fi'il madhi",
+       "proses": "Dua huruf kembar dilebur"
+      }
+     ],
+     "penjelasan": "dal pertama disukunkan lalu dilebur. Prosesnya: dua huruf kembar dilebur."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k21",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif قَالَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "قُلْنَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "قُلْتَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "قُلْتُمَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "قُلْتُمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "قُلْتِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "قُلْتُمَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "قُلْتُنَّ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "قَالَتَا",
+    "قُلْتُ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k22",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif قَالَ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "قَالَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "قَالَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "قَالُوا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "قَالَتْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "قَالَتَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "قُلْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "قُلْتَ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "قُلْتُمْ",
+    "قُلْتُمَا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k23",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif رَمَى: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "رَمَى",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "رَمَيَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "رَمَوْا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "رَمَتْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "رَمَتَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "رَمَيْنَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "رَمَيْتَ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "رَمَيْتُمَا",
+    "رَمَيْتُ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k24",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif رَمَى: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "رَمَى",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "رَمَيَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "رَمَوْا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "رَمَتْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "رَمَتَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "رَمَيْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "رَمَيْتَ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "رَمَيْتُمَا",
+    "رَمَيْنَا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k25",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif مَدَّ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "مَدَّ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "مَدَّا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "مَدُّوا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "مَدَّتْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "مَدَّتَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "مَدَدْنَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "مَدَدْتَ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "مَدَدْنَا",
+    "مَدَدْتُمَا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k26",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif مَدَّ: madhi",
+   "baris": [
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "مَدَّتَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "مَدَدْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "مَدَدْتَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "مَدَدْتُمَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "مَدَدْتُمْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "مَدَدْتِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "مَدَدْتُمَا",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "مَدَدْتُ",
+    "مَدَّا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k27",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Lengkapi tasrif قَالَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "يَقُولُ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "يَقُولَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "يَقُولُونَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "تَقُولُ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "تَقُولَانِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "يَقُلْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "تَقُولُ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "تَقُلْنَ",
+    "نَقُولُ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k28",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "jenis-fiil"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk jenis fi'il apa?",
+   "pasangan": [
+    {
+     "kiri": "وَقَى",
+     "kanan": "lafif",
+     "alasan": "Akarnya و ق ي, dua huruf illat."
+    },
+    {
+     "kiri": "صَامَ",
+     "kanan": "ajwaf",
+     "alasan": "Huruf tengah akarnya wau: ص و م."
+    },
+    {
+     "kiri": "جَلَسَ",
+     "kanan": "shahih",
+     "alasan": "Tidak ada illat, hamzah, atau huruf kembar."
+    },
+    {
+     "kiri": "أَخَذَ",
+     "kanan": "mahmuz",
+     "alasan": "Huruf pertamanya hamzah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k29",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-18"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "وَعَدَ",
+     "kanan": "telah berjanji",
+     "alasan": "Dibaca wa'ada."
+    },
+    {
+     "kiri": "بَاعَ",
+     "kanan": "telah menjual",
+     "alasan": "Dibaca baa'a."
+    },
+    {
+     "kiri": "دَعَا",
+     "kanan": "telah memanggil",
+     "alasan": "Dibaca da'aa."
+    },
+    {
+     "kiri": "رَمَى",
+     "kanan": "telah melempar",
+     "alasan": "Dibaca ramaa."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k30",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-18"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "مَدَّ",
+     "kanan": "telah memanjangkan",
+     "alasan": "Dibaca madda."
+    },
+    {
+     "kiri": "وَصَلَ",
+     "kanan": "telah tiba",
+     "alasan": "Dibaca washala."
+    },
+    {
+     "kiri": "سَأَلَ",
+     "kanan": "telah bertanya",
+     "alasan": "Dibaca sa'ala."
+    },
+    {
+     "kiri": "رَدَّ",
+     "kanan": "telah mengembalikan",
+     "alasan": "Dibaca radda."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k31",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "tasrif-mutal"
+   ],
+   "tanya": "Susun kalimat: \"Kereta itu tiba besok.\"",
+   "potongan": [
+    "يَصِلُ",
+    "الْقِطَارُ",
+    "غَدًا"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "غَدًا menunjukkan waktu.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-18"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "وَعَدَ",
+   "pilihan": [
+    {
+     "teks": "telah berjanji",
+     "alasan": "وَعَدَ berarti telah berjanji."
+    },
+    {
+     "teks": "telah melempar",
+     "alasan": "Itu arti رَمَى."
+    },
+    {
+     "teks": "telah menjual",
+     "alasan": "Itu arti بَاعَ."
+    },
+    {
+     "teks": "telah tiba",
+     "alasan": "Itu arti وَصَلَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L18-k33",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-18"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "بَاعَ",
+   "pilihan": [
+    {
+     "teks": "telah menjual",
+     "alasan": "بَاعَ berarti telah menjual."
+    },
+    {
+     "teks": "telah tiba",
+     "alasan": "Itu arti وَصَلَ."
+    },
+    {
+     "teks": "telah memanjangkan",
+     "alasan": "Itu arti مَدَّ."
+    },
+    {
+     "teks": "telah melempar",
+     "alasan": "Itu arti رَمَى."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Mitsal**: illat di awal",
+    "وَعَدَ"
+   ],
+   [
+    "**Ajwaf**: illat di tengah",
+    "قَالَ"
+   ],
+   [
+    "**Naqish**: illat di akhir",
+    "رَمَى"
+   ],
+   [
+    "**I'lal**: diganti, dipindah, dibuang",
+    "يَقُولُ"
+   ],
+   [
+    "**Idgham**: dua huruf dilebur",
+    "مَدَّ"
+   ]
+  ]
+ }
+}

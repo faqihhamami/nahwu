@@ -1,0 +1,830 @@
+{
+ "versi": 2,
+ "level": [
+  {
+   "id": 1,
+   "jenjang": "dasar",
+   "judul": "Harakat, sukun, tasydid, tanwin",
+   "prasyarat": [],
+   "tersedia": true
+  },
+  {
+   "id": 2,
+   "jenjang": "dasar",
+   "judul": "Isim, fi'il, harf",
+   "prasyarat": [
+    1
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 3,
+   "jenjang": "dasar",
+   "judul": "Mudzakkar, muannats, mufrad, mutsanna, jamak",
+   "prasyarat": [
+    2
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 4,
+   "jenjang": "dasar",
+   "judul": "Isim dhamir dan isim isyarah",
+   "prasyarat": [
+    3
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 5,
+   "jenjang": "dasar",
+   "judul": "Jumlah ismiyah: mubtada dan khabar",
+   "prasyarat": [
+    2,
+    3,
+    4
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 6,
+   "jenjang": "dasar",
+   "judul": "Fi'il madhi: tasrif 14 dhamir",
+   "prasyarat": [
+    4
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 7,
+   "jenjang": "dasar",
+   "judul": "Fi'il mudhari' dan amr",
+   "prasyarat": [
+    6
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 8,
+   "jenjang": "dasar",
+   "judul": "Jumlah fi'liyah: fi'il, fa'il, maf'ul bih",
+   "prasyarat": [
+    5,
+    6,
+    7
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 9,
+   "jenjang": "dasar",
+   "judul": "Huruf jar dan idhafah",
+   "prasyarat": [
+    5,
+    8
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 10,
+   "jenjang": "dasar",
+   "judul": "Tasrif istilahi fi'il tsulatsi mujarrad shahih",
+   "prasyarat": [
+    6,
+    7
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 11,
+   "jenjang": "menengah",
+   "judul": "I'rab: rafa', nashab, jar, jazm, dan tandanya",
+   "prasyarat": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 12,
+   "jenjang": "menengah",
+   "judul": "Mabni dan mu'rab, al-asma' al-khamsah, al-af'al al-khamsah",
+   "prasyarat": [
+    11
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 13,
+   "jenjang": "menengah",
+   "judul": "Kana, inna, zhanna, dan saudara-saudaranya",
+   "prasyarat": [
+    5,
+    11
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 14,
+   "jenjang": "menengah",
+   "judul": "Fi'il majhul dan na'ibul fa'il",
+   "prasyarat": [
+    8,
+    11
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 15,
+   "jenjang": "menengah",
+   "judul": "Tawabi': na'at, 'athaf, taukid, badal",
+   "prasyarat": [
+    9,
+    11,
+    12
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 16,
+   "jenjang": "menengah",
+   "judul": "Manshubat: lima maf'ul, hal, tamyiz, istitsna', munada",
+   "prasyarat": [
+    8,
+    11,
+    12
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 17,
+   "jenjang": "menengah",
+   "judul": "Fi'il mazid: wazan, perubahan makna, tasrif istilahi",
+   "prasyarat": [
+    10
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 18,
+   "jenjang": "menengah",
+   "judul": "Fi'il mu'tal, mahmuz, mudha'af, i'lal dan idgham",
+   "prasyarat": [
+    10,
+    12,
+    17
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 19,
+   "jenjang": "lanjut",
+   "judul": "Isim musytaq",
+   "prasyarat": [
+    10,
+    17,
+    18
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 20,
+   "jenjang": "lanjut",
+   "judul": "'Adad dan ma'dud",
+   "prasyarat": [
+    3,
+    9,
+    11,
+    16
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 21,
+   "jenjang": "lanjut",
+   "judul": "Mamnu' minash sharf",
+   "prasyarat": [
+    11,
+    12,
+    19
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 22,
+   "jenjang": "lanjut",
+   "judul": "Uslub syarat, qasam, ta'ajjub, madh dan dzamm",
+   "prasyarat": [
+    12,
+    13,
+    16,
+    19
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 23,
+   "jenjang": "lanjut",
+   "judul": "Jumlah yang punya dan tidak punya kedudukan i'rab",
+   "prasyarat": [
+    13,
+    15,
+    16,
+    22
+   ],
+   "tersedia": true
+  },
+  {
+   "id": 24,
+   "jenjang": "lanjut",
+   "judul": "Membaca dan menganalisis teks tanpa harakat",
+   "prasyarat": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "tersedia": true
+  }
+ ],
+ "keterampilan": {
+  "fungsi-harakat": {
+   "nama": "Fungsi harakat",
+   "level": 1,
+   "materi": 0
+  },
+  "huruf-sambung": {
+   "nama": "Huruf sambung",
+   "level": 1,
+   "materi": 1
+  },
+  "harakat": {
+   "nama": "Harakat pendek",
+   "level": 1,
+   "materi": 2
+  },
+  "sukun": {
+   "nama": "Sukun",
+   "level": 1,
+   "materi": 3
+  },
+  "mad": {
+   "nama": "Bacaan panjang (mad) dan lin",
+   "level": 1,
+   "materi": 4
+  },
+  "tasydid": {
+   "nama": "Tasydid",
+   "level": 1,
+   "materi": 5
+  },
+  "tanwin": {
+   "nama": "Tanwin",
+   "level": 1,
+   "materi": 6
+  },
+  "waqaf": {
+   "nama": "Ta marbuthah dan cara berhenti",
+   "level": 1,
+   "materi": 7
+  },
+  "alif-lam": {
+   "nama": "Alif lam qamariyah dan syamsiyah",
+   "level": 1,
+   "materi": 8
+  },
+  "hamzah-washal": {
+   "nama": "Hamzah washal dan qatha'",
+   "level": 1,
+   "materi": 9
+  },
+  "jenis-kata": {
+   "nama": "Tiga jenis kata",
+   "level": 2,
+   "materi": 0
+  },
+  "ciri-isim": {
+   "nama": "Ciri isim",
+   "level": 2,
+   "materi": 1
+  },
+  "ciri-fiil": {
+   "nama": "Ciri fi'il",
+   "level": 2,
+   "materi": 2
+  },
+  "ciri-harf": {
+   "nama": "Ciri harf",
+   "level": 2,
+   "materi": 3
+  },
+  "kosakata-02": {
+   "nama": "Kosakata level 2",
+   "level": 2,
+   "materi": 0
+  },
+  "jenis-kelamin": {
+   "nama": "Mudzakkar dan muannats",
+   "level": 3,
+   "materi": 0
+  },
+  "mutsanna": {
+   "nama": "Mufrad dan mutsanna",
+   "level": 3,
+   "materi": 1
+  },
+  "jamak": {
+   "nama": "Tiga macam jamak",
+   "level": 3,
+   "materi": 2
+  },
+  "kosakata-03": {
+   "nama": "Kosakata level 3",
+   "level": 3,
+   "materi": 0
+  },
+  "dhamir-pisah": {
+   "nama": "Dhamir yang berdiri sendiri",
+   "level": 4,
+   "materi": 0
+  },
+  "dhamir-sambung": {
+   "nama": "Dhamir yang menempel",
+   "level": 4,
+   "materi": 1
+  },
+  "isyarah": {
+   "nama": "Isim isyarah: kata tunjuk",
+   "level": 4,
+   "materi": 2
+  },
+  "kosakata-04": {
+   "nama": "Kosakata level 4",
+   "level": 4,
+   "materi": 0
+  },
+  "mubtada-khabar": {
+   "nama": "Mubtada dan khabar",
+   "level": 5,
+   "materi": 0
+  },
+  "cocok": {
+   "nama": "Khabar mengikuti mubtada",
+   "level": 5,
+   "materi": 1
+  },
+  "mubtada-dhamir": {
+   "nama": "Mubtada berupa dhamir atau isyarah",
+   "level": 5,
+   "materi": 2
+  },
+  "kosakata-05": {
+   "nama": "Kosakata level 5",
+   "level": 5,
+   "materi": 0
+  },
+  "madhi": {
+   "nama": "Apa itu fi'il madhi?",
+   "level": 6,
+   "materi": 0
+  },
+  "madhi-ghaib": {
+   "nama": "Akhiran untuk \"dia\" dan \"mereka\"",
+   "level": 6,
+   "materi": 1
+  },
+  "madhi-mukhathab": {
+   "nama": "Akhiran untuk \"kamu\", \"saya\", \"kami\"",
+   "level": 6,
+   "materi": 2
+  },
+  "kosakata-06": {
+   "nama": "Kosakata level 6",
+   "level": 6,
+   "materi": 0
+  },
+  "mudhari": {
+   "nama": "Fi'il mudhari'",
+   "level": 7,
+   "materi": 0
+  },
+  "mudhari-tasrif": {
+   "nama": "Akhiran fi'il mudhari'",
+   "level": 7,
+   "materi": 1
+  },
+  "amr": {
+   "nama": "Fi'il amr: perintah",
+   "level": 7,
+   "materi": 2
+  },
+  "kosakata-07": {
+   "nama": "Kosakata level 7",
+   "level": 7,
+   "materi": 0
+  },
+  "fail": {
+   "nama": "Fi'il dan fa'il",
+   "level": 8,
+   "materi": 0
+  },
+  "maful-bih": {
+   "nama": "Maf'ul bih: sasaran perbuatan",
+   "level": 8,
+   "materi": 1
+  },
+  "dhamir-fail": {
+   "nama": "Fa'il dan maf'ul berupa dhamir",
+   "level": 8,
+   "materi": 2
+  },
+  "kosakata-08": {
+   "nama": "Kosakata level 8",
+   "level": 8,
+   "materi": 0
+  },
+  "huruf-jar": {
+   "nama": "Huruf jar",
+   "level": 9,
+   "materi": 0
+  },
+  "idhafah": {
+   "nama": "Idhafah: menyandarkan isim",
+   "level": 9,
+   "materi": 1
+  },
+  "kosakata-09": {
+   "nama": "Kosakata level 9",
+   "level": 9,
+   "materi": 0
+  },
+  "wazan": {
+   "nama": "Akar kata dan wazan",
+   "level": 10,
+   "materi": 0
+  },
+  "enam-bab": {
+   "nama": "Enam bab",
+   "level": 10,
+   "materi": 1
+  },
+  "istilahi": {
+   "nama": "Tasrif istilahi",
+   "level": 10,
+   "materi": 2
+  },
+  "kosakata-10": {
+   "nama": "Kosakata level 10",
+   "level": 10,
+   "materi": 0
+  },
+  "empat-hukum": {
+   "nama": "Empat hukum i'rab",
+   "level": 11,
+   "materi": 0
+  },
+  "tanda-isim": {
+   "nama": "Tanda pengganti pada isim",
+   "level": 11,
+   "materi": 1
+  },
+  "tanda-fiil": {
+   "nama": "Tanda i'rab fi'il mudhari'",
+   "level": 11,
+   "materi": 2
+  },
+  "muqaddarah": {
+   "nama": "Tanda yang dikira-kirakan",
+   "level": 11,
+   "materi": 3
+  },
+  "kosakata-11": {
+   "nama": "Kosakata level 11",
+   "level": 11,
+   "materi": 0
+  },
+  "mabni-murab": {
+   "nama": "Mabni dan mu'rab",
+   "level": 12,
+   "materi": 0
+  },
+  "asma-khamsah": {
+   "nama": "Al-asma' al-khamsah",
+   "level": 12,
+   "materi": 1
+  },
+  "afal-khamsah": {
+   "nama": "Al-af'al al-khamsah",
+   "level": 12,
+   "materi": 2
+  },
+  "kosakata-12": {
+   "nama": "Kosakata level 12",
+   "level": 12,
+   "materi": 0
+  },
+  "kana": {
+   "nama": "Kana dan saudaranya",
+   "level": 13,
+   "materi": 0
+  },
+  "inna": {
+   "nama": "Inna dan saudaranya",
+   "level": 13,
+   "materi": 1
+  },
+  "zhanna": {
+   "nama": "Zhanna dan saudaranya",
+   "level": 13,
+   "materi": 2
+  },
+  "kosakata-13": {
+   "nama": "Kosakata level 13",
+   "level": 13,
+   "materi": 0
+  },
+  "majhul-madhi": {
+   "nama": "Majhul pada fi'il madhi",
+   "level": 14,
+   "materi": 0
+  },
+  "majhul-mudhari": {
+   "nama": "Majhul pada fi'il mudhari'",
+   "level": 14,
+   "materi": 1
+  },
+  "naib": {
+   "nama": "Na'ibul fa'il",
+   "level": 14,
+   "materi": 2
+  },
+  "kosakata-14": {
+   "nama": "Kosakata level 14",
+   "level": 14,
+   "materi": 0
+  },
+  "naat": {
+   "nama": "Na'at: kata sifat",
+   "level": 15,
+   "materi": 0
+  },
+  "athaf": {
+   "nama": "'Athaf: kata sambung",
+   "level": 15,
+   "materi": 1
+  },
+  "taukid": {
+   "nama": "Taukid: penegasan",
+   "level": 15,
+   "materi": 2
+  },
+  "badal": {
+   "nama": "Badal: pengganti",
+   "level": 15,
+   "materi": 3
+  },
+  "kosakata-15": {
+   "nama": "Kosakata level 15",
+   "level": 15,
+   "materi": 0
+  },
+  "maf-muthlaq": {
+   "nama": "Maf'ul muthlaq dan maf'ul li ajlih",
+   "level": 16,
+   "materi": 0
+  },
+  "maf-fih": {
+   "nama": "Maf'ul fih dan maf'ul ma'ah",
+   "level": 16,
+   "materi": 1
+  },
+  "hal-tamyiz": {
+   "nama": "Hal dan tamyiz",
+   "level": 16,
+   "materi": 2
+  },
+  "istitsna-nida": {
+   "nama": "Istitsna' dan munada",
+   "level": 16,
+   "materi": 3
+  },
+  "kosakata-16": {
+   "nama": "Kosakata level 16",
+   "level": 16,
+   "materi": 0
+  },
+  "mazid-1": {
+   "nama": "Tambahan satu huruf",
+   "level": 17,
+   "materi": 0
+  },
+  "mazid-2": {
+   "nama": "Tambahan dua huruf",
+   "level": 17,
+   "materi": 1
+  },
+  "mazid-3": {
+   "nama": "Tambahan tiga huruf",
+   "level": 17,
+   "materi": 2
+  },
+  "kosakata-17": {
+   "nama": "Kosakata level 17",
+   "level": 17,
+   "materi": 0
+  },
+  "jenis-fiil": {
+   "nama": "Jenis fi'il menurut akarnya",
+   "level": 18,
+   "materi": 0
+  },
+  "ilal": {
+   "nama": "Kaidah i'lal yang paling sering",
+   "level": 18,
+   "materi": 1
+  },
+  "idgham": {
+   "nama": "Idgham pada mudha'af",
+   "level": 18,
+   "materi": 2
+  },
+  "tasrif-mutal": {
+   "nama": "Tasrif mu'tal yang wajib dikenal",
+   "level": 18,
+   "materi": 3
+  },
+  "kosakata-18": {
+   "nama": "Kosakata level 18",
+   "level": 18,
+   "materi": 0
+  },
+  "fail-maful": {
+   "nama": "Isim fa'il dan isim maf'ul",
+   "level": 19,
+   "materi": 0
+  },
+  "musyabbahah": {
+   "nama": "Sifat musyabbahah dan shighat mubalaghah",
+   "level": 19,
+   "materi": 1
+  },
+  "tafdhil": {
+   "nama": "Isim tafdhil: lebih dan paling",
+   "level": 19,
+   "materi": 2
+  },
+  "zaman-alat": {
+   "nama": "Isim zaman, makan, dan alat",
+   "level": 19,
+   "materi": 3
+  },
+  "kosakata-19": {
+   "nama": "Kosakata level 19",
+   "level": 19,
+   "materi": 0
+  },
+  "satu-dua": {
+   "nama": "Satu dan dua",
+   "level": 20,
+   "materi": 0
+  },
+  "tiga-sepuluh": {
+   "nama": "Tiga sampai sepuluh",
+   "level": 20,
+   "materi": 1
+  },
+  "belasan": {
+   "nama": "Sebelas sampai sembilan belas",
+   "level": 20,
+   "materi": 2
+  },
+  "puluhan": {
+   "nama": "Puluhan, ratusan, dan ribuan",
+   "level": 20,
+   "materi": 3
+  },
+  "kosakata-20": {
+   "nama": "Kosakata level 20",
+   "level": 20,
+   "materi": 0
+  },
+  "mamnu": {
+   "nama": "Apa itu mamnu' minash sharf?",
+   "level": 21,
+   "materi": 0
+  },
+  "satu-sebab": {
+   "nama": "Cukup satu sebab",
+   "level": 21,
+   "materi": 1
+  },
+  "dua-sebab": {
+   "nama": "Perlu dua sebab",
+   "level": 21,
+   "materi": 2
+  },
+  "kosakata-21": {
+   "nama": "Kosakata level 21",
+   "level": 21,
+   "materi": 0
+  },
+  "syarat": {
+   "nama": "Uslub syarat",
+   "level": 22,
+   "materi": 0
+  },
+  "qasam": {
+   "nama": "Qasam: sumpah",
+   "level": 22,
+   "materi": 1
+  },
+  "taajjub": {
+   "nama": "Ta'ajjub: kekaguman",
+   "level": 22,
+   "materi": 2
+  },
+  "madh-dzamm": {
+   "nama": "Madh dan dzamm: pujian dan celaan",
+   "level": 22,
+   "materi": 3
+  },
+  "kosakata-22": {
+   "nama": "Kosakata level 22",
+   "level": 22,
+   "materi": 0
+  },
+  "mahall": {
+   "nama": "Satu kaidah kunci",
+   "level": 23,
+   "materi": 0
+  },
+  "punya-mahall": {
+   "nama": "Jumlah yang punya kedudukan",
+   "level": 23,
+   "materi": 1
+  },
+  "tanpa-mahall": {
+   "nama": "Jumlah yang tidak punya kedudukan",
+   "level": 23,
+   "materi": 2
+  },
+  "kosakata-23": {
+   "nama": "Kosakata level 23",
+   "level": 23,
+   "materi": 0
+  },
+  "langkah": {
+   "nama": "Lima langkah membaca teks gundul",
+   "level": 24,
+   "materi": 0
+  },
+  "petunjuk": {
+   "nama": "Petunjuk yang sering muncul",
+   "level": 24,
+   "materi": 1
+  },
+  "teks-1": {
+   "nama": "Teks 1: Di sekolah",
+   "level": 24,
+   "materi": 2
+  },
+  "teks-2": {
+   "nama": "Teks 2: Perjalanan mencari ilmu",
+   "level": 24,
+   "materi": 3
+  },
+  "teks-3": {
+   "nama": "Teks 3: Kitab lama",
+   "level": 24,
+   "materi": 4
+  },
+  "kosakata-24": {
+   "nama": "Kosakata level 24",
+   "level": 24,
+   "materi": 0
+  }
+ }
+}

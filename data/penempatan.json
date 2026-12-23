@@ -1,0 +1,487 @@
+{
+ "blok": [
+  {
+   "level": 1,
+   "soal": [
+    {
+     "id": "P01-01",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "harakat"
+     ],
+     "tanya": "Bagaimana kata ini dibaca?",
+     "ar": "سَمِعَ",
+     "pilihan": [
+      {
+       "teks": "sami'a",
+       "alasan": "Fathah, kasrah, fathah. Artinya \"dia telah mendengar\"."
+      },
+      {
+       "teks": "sama'a",
+       "alasan": "م berkasrah."
+      },
+      {
+       "teks": "sumi'a",
+       "alasan": "س berfathah."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    },
+    {
+     "id": "P01-02",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "sukun"
+     ],
+     "tanya": "Bagaimana kata ini dibaca?",
+     "ar": "كَلْبٌ",
+     "pilihan": [
+      {
+       "teks": "kalbun",
+       "alasan": "لْ mati. Artinya \"anjing\"."
+      },
+      {
+       "teks": "kalabun",
+       "alasan": "ل bersukun, tidak berbunyi a."
+      },
+      {
+       "teks": "kallabun",
+       "alasan": "Tanda di atas ل sukun, bukan tasydid."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    },
+    {
+     "id": "P01-03",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "mad"
+     ],
+     "tanya": "Bagaimana kata ini dibaca?",
+     "ar": "رَسُولٌ",
+     "pilihan": [
+      {
+       "teks": "rasuulun",
+       "alasan": "Dhammah diikuti wau dibaca uu. Artinya \"utusan\"."
+      },
+      {
+       "teks": "rasulun",
+       "alasan": "Ada wau mad setelah سُ."
+      },
+      {
+       "teks": "rasaulun",
+       "alasan": "سُ berdhammah, jadi uu."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    },
+    {
+     "id": "P01-04",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "mad"
+     ],
+     "tanya": "Bagaimana kata ini dibaca?",
+     "ar": "خَوْفٌ",
+     "pilihan": [
+      {
+       "teks": "khaufun",
+       "alasan": "Wau bersukun setelah fathah dibaca au. Artinya \"takut\"."
+      },
+      {
+       "teks": "khuufun",
+       "alasan": "خ berfathah, jadi bukan uu."
+      },
+      {
+       "teks": "khawafun",
+       "alasan": "وْ bersukun."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    },
+    {
+     "id": "P01-05",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "tasydid"
+     ],
+     "tanya": "Bagaimana kata ini dibaca?",
+     "ar": "سَيَّارَةٌ",
+     "pilihan": [
+      {
+       "teks": "sayyaaratun",
+       "alasan": "يَّ ganda, lalu alif mad. Artinya \"mobil\"."
+      },
+      {
+       "teks": "sayaaratun",
+       "alasan": "ي bertasydid."
+      },
+      {
+       "teks": "sayyaratun",
+       "alasan": "Ada alif mad setelah يَّ."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    },
+    {
+     "id": "P01-06",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "waqaf"
+     ],
+     "tanya": "Bagaimana kata ini dibaca saat berhenti?",
+     "ar": "شَجَرَةٌ",
+     "pilihan": [
+      {
+       "teks": "syajarah",
+       "alasan": "ة dibaca h saat berhenti. Artinya \"pohon\"."
+      },
+      {
+       "teks": "syajaratun",
+       "alasan": "Ini bacaan bersambung."
+      },
+      {
+       "teks": "syajarat",
+       "alasan": "ة tidak dibaca t saat berhenti."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    },
+    {
+     "id": "P01-07",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "tanwin"
+     ],
+     "tanya": "Tulisan mana yang benar?",
+     "pilihan": [
+      {
+       "teks": "الْوَلَدُ",
+       "alasan": "Alif lam tanpa tanwin. Artinya \"anak laki-laki itu\"."
+      },
+      {
+       "teks": "الْوَلَدٌ",
+       "alasan": "Alif lam tidak boleh bersama tanwin."
+      },
+      {
+       "teks": "الْوَلَدًا",
+       "alasan": "Alif lam tidak boleh bersama tanwin."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    },
+    {
+     "id": "P01-08",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "alif-lam"
+     ],
+     "tanya": "Bagaimana kata ini dibaca?",
+     "ar": "الصَّلَاةُ",
+     "pilihan": [
+      {
+       "teks": "ash-shalaatu",
+       "alasan": "ص huruf syamsiyah. Artinya \"shalat\"."
+      },
+      {
+       "teks": "al-shalaatu",
+       "alasan": "Lam melebur ke ص."
+      },
+      {
+       "teks": "ash-shalatu",
+       "alasan": "Ada alif mad setelah لَ."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    },
+    {
+     "id": "P01-09",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "alif-lam"
+     ],
+     "tanya": "Kata mana yang lamnya dibaca jelas?",
+     "pilihan": [
+      {
+       "teks": "الْجَبَلُ",
+       "alasan": "ج huruf qamariyah: al-jabalu, artinya \"gunung\"."
+      },
+      {
+       "teks": "الدَّرْسُ",
+       "alasan": "د huruf syamsiyah: ad-darsu."
+      },
+      {
+       "teks": "النَّهْرُ",
+       "alasan": "ن huruf syamsiyah: an-nahru."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    },
+    {
+     "id": "P01-10",
+     "tipe": "pilihan-ganda",
+     "keterampilan": [
+      "hamzah-washal"
+     ],
+     "tanya": "Bagaimana kata ini dibaca?",
+     "ar": "مِنَ الْمَسْجِدِ",
+     "pilihan": [
+      {
+       "teks": "minal-masjidi",
+       "alasan": "Hamzah washal gugur. Artinya \"dari masjid\"."
+      },
+      {
+       "teks": "mina al-masjidi",
+       "alasan": "Hamzah washal tidak dibaca di tengah."
+      },
+      {
+       "teks": "minal-masjidu",
+       "alasan": "Harakat akhirnya kasrah."
+      }
+     ],
+     "benar": 0,
+     "status": "diperiksa-penyusun"
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "id": [
+    "L02-k01",
+    "L02-k03",
+    "L02-k04",
+    "L02-k07",
+    "L02-k02"
+   ]
+  },
+  {
+   "level": 3,
+   "id": [
+    "L03-k01",
+    "L03-k02",
+    "L03-k04",
+    "L03-k06",
+    "L03-k03"
+   ]
+  },
+  {
+   "level": 4,
+   "id": [
+    "L04-k01",
+    "L04-k02",
+    "L04-k05",
+    "L04-k07",
+    "L04-k03"
+   ]
+  },
+  {
+   "level": 5,
+   "id": [
+    "L05-k01",
+    "L05-k03",
+    "L05-k05",
+    "L05-k02",
+    "L05-k04"
+   ]
+  },
+  {
+   "level": 6,
+   "id": [
+    "L06-k01",
+    "L06-k02",
+    "L06-k03",
+    "L06-k05",
+    "L06-k04"
+   ]
+  },
+  {
+   "level": 7,
+   "id": [
+    "L07-k01",
+    "L07-k02",
+    "L07-k04",
+    "L07-k07",
+    "L07-k03"
+   ]
+  },
+  {
+   "level": 8,
+   "id": [
+    "L08-k01",
+    "L08-k03",
+    "L08-k05",
+    "L08-k02",
+    "L08-k04"
+   ]
+  },
+  {
+   "level": 9,
+   "id": [
+    "L09-k01",
+    "L09-k03",
+    "L09-k02",
+    "L09-k04",
+    "L09-k08"
+   ]
+  },
+  {
+   "level": 10,
+   "id": [
+    "L10-k01",
+    "L10-k03",
+    "L10-k04",
+    "L10-k02",
+    "L10-k06"
+   ]
+  },
+  {
+   "level": 11,
+   "id": [
+    "L11-k01",
+    "L11-k02",
+    "L11-k04",
+    "L11-k27",
+    "L11-k12"
+   ]
+  },
+  {
+   "level": 12,
+   "id": [
+    "L12-k01",
+    "L12-k02",
+    "L12-k05",
+    "L12-k07",
+    "L12-k03"
+   ]
+  },
+  {
+   "level": 13,
+   "id": [
+    "L13-k01",
+    "L13-k02",
+    "L13-k05",
+    "L13-k10",
+    "L13-k03"
+   ]
+  },
+  {
+   "level": 14,
+   "id": [
+    "L14-k01",
+    "L14-k02",
+    "L14-k03",
+    "L14-k05",
+    "L14-k04"
+   ]
+  },
+  {
+   "level": 15,
+   "id": [
+    "L15-k01",
+    "L15-k02",
+    "L15-k04",
+    "L15-k05",
+    "L15-k10"
+   ]
+  },
+  {
+   "level": 16,
+   "id": [
+    "L16-k01",
+    "L16-k02",
+    "L16-k04",
+    "L16-k06",
+    "L16-k11"
+   ]
+  },
+  {
+   "level": 17,
+   "id": [
+    "L17-k01",
+    "L17-k02",
+    "L17-k04",
+    "L17-k03",
+    "L17-k05"
+   ]
+  },
+  {
+   "level": 18,
+   "id": [
+    "L18-k01",
+    "L18-k03",
+    "L18-k05",
+    "L18-k02",
+    "L18-k04"
+   ]
+  },
+  {
+   "level": 19,
+   "id": [
+    "L19-k01",
+    "L19-k02",
+    "L19-k04",
+    "L19-k06",
+    "L19-k15"
+   ]
+  },
+  {
+   "level": 20,
+   "id": [
+    "L20-k01",
+    "L20-k03",
+    "L20-k05",
+    "L20-k02",
+    "L20-k04"
+   ]
+  },
+  {
+   "level": 21,
+   "id": [
+    "L21-k01",
+    "L21-k02",
+    "L21-k04",
+    "L21-k13",
+    "L21-k03"
+   ]
+  },
+  {
+   "level": 22,
+   "id": [
+    "L22-k01",
+    "L22-k03",
+    "L22-k05",
+    "L22-k06",
+    "L22-k02"
+   ]
+  },
+  {
+   "level": 23,
+   "id": [
+    "L23-k01",
+    "L23-k04",
+    "L23-k02",
+    "L23-k05",
+    "L23-k03"
+   ]
+  },
+  {
+   "level": 24,
+   "id": [
+    "L24-k01",
+    "L24-k03",
+    "L24-k05",
+    "L24-k12",
+    "L24-k20"
+   ]
+  }
+ ]
+}

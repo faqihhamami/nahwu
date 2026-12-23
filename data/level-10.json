@@ -1,0 +1,1902 @@
+{
+ "id": 10,
+ "jenjang": "dasar",
+ "judul": "Tasrif istilahi fi'il tsulatsi mujarrad shahih",
+ "prasyarat": [
+  6,
+  7
+ ],
+ "tujuan": [
+  "Mengenali enam bab fi'il tsulatsi mujarrad.",
+  "Mengubah satu fi'il menjadi mashdar, isim fa'il, isim maf'ul, amr, dan nahi."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Amtsilah At-Tashrifiyyah",
+   "bab": "bab fi'il tsulatsi mujarrad"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Akar kata dan wazan",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Hampir semua kata Arab lahir dari tiga huruf dasar, disebut [[akar kata]]. Dari ك ت ب lahir كَتَبَ (menulis), كَاتِبٌ (penulis), مَكْتُوبٌ (yang ditulis), dan مَكْتَبٌ (tempat menulis)."
+    },
+    {
+     "t": "p",
+     "isi": "Polanya disebut [[wazan]]. Tiga huruf dasar dilambangkan dengan **ف ع ل**: fa fi'il, ain fi'il, lam fi'il."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Kata",
+      "Wazan",
+      "Akar"
+     ],
+     "baris": [
+      [
+       "كَتَبَ",
+       "فَعَلَ",
+       "ك ت ب"
+      ],
+      [
+       "نَاصِرٌ",
+       "فَاعِلٌ",
+       "ن ص ر"
+      ],
+      [
+       "مَنْصُورٌ",
+       "مَفْعُولٌ",
+       "ن ص ر"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Fi'il yang hanya berisi tiga huruf asli disebut [[tsulatsi mujarrad]]. Jika ketiganya bukan huruf illat (و ي ا), hamzah, atau huruf kembar, ia disebut [[shahih]] salim."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Enam bab",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Ain fi'il pada madhi dan mudhari' bisa berharakat berbeda. Kombinasinya hanya enam."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Bab",
+      "Madhi",
+      "Mudhari'"
+     ],
+     "baris": [
+      [
+       "1",
+       "نَصَرَ",
+       "يَنْصُرُ"
+      ],
+      [
+       "2",
+       "ضَرَبَ",
+       "يَضْرِبُ"
+      ],
+      [
+       "3",
+       "فَتَحَ",
+       "يَفْتَحُ"
+      ],
+      [
+       "4",
+       "عَلِمَ",
+       "يَعْلَمُ"
+      ],
+      [
+       "5",
+       "حَسُنَ",
+       "يَحْسُنُ"
+      ],
+      [
+       "6",
+       "حَسِبَ",
+       "يَحْسِبُ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Harakat mudhari' tidak bisa ditebak dari madhinya saja. Karena itu hafalkan berpasangan: كَتَبَ يَكْتُبُ."
+    },
+    {
+     "t": "catatan",
+     "isi": "Bab 3 biasanya punya huruf tenggorokan (ء ه ع ح غ خ) sebagai ain atau lam fi'il. Bab 5 bermakna sifat dan selalu lazim. Bab 6 jumlahnya sedikit."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Tasrif istilahi",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[tasrif istilahi]] mengubah satu akar menjadi berbagai bentuk kata dengan urutan tetap. Hafalkan dengan irama."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Bentuk",
+      "Contoh",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "Madhi",
+       "نَصَرَ",
+       "telah menolong"
+      ],
+      [
+       "Mudhari'",
+       "يَنْصُرُ",
+       "sedang menolong"
+      ],
+      [
+       "Mashdar",
+       "نَصْرًا",
+       "pertolongan"
+      ],
+      [
+       "Isim fa'il",
+       "نَاصِرٌ",
+       "yang menolong"
+      ],
+      [
+       "Isim maf'ul",
+       "مَنْصُورٌ",
+       "yang ditolong"
+      ],
+      [
+       "Amr",
+       "اُنْصُرْ",
+       "tolonglah"
+      ],
+      [
+       "Nahi",
+       "لَا تَنْصُرْ",
+       "jangan menolong"
+      ],
+      [
+       "Zaman, makan",
+       "مَنْصَرٌ",
+       "waktu atau tempat menolong"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "[[mashdar]] tsulatsi mujarrad tidak selalu berwazan فَعْلًا. Contohnya دُخُولًا dan ذَهَابًا. Periksa kamus jika ragu."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "نَصَرَ زَيْدٌ الْفَقِيرَ",
+   "arti": "Zaid telah menolong orang fakir.",
+   "ket": "fi'il madhi",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "زَيْدٌ نَاصِرُ الْفَقِيرِ",
+   "arti": "Zaid penolong orang fakir.",
+   "ket": "isim fa'il",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْفَقِيرُ مَنْصُورٌ",
+   "arti": "Orang fakir itu ditolong.",
+   "ket": "isim maf'ul",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "نَصْرُ الْفَقِيرِ وَاجِبٌ",
+   "arti": "Menolong orang fakir itu wajib.",
+   "ket": "mashdar",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْبَابُ مَفْتُوحٌ",
+   "arti": "Pintu itu terbuka.",
+   "ket": "isim maf'ul dari فَتَحَ",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Menebak harakat mudhari'",
+   "salah": "يَجْلُسُ",
+   "benar": "يَجْلِسُ",
+   "alasan": "Ain mudhari' diketahui dari hafalan atau kamus."
+  },
+  {
+   "judul": "Tertukar isim fa'il dan isim maf'ul",
+   "salah": "نَاصِرٌ untuk yang ditolong",
+   "benar": "مَنْصُورٌ untuk yang ditolong",
+   "alasan": "فَاعِلٌ pelaku, مَفْعُولٌ yang dikenai."
+  },
+  {
+   "judul": "Mencari akar dengan huruf tambahan",
+   "salah": "akar مَكْتُوبٌ dianggap م ك ت",
+   "benar": "akarnya ك ت ب",
+   "alasan": "Cocokkan dengan wazan, lalu buang huruf tambahan."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L10-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "wazan"
+   ],
+   "tanya": "Apa wazan جَالِسٌ?",
+   "pilihan": [
+    {
+     "teks": "فَاعِلٌ",
+     "alasan": "ج di posisi fa, ل ain, س lam, dan alif tambahan."
+    },
+    {
+     "teks": "مَفْعُولٌ",
+     "alasan": "Wazan ini diawali mim."
+    },
+    {
+     "teks": "فَعَلَ",
+     "alasan": "Ini wazan fi'il madhi."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Apa isim fa'il dari عَلِمَ?",
+   "pilihan": [
+    {
+     "teks": "عَالِمٌ",
+     "alasan": "Berwazan فَاعِلٌ, artinya yang mengetahui."
+    },
+    {
+     "teks": "مَعْلُومٌ",
+     "alasan": "Ini isim maf'ul."
+    },
+    {
+     "teks": "عِلْمًا",
+     "alasan": "Ini mashdar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Termasuk pola bab mana?",
+   "ar": "كَتَبَ يَكْتُبُ",
+   "arti": "menulis",
+   "pilihan": [
+    {
+     "teks": "فَعَلَ يَفْعُلُ",
+     "alasan": "Ain madhi fathah, ain mudhari' dhammah."
+    },
+    {
+     "teks": "فَعَلَ يَفْعِلُ",
+     "alasan": "Belum tepat. Ain madhi fathah, ain mudhari' dhammah."
+    },
+    {
+     "teks": "فَعَلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Ain madhi fathah, ain mudhari' dhammah."
+    },
+    {
+     "teks": "فَعُلَ يَفْعُلُ",
+     "alasan": "Belum tepat. Ain madhi fathah, ain mudhari' dhammah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Termasuk pola bab mana?",
+   "ar": "خَرَجَ يَخْرُجُ",
+   "arti": "keluar",
+   "pilihan": [
+    {
+     "teks": "فَعَلَ يَفْعُلُ",
+     "alasan": "Ain madhi fathah, ain mudhari' dhammah."
+    },
+    {
+     "teks": "فَعَلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Ain madhi fathah, ain mudhari' dhammah."
+    },
+    {
+     "teks": "فَعِلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Ain madhi fathah, ain mudhari' dhammah."
+    },
+    {
+     "teks": "فَعُلَ يَفْعُلُ",
+     "alasan": "Belum tepat. Ain madhi fathah, ain mudhari' dhammah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk pola bab mana?",
+   "pasangan": [
+    {
+     "kiri": "خَرَجَ يَخْرُجُ",
+     "kanan": "فَعَلَ يَفْعُلُ",
+     "alasan": "Ain madhi fathah, ain mudhari' dhammah."
+    },
+    {
+     "kiri": "ذَهَبَ يَذْهَبُ",
+     "kanan": "فَعَلَ يَفْعَلُ",
+     "alasan": "Keduanya fathah, dan ain fi'ilnya ه."
+    },
+    {
+     "kiri": "فَهِمَ يَفْهَمُ",
+     "kanan": "فَعِلَ يَفْعَلُ",
+     "alasan": "Ain madhi kasrah, ain mudhari' fathah."
+    },
+    {
+     "kiri": "جَلَسَ يَجْلِسُ",
+     "kanan": "فَعَلَ يَفْعِلُ",
+     "alasan": "Ain madhi fathah, ain mudhari' kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l06",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif نَصَرَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "نَصَرَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَنْصُرُ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "نَصْرًا",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "نَاصِرٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَنْصُورٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اُنْصُرْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَنْصُرْ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "مَنْصَرٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l07",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif فَتَحَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "فَتَحَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَفْتَحُ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "فَتْحًا",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "فَاتِحٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَفْتُوحٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اِفْتَحْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَفْتَحْ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "مَفْتَحٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l08",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif عَلِمَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "عَلِمَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَعْلَمُ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "عِلْمًا",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "عَالِمٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَعْلُومٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اِعْلَمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَعْلَمْ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "مَعْلَمٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l09",
+   "untuk": "latihan",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "wazan"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "نَاصِرٌ",
+   "arti": "penolong",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ن ر ص",
+       "ص ن ر",
+       "ن ص ر"
+      ],
+      "wazan": [
+       "يَفْعَلُ",
+       "فَاعَلَ",
+       "فَاعِلٌ"
+      ],
+      "shighat": [
+       "fi'il amr",
+       "isim maf'ul",
+       "isim fa'il"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ن ص ر",
+       "wazan": "فَاعِلٌ",
+       "shighat": "isim fa'il"
+      }
+     ],
+     "penjelasan": "berakar ن ص ر dengan alif tambahan."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "عَالِمٌ",
+   "pilihan": [
+    {
+     "teks": "orang berilmu",
+     "alasan": "عَالِمٌ berarti orang berilmu."
+    },
+    {
+     "teks": "yang ditolong",
+     "alasan": "Itu arti مَنْصُورٌ."
+    },
+    {
+     "teks": "orang fakir",
+     "alasan": "Itu arti فَقِيرٌ."
+    },
+    {
+     "teks": "wajib",
+     "alasan": "Itu arti وَاجِبٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "فَقِيرٌ",
+   "pilihan": [
+    {
+     "teks": "orang fakir",
+     "alasan": "فَقِيرٌ berarti orang fakir."
+    },
+    {
+     "teks": "bagus",
+     "alasan": "Itu arti حَسُنَ."
+    },
+    {
+     "teks": "terbuka",
+     "alasan": "Itu arti مَفْتُوحٌ."
+    },
+    {
+     "teks": "orang berilmu",
+     "alasan": "Itu arti عَالِمٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "wazan"
+   ],
+   "tanya": "Apa akar kata مَفْتُوحٌ?",
+   "pilihan": [
+    {
+     "teks": "ف ت ح",
+     "alasan": "Mim dan wau adalah tambahan wazan مَفْعُولٌ."
+    },
+    {
+     "teks": "م ف ت",
+     "alasan": "Mim di sini tambahan."
+    },
+    {
+     "teks": "ت و ح",
+     "alasan": "Wau di sini tambahan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "wazan"
+   ],
+   "tanya": "Dalam نَصَرَ, huruf ص disebut apa?",
+   "pilihan": [
+    {
+     "teks": "Ain fi'il",
+     "alasan": "Huruf kedua sejajar dengan ع."
+    },
+    {
+     "teks": "Fa fi'il",
+     "alasan": "Itu ن."
+    },
+    {
+     "teks": "Lam fi'il",
+     "alasan": "Itu ر."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Mengapa فَتَحَ bisa masuk bab 3?",
+   "pilihan": [
+    {
+     "teks": "Lam fi'ilnya huruf tenggorokan ح",
+     "alasan": "Ini syarat umum bab فَعَلَ يَفْعَلُ."
+    },
+    {
+     "teks": "Karena bermakna sifat",
+     "alasan": "Itu ciri bab 5."
+    },
+    {
+     "teks": "Karena fa fi'ilnya ف",
+     "alasan": "Syaratnya pada ain atau lam fi'il."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Apa isim maf'ul dari ضَرَبَ?",
+   "pilihan": [
+    {
+     "teks": "مَضْرُوبٌ",
+     "alasan": "Berwazan مَفْعُولٌ."
+    },
+    {
+     "teks": "ضَارِبٌ",
+     "alasan": "Ini isim fa'il."
+    },
+    {
+     "teks": "مَضْرِبٌ",
+     "alasan": "Ini isim zaman atau makan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "لَا تَفْتَحْ disebut bentuk apa?",
+   "pilihan": [
+    {
+     "teks": "Nahi",
+     "alasan": "Larangan: jangan membuka."
+    },
+    {
+     "teks": "Amr",
+     "alasan": "Amrnya اِفْتَحْ."
+    },
+    {
+     "teks": "Mudhari' marfu'",
+     "alasan": "Akhirnya sukun, bukan dhammah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Termasuk pola bab mana?",
+   "ar": "جَلَسَ يَجْلِسُ",
+   "arti": "duduk",
+   "pilihan": [
+    {
+     "teks": "فَعَلَ يَفْعِلُ",
+     "alasan": "Ain madhi fathah, ain mudhari' kasrah."
+    },
+    {
+     "teks": "فَعَلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Ain madhi fathah, ain mudhari' kasrah."
+    },
+    {
+     "teks": "فَعُلَ يَفْعُلُ",
+     "alasan": "Belum tepat. Ain madhi fathah, ain mudhari' kasrah."
+    },
+    {
+     "teks": "فَعِلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Ain madhi fathah, ain mudhari' kasrah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Termasuk pola bab mana?",
+   "ar": "ذَهَبَ يَذْهَبُ",
+   "arti": "pergi",
+   "pilihan": [
+    {
+     "teks": "فَعَلَ يَفْعَلُ",
+     "alasan": "Keduanya fathah, dan ain fi'ilnya ه."
+    },
+    {
+     "teks": "فَعِلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Keduanya fathah, dan ain fi'ilnya ه."
+    },
+    {
+     "teks": "فَعُلَ يَفْعُلُ",
+     "alasan": "Belum tepat. Keduanya fathah, dan ain fi'ilnya ه."
+    },
+    {
+     "teks": "فَعَلَ يَفْعُلُ",
+     "alasan": "Belum tepat. Keduanya fathah, dan ain fi'ilnya ه."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Termasuk pola bab mana?",
+   "ar": "فَهِمَ يَفْهَمُ",
+   "arti": "memahami",
+   "pilihan": [
+    {
+     "teks": "فَعِلَ يَفْعَلُ",
+     "alasan": "Ain madhi kasrah, ain mudhari' fathah."
+    },
+    {
+     "teks": "فَعَلَ يَفْعُلُ",
+     "alasan": "Belum tepat. Ain madhi kasrah, ain mudhari' fathah."
+    },
+    {
+     "teks": "فَعَلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Ain madhi kasrah, ain mudhari' fathah."
+    },
+    {
+     "teks": "فَعَلَ يَفْعِلُ",
+     "alasan": "Belum tepat. Ain madhi kasrah, ain mudhari' fathah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Termasuk pola bab mana?",
+   "ar": "كَرُمَ يَكْرُمُ",
+   "arti": "mulia",
+   "pilihan": [
+    {
+     "teks": "فَعُلَ يَفْعُلُ",
+     "alasan": "Keduanya dhammah, bermakna sifat."
+    },
+    {
+     "teks": "فَعَلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Keduanya dhammah, bermakna sifat."
+    },
+    {
+     "teks": "فَعَلَ يَفْعِلُ",
+     "alasan": "Belum tepat. Keduanya dhammah, bermakna sifat."
+    },
+    {
+     "teks": "فَعِلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Keduanya dhammah, bermakna sifat."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Termasuk pola bab mana?",
+   "ar": "شَرِبَ يَشْرَبُ",
+   "arti": "minum",
+   "pilihan": [
+    {
+     "teks": "فَعِلَ يَفْعَلُ",
+     "alasan": "Ain madhi kasrah, ain mudhari' fathah."
+    },
+    {
+     "teks": "فَعُلَ يَفْعُلُ",
+     "alasan": "Belum tepat. Ain madhi kasrah, ain mudhari' fathah."
+    },
+    {
+     "teks": "فَعَلَ يَفْعُلُ",
+     "alasan": "Belum tepat. Ain madhi kasrah, ain mudhari' fathah."
+    },
+    {
+     "teks": "فَعَلَ يَفْعَلُ",
+     "alasan": "Belum tepat. Ain madhi kasrah, ain mudhari' fathah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k11",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "wazan"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "مَعْلُومٌ",
+   "arti": "yang diketahui",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ع ل م",
+       "ع ل و",
+       "م ع ل"
+      ],
+      "wazan": [
+       "مَفْعُولٌ",
+       "اِفْعِلْ",
+       "فَاعَلَ"
+      ],
+      "shighat": [
+       "isim fa'il",
+       "isim maf'ul",
+       "fi'il mudhari'"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ع ل م",
+       "wazan": "مَفْعُولٌ",
+       "shighat": "isim maf'ul"
+      }
+     ],
+     "penjelasan": "berakar ع ل م dengan tambahan mim dan wau."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k12",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "wazan"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "يَفْتَحُ",
+   "arti": "membuka",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ت ف ح",
+       "ي ف ت",
+       "ف ت ح"
+      ],
+      "wazan": [
+       "مَفْعُولٌ",
+       "اِفْعِلْ",
+       "يَفْعَلُ"
+      ],
+      "shighat": [
+       "isim fa'il",
+       "fi'il mudhari'",
+       "fi'il madhi"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ف ت ح",
+       "wazan": "يَفْعَلُ",
+       "shighat": "fi'il mudhari'"
+      }
+     ],
+     "penjelasan": "berakar ف ت ح dengan ya mudhara'ah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k13",
+   "untuk": "kuis",
+   "tipe": "sharaf",
+   "keterampilan": [
+    "wazan"
+   ],
+   "tanya": "Analisis bentuk kata ini",
+   "kalimat": "اِضْرِبْ",
+   "arti": "pukullah",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "akar": [
+       "ض ر ب",
+       "ر ض ب",
+       "ض ب ر"
+      ],
+      "wazan": [
+       "فَاعِلٌ",
+       "يَفْعَلُ",
+       "اِفْعِلْ"
+      ],
+      "shighat": [
+       "fi'il mudhari'",
+       "fi'il amr",
+       "fi'il madhi"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "akar": "ض ر ب",
+       "wazan": "اِفْعِلْ",
+       "shighat": "fi'il amr"
+      }
+     ],
+     "penjelasan": "berakar ض ر ب dengan hamzah washal."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k14",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif نَصَرَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "نَصَرَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَنْصُرُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "نَصْرًا",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "نَاصِرٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَنْصُورٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اُنْصُرْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَنْصُرْ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "مَنْصَرٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k15",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif نَصَرَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "نَصَرَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَنْصُرُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "نَصْرًا",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "نَاصِرٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَنْصُورٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اُنْصُرْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَنْصُرْ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "مَنْصَرٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k16",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif ضَرَبَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "ضَرَبَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَضْرِبُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "ضَرْبًا",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "ضَارِبٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَضْرُوبٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اِضْرِبْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَضْرِبْ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "مَضْرِبٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k17",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif ضَرَبَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "ضَرَبَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَضْرِبُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "ضَرْبًا",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "ضَارِبٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَضْرُوبٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اِضْرِبْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَضْرِبْ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "مَضْرِبٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k18",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif ضَرَبَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَضْرِبُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "ضَرْبًا",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "ضَارِبٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَضْرُوبٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اِضْرِبْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَضْرِبْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Zaman, makan",
+     "arti": "",
+     "bentuk": "مَضْرِبٌ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "ضَرَبَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k19",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif فَتَحَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَفْتَحُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "فَتْحًا",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "فَاتِحٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَفْتُوحٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اِفْتَحْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَفْتَحْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Zaman, makan",
+     "arti": "",
+     "bentuk": "مَفْتَحٌ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "فَتَحَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k20",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif فَتَحَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "فَتَحَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَفْتَحُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "فَتْحًا",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "فَاتِحٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَفْتُوحٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اِفْتَحْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَفْتَحْ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "مَفْتَحٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k21",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif عَلِمَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "عَلِمَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَعْلَمُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "عِلْمًا",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "عَالِمٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَعْلُومٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اِعْلَمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَعْلَمْ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "مَعْلَمٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k22",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Lengkapi tasrif عَلِمَ: istilahi",
+   "baris": [
+    {
+     "dhamir": "Madhi",
+     "arti": "",
+     "bentuk": "عَلِمَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Mudhari'",
+     "arti": "",
+     "bentuk": "يَعْلَمُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Mashdar",
+     "arti": "",
+     "bentuk": "عِلْمًا",
+     "kosong": false
+    },
+    {
+     "dhamir": "Isim fa'il",
+     "arti": "",
+     "bentuk": "عَالِمٌ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Isim maf'ul",
+     "arti": "",
+     "bentuk": "مَعْلُومٌ",
+     "kosong": false
+    },
+    {
+     "dhamir": "Amr",
+     "arti": "",
+     "bentuk": "اِعْلَمْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "Nahi",
+     "arti": "",
+     "bentuk": "لَا تَعْلَمْ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "مَعْلَمٌ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k23",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "enam-bab"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk pola bab mana?",
+   "pasangan": [
+    {
+     "kiri": "جَلَسَ يَجْلِسُ",
+     "kanan": "فَعَلَ يَفْعِلُ",
+     "alasan": "Ain madhi fathah, ain mudhari' kasrah."
+    },
+    {
+     "kiri": "كَتَبَ يَكْتُبُ",
+     "kanan": "فَعَلَ يَفْعُلُ",
+     "alasan": "Ain madhi fathah, ain mudhari' dhammah."
+    },
+    {
+     "kiri": "كَرُمَ يَكْرُمُ",
+     "kanan": "فَعُلَ يَفْعُلُ",
+     "alasan": "Keduanya dhammah, bermakna sifat."
+    },
+    {
+     "kiri": "فَهِمَ يَفْهَمُ",
+     "kanan": "فَعِلَ يَفْعَلُ",
+     "alasan": "Ain madhi kasrah, ain mudhari' fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k24",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "نَاصِرٌ",
+     "kanan": "penolong",
+     "alasan": "Dibaca naashirun."
+    },
+    {
+     "kiri": "مَنْصُورٌ",
+     "kanan": "yang ditolong",
+     "alasan": "Dibaca manshuurun."
+    },
+    {
+     "kiri": "عَالِمٌ",
+     "kanan": "orang berilmu",
+     "alasan": "Dibaca 'aalimun."
+    },
+    {
+     "kiri": "فَقِيرٌ",
+     "kanan": "orang fakir",
+     "alasan": "Dibaca faqiirun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k25",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "مَفْتُوحٌ",
+     "kanan": "terbuka",
+     "alasan": "Dibaca maftuuhun."
+    },
+    {
+     "kiri": "وَاجِبٌ",
+     "kanan": "wajib",
+     "alasan": "Dibaca waajibun."
+    },
+    {
+     "kiri": "ضَرَبَ",
+     "kanan": "telah memukul",
+     "alasan": "Dibaca dharaba."
+    },
+    {
+     "kiri": "حَسُنَ",
+     "kanan": "bagus",
+     "alasan": "Dibaca hasuna."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k26",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "istilahi"
+   ],
+   "tanya": "Susun kalimat: \"Pintu itu terbuka.\"",
+   "potongan": [
+    "الْبَابُ",
+    "مَفْتُوحٌ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "مَفْتُوحٌ isim maf'ul yang menjadi khabar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k27",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "نَاصِرٌ",
+   "pilihan": [
+    {
+     "teks": "penolong",
+     "alasan": "نَاصِرٌ berarti penolong."
+    },
+    {
+     "teks": "wajib",
+     "alasan": "Itu arti وَاجِبٌ."
+    },
+    {
+     "teks": "terbuka",
+     "alasan": "Itu arti مَفْتُوحٌ."
+    },
+    {
+     "teks": "orang fakir",
+     "alasan": "Itu arti فَقِيرٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k28",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَنْصُورٌ",
+   "pilihan": [
+    {
+     "teks": "yang ditolong",
+     "alasan": "مَنْصُورٌ berarti yang ditolong."
+    },
+    {
+     "teks": "orang berilmu",
+     "alasan": "Itu arti عَالِمٌ."
+    },
+    {
+     "teks": "terbuka",
+     "alasan": "Itu arti مَفْتُوحٌ."
+    },
+    {
+     "teks": "wajib",
+     "alasan": "Itu arti وَاجِبٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "عَالِمٌ",
+   "pilihan": [
+    {
+     "teks": "orang berilmu",
+     "alasan": "عَالِمٌ berarti orang berilmu."
+    },
+    {
+     "teks": "yang ditolong",
+     "alasan": "Itu arti مَنْصُورٌ."
+    },
+    {
+     "teks": "orang fakir",
+     "alasan": "Itu arti فَقِيرٌ."
+    },
+    {
+     "teks": "wajib",
+     "alasan": "Itu arti وَاجِبٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "فَقِيرٌ",
+   "pilihan": [
+    {
+     "teks": "orang fakir",
+     "alasan": "فَقِيرٌ berarti orang fakir."
+    },
+    {
+     "teks": "bagus",
+     "alasan": "Itu arti حَسُنَ."
+    },
+    {
+     "teks": "terbuka",
+     "alasan": "Itu arti مَفْتُوحٌ."
+    },
+    {
+     "teks": "orang berilmu",
+     "alasan": "Itu arti عَالِمٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k31",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَفْتُوحٌ",
+   "pilihan": [
+    {
+     "teks": "terbuka",
+     "alasan": "مَفْتُوحٌ berarti terbuka."
+    },
+    {
+     "teks": "yang ditolong",
+     "alasan": "Itu arti مَنْصُورٌ."
+    },
+    {
+     "teks": "wajib",
+     "alasan": "Itu arti وَاجِبٌ."
+    },
+    {
+     "teks": "penolong",
+     "alasan": "Itu arti نَاصِرٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L10-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-10"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "وَاجِبٌ",
+   "pilihan": [
+    {
+     "teks": "wajib",
+     "alasan": "وَاجِبٌ berarti wajib."
+    },
+    {
+     "teks": "bagus",
+     "alasan": "Itu arti حَسُنَ."
+    },
+    {
+     "teks": "orang fakir",
+     "alasan": "Itu arti فَقِيرٌ."
+    },
+    {
+     "teks": "terbuka",
+     "alasan": "Itu arti مَفْتُوحٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Wazan**: ف ع ل = tiga huruf dasar",
+    "فَعَلَ"
+   ],
+   [
+    "**Isim fa'il**: pelaku",
+    "فَاعِلٌ"
+   ],
+   [
+    "**Isim maf'ul**: yang dikenai",
+    "مَفْعُولٌ"
+   ],
+   [
+    "**Amr**: perintah",
+    "اُنْصُرْ"
+   ],
+   [
+    "**Nahi**: larangan",
+    "لَا تَنْصُرْ"
+   ],
+   [
+    "**Hafalkan**: madhi bersama mudhari'",
+    "نَصَرَ يَنْصُرُ"
+   ]
+  ]
+ }
+}

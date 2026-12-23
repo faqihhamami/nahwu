@@ -1,0 +1,1829 @@
+{
+ "id": 8,
+ "jenjang": "dasar",
+ "judul": "Jumlah fi'liyah: fi'il, fa'il, maf'ul bih",
+ "prasyarat": [
+  5,
+  6,
+  7
+ ],
+ "tujuan": [
+  "Menemukan fi'il, fa'il, dan maf'ul bih.",
+  "Memberi harakat akhir fa'il dan maf'ul bih."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab fa'il dan bab maf'ul bih"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab fa'il"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Fi'il dan fa'il",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[jumlah fi'liyah]] adalah kalimat yang diawali fi'il. Setelah fi'il ada [[fa'il]], yaitu pelakunya."
+    },
+    {
+     "t": "matan",
+     "ar": "جَلَسَ الطَّالِبُ",
+     "ket": "Siswa itu telah duduk. جَلَسَ fi'il, الطَّالِبُ fa'il."
+    },
+    {
+     "t": "p",
+     "isi": "Fa'il selalu **rafa'**. Tanda aslinya dhammah. Fa'il selalu jatuh **setelah** fi'ilnya."
+    },
+    {
+     "t": "p",
+     "isi": "Jika fa'ilnya isim yang disebut jelas, fi'ilnya tetap berbentuk mufrad: ذَهَبَ الطَّالِبَانِ, bukan ذَهَبَا الطَّالِبَانِ. Jika fa'ilnya muannats, fi'ilnya diberi tanda muannats: ذَهَبَتْ زَيْنَبُ."
+    }
+   ],
+   "catatanKhilaf": "Ulama Bashrah mewajibkan fa'il setelah fi'il. Karena itu زَيْدٌ pada زَيْدٌ قَامَ mereka sebut mubtada. Sebagian ulama Kufah membolehkan menyebutnya fa'il yang didahulukan."
+  },
+  {
+   "judul": "Maf'ul bih: sasaran perbuatan",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[maf'ul bih]] adalah yang dikenai perbuatan. Hukumnya **nashab**. Tanda aslinya **fathah**."
+    },
+    {
+     "t": "matan",
+     "ar": "كَتَبَ الطَّالِبُ الدَّرْسَ",
+     "ket": "Siswa itu telah menulis pelajaran. الدَّرْسَ maf'ul bih."
+    },
+    {
+     "t": "p",
+     "isi": "Fi'il yang memerlukan maf'ul bih disebut [[muta'addi]]. Fi'il yang cukup dengan fa'il, seperti جَلَسَ, disebut [[lazim]]."
+    },
+    {
+     "t": "catatan",
+     "isi": "Karena harakat akhir sudah menunjukkan kedudukan, urutannya boleh dibalik. نَصَرَ زَيْدًا عَمْرٌو tetap berarti \"Amr menolong Zaid\"."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Fa'il dan maf'ul berupa dhamir",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Fa'il tidak selalu ditulis sebagai kata terpisah."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Bentuk",
+      "Fa'il",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "menempel",
+       "تُ, وا, نَا",
+       "كَتَبْتُ"
+      ],
+      [
+       "tersimpan ([[mustatir]])",
+       "هُوَ, هِيَ",
+       "زَيْدٌ كَتَبَ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Maf'ul bih juga bisa menempel: نَصَرَهُ زَيْدٌ (Zaid menolongnya). Di sini هُ maf'ul bih dan زَيْدٌ fa'il."
+    },
+    {
+     "t": "catatan",
+     "isi": "Bandingkan نَصَرْنَا (kami menolong) dan نَصَرَنَا (dia menolong kami). Ra yang bersukun menandakan نَا sebagai fa'il."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "جَاءَ الْمُعَلِّمُ",
+   "arti": "Guru itu telah datang.",
+   "ket": "الْمُعَلِّمُ fa'il.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "جَلَسَتِ زَيْنَبُ",
+   "arti": "Zainab telah duduk.",
+   "ket": "زَيْنَبُ fa'il.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "يَلْعَبُ الْوَلَدُ",
+   "arti": "Anak itu sedang bermain.",
+   "ket": "الْوَلَدُ fa'il.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "قَرَأَ الطَّالِبُ الْكِتَابَ",
+   "arti": "Siswa itu telah membaca buku.",
+   "ket": "الطَّالِبُ fa'il, الْكِتَابَ maf'ul bih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "أَكَلَ الْوَلَدُ تُفَّاحَةً",
+   "arti": "Anak itu telah makan sebuah apel.",
+   "ket": "الْوَلَدُ fa'il, تُفَّاحَةً maf'ul bih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "يَفْتَحُ الرَّجُلُ الْبَابَ",
+   "arti": "Laki-laki itu membuka pintu.",
+   "ket": "الرَّجُلُ fa'il, الْبَابَ maf'ul bih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "شَرِبَتْ زَيْنَبُ الْمَاءَ",
+   "arti": "Zainab telah minum air.",
+   "ket": "زَيْنَبُ fa'il, الْمَاءَ maf'ul bih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "كَتَبْتُ الدَّرْسَ",
+   "arti": "Saya telah menulis pelajaran.",
+   "ket": "الدَّرْسَ maf'ul bih.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Menjamakkan fi'il di depan fa'il",
+   "salah": "ذَهَبُوا الطُّلَّابُ",
+   "benar": "ذَهَبَ الطُّلَّابُ",
+   "alasan": "Fi'il tetap mufrad jika fa'ilnya isim yang disebut jelas."
+  },
+  {
+   "judul": "Menentukan pelaku dari urutan",
+   "salah": "kata pertama setelah fi'il pasti fa'il",
+   "benar": "lihat harakat akhirnya",
+   "alasan": "Dalam نَصَرَ زَيْدًا عَمْرٌو, fa'ilnya kata kedua."
+  },
+  {
+   "judul": "Menyebut isim di depan fi'il sebagai fa'il",
+   "salah": "زَيْدٌ pada زَيْدٌ كَتَبَ disebut fa'il",
+   "benar": "زَيْدٌ mubtada, fa'ilnya هُوَ yang tersimpan",
+   "alasan": "Fa'il jatuh setelah fi'ilnya."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L08-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Apa hukum i'rab fa'il?",
+   "pilihan": [
+    {
+     "teks": "Rafa'",
+     "alasan": "Tanda aslinya dhammah."
+    },
+    {
+     "teks": "Nashab",
+     "alasan": "Nashab untuk maf'ul bih."
+    },
+    {
+     "teks": "Jar",
+     "alasan": "Jar karena huruf jar atau idhafah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Mana yang benar untuk \"Zaid telah membaca buku itu\"?",
+   "pilihan": [
+    {
+     "teks": "قَرَأَ زَيْدٌ الْكِتَابَ",
+     "alasan": "Fa'il dhammah, maf'ul fathah."
+    },
+    {
+     "teks": "قَرَأَ زَيْدًا الْكِتَابُ",
+     "alasan": "Artinya terbalik: buku membaca Zaid."
+    },
+    {
+     "teks": "قَرَأَ زَيْدٌ الْكِتَابُ",
+     "alasan": "Maf'ul bih harus nashab."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-fail"
+   ],
+   "tanya": "Dalam نَصَرَهُ الْمُعَلِّمُ, apa kedudukan الْمُعَلِّمُ?",
+   "pilihan": [
+    {
+     "teks": "Fa'il",
+     "alasan": "Ia pelaku dan berdhammah."
+    },
+    {
+     "teks": "Maf'ul bih",
+     "alasan": "Maf'ulnya adalah هُ."
+    },
+    {
+     "teks": "Khabar",
+     "alasan": "Kalimat ini jumlah fi'liyah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Apa kedudukan الْمُعَلِّمُ dalam kalimat ini?",
+   "ar": "جَاءَ الْمُعَلِّمُ",
+   "arti": "Guru itu telah datang.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l05",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "جَاءَ الْمُعَلِّمُ",
+   "arti": "Guru itu telah datang.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar",
+       "fa'il",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sasaran perbuatan",
+       "Menerangkan mubtada",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l06",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "أَكَلَ الْوَلَدُ تُفَّاحَةً",
+   "arti": "Anak itu telah makan sebuah apel.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "khabar",
+       "fa'il",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar",
+       "maf'ul bih",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Sasaran perbuatan"
+      }
+     ],
+     "penjelasan": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l07",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "dhamir-fail"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "نَصَرَهُ الْمُعَلِّمُ",
+   "arti": "Guru itu telah menolongnya.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "maf'ul bih",
+       "khabar",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sasaran perbuatan",
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l08",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Guru itu telah datang.\"",
+   "potongan": [
+    "جَاءَ",
+    "الْمُعَلِّمُ"
+   ],
+   "pengecoh": [
+    "الْمُعَلِّمَ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْمُعَلِّمُ fa'il. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l09",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Beri harakat: \"Guru itu telah datang.\"",
+   "jawabanSah": [
+    "جَاءَ الْمُعَلِّمُ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "جَاءَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "الْمُعَلِّمُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-08"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "شَرِبَ",
+   "pilihan": [
+    {
+     "teks": "telah minum",
+     "alasan": "شَرِبَ berarti telah minum."
+    },
+    {
+     "teks": "sedang bermain",
+     "alasan": "Itu arti يَلْعَبُ."
+    },
+    {
+     "teks": "telah hadir",
+     "alasan": "Itu arti حَضَرَ."
+    },
+    {
+     "teks": "telah tidur",
+     "alasan": "Itu arti نَامَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-08"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "نَامَ",
+   "pilihan": [
+    {
+     "teks": "telah tidur",
+     "alasan": "نَامَ berarti telah tidur."
+    },
+    {
+     "teks": "telah datang",
+     "alasan": "Itu arti جَاءَ."
+    },
+    {
+     "teks": "air",
+     "alasan": "Itu arti مَاءٌ."
+    },
+    {
+     "teks": "telah hadir",
+     "alasan": "Itu arti حَضَرَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Mana yang benar untuk \"Para siswa telah hadir\"?",
+   "pilihan": [
+    {
+     "teks": "حَضَرَ الطُّلَّابُ",
+     "alasan": "Fi'il tetap mufrad jika fa'ilnya disebut jelas."
+    },
+    {
+     "teks": "حَضَرُوا الطُّلَّابُ",
+     "alasan": "Fi'il tidak dijamakkan jika fa'ilnya sudah disebut."
+    },
+    {
+     "teks": "حَضَرَ الطُّلَّابَ",
+     "alasan": "Fa'il harus rafa'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Mana yang benar untuk \"Siswi itu telah duduk\"?",
+   "pilihan": [
+    {
+     "teks": "جَلَسَتِ الطَّالِبَةُ",
+     "alasan": "Ta sukun menjadi kasrah karena bertemu alif lam."
+    },
+    {
+     "teks": "جَلَسَ الطَّالِبَةَ",
+     "alasan": "Fa'il harus rafa'."
+    },
+    {
+     "teks": "جَلَسُوا الطَّالِبَةُ",
+     "alasan": "Fi'ilnya harus mufrad."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Dalam نَصَرَ زَيْدًا عَمْرٌو, siapa yang menolong?",
+   "pilihan": [
+    {
+     "teks": "عَمْرٌو",
+     "alasan": "Ia berdhammah, jadi fa'il."
+    },
+    {
+     "teks": "زَيْدًا",
+     "alasan": "Ia berfathah, jadi yang ditolong."
+    },
+    {
+     "teks": "Tidak bisa diketahui",
+     "alasan": "Harakat akhir sudah menunjukkannya."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Fi'il mana yang lazim (tidak perlu maf'ul bih)?",
+   "pilihan": [
+    {
+     "teks": "نَامَ",
+     "alasan": "Tidur cukup dengan pelakunya."
+    },
+    {
+     "teks": "أَكَلَ",
+     "alasan": "Makan memerlukan yang dimakan."
+    },
+    {
+     "teks": "كَتَبَ",
+     "alasan": "Menulis memerlukan yang ditulis."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-fail"
+   ],
+   "tanya": "Apa kedudukan نَا pada نَصَرَنَا زَيْدٌ?",
+   "pilihan": [
+    {
+     "teks": "Maf'ul bih",
+     "alasan": "Ra berfathah, dan fa'ilnya زَيْدٌ."
+    },
+    {
+     "teks": "Fa'il",
+     "alasan": "Jika fa'il, tulisannya نَصَرْنَا."
+    },
+    {
+     "teks": "Mubtada",
+     "alasan": "Kalimat ini diawali fi'il."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-fail"
+   ],
+   "tanya": "Di mana fa'il pada زَيْدٌ نَامَ?",
+   "pilihan": [
+    {
+     "teks": "Dhamir هُوَ yang tersimpan pada نَامَ",
+     "alasan": "زَيْدٌ di depan menjadi mubtada."
+    },
+    {
+     "teks": "زَيْدٌ",
+     "alasan": "Fa'il tidak mendahului fi'ilnya, jadi زَيْدٌ mubtada."
+    },
+    {
+     "teks": "Tidak ada fa'il",
+     "alasan": "Setiap fi'il ma'lum punya fa'il."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Apa kedudukan زَيْنَبُ dalam kalimat ini?",
+   "ar": "جَلَسَتِ زَيْنَبُ",
+   "arti": "Zainab telah duduk.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Apa kedudukan الْوَلَدُ dalam kalimat ini?",
+   "ar": "يَلْعَبُ الْوَلَدُ",
+   "arti": "Anak itu sedang bermain.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Apa kedudukan الطَّالِبُ dalam kalimat ini?",
+   "ar": "قَرَأَ الطَّالِبُ الْكِتَابَ",
+   "arti": "Siswa itu telah membaca buku.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Apa kedudukan الْكِتَابَ dalam kalimat ini?",
+   "ar": "قَرَأَ الطَّالِبُ الْكِتَابَ",
+   "arti": "Siswa itu telah membaca buku.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Apa kedudukan الْوَلَدُ dalam kalimat ini?",
+   "ar": "أَكَلَ الْوَلَدُ تُفَّاحَةً",
+   "arti": "Anak itu telah makan sebuah apel.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Apa kedudukan تُفَّاحَةً dalam kalimat ini?",
+   "ar": "أَكَلَ الْوَلَدُ تُفَّاحَةً",
+   "arti": "Anak itu telah makan sebuah apel.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Apa kedudukan الرَّجُلُ dalam kalimat ini?",
+   "ar": "يَفْتَحُ الرَّجُلُ الْبَابَ",
+   "arti": "Laki-laki itu membuka pintu.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Apa kedudukan الْبَابَ dalam kalimat ini?",
+   "ar": "يَفْتَحُ الرَّجُلُ الْبَابَ",
+   "arti": "Laki-laki itu membuka pintu.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Apa kedudukan زَيْنَبُ dalam kalimat ini?",
+   "ar": "شَرِبَتْ زَيْنَبُ الْمَاءَ",
+   "arti": "Zainab telah minum air.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Apa kedudukan الْمَاءَ dalam kalimat ini?",
+   "ar": "شَرِبَتْ زَيْنَبُ الْمَاءَ",
+   "arti": "Zainab telah minum air.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-fail"
+   ],
+   "tanya": "Apa kedudukan الدَّرْسَ dalam kalimat ini?",
+   "ar": "كَتَبْتُ الدَّرْسَ",
+   "arti": "Saya telah menulis pelajaran.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k18",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "dhamir-fail"
+   ],
+   "tanya": "Apa kedudukan الْمُعَلِّمُ dalam kalimat ini?",
+   "ar": "نَصَرَهُ الْمُعَلِّمُ",
+   "arti": "Guru itu telah menolongnya.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k19",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "جَلَسَتِ زَيْنَبُ",
+   "arti": "Zainab telah duduk.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "fa'il",
+       "maf'ul bih",
+       "mubtada",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "kasrah",
+       "fathah"
+      ],
+      "alasan": [
+       "Sasaran perbuatan",
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k20",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "يَلْعَبُ الْوَلَدُ",
+   "arti": "Anak itu sedang bermain.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "maf'ul bih",
+       "fa'il",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k21",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "قَرَأَ الطَّالِبُ الْكِتَابَ",
+   "arti": "Siswa itu telah membaca buku.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "khabar",
+       "mubtada",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "maf'ul bih",
+       "mubtada",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Sasaran perbuatan",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Sasaran perbuatan"
+      }
+     ],
+     "penjelasan": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k22",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "يَفْتَحُ الرَّجُلُ الْبَابَ",
+   "arti": "Laki-laki itu membuka pintu.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "fa'il",
+       "mubtada",
+       "maf'ul bih",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "maf'ul bih",
+       "fa'il",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sasaran perbuatan",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Sasaran perbuatan"
+      }
+     ],
+     "penjelasan": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k23",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "شَرِبَتْ زَيْنَبُ الْمَاءَ",
+   "arti": "Zainab telah minum air.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "maf'ul bih",
+       "fa'il",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sasaran perbuatan",
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada",
+       "fa'il",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Pelaku setelah fi'il ma'lum",
+       "Sasaran perbuatan",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Sasaran perbuatan"
+      }
+     ],
+     "penjelasan": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k24",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "dhamir-fail"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "كَتَبْتُ الدَّرْسَ",
+   "arti": "Saya telah menulis pelajaran.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "fa'il",
+       "khabar",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Sasaran perbuatan"
+      }
+     ],
+     "penjelasan": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k25",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-08"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "جَاءَ",
+     "kanan": "telah datang",
+     "alasan": "Dibaca jaa'a."
+    },
+    {
+     "kiri": "أَكَلَ",
+     "kanan": "telah makan",
+     "alasan": "Dibaca akala."
+    },
+    {
+     "kiri": "شَرِبَ",
+     "kanan": "telah minum",
+     "alasan": "Dibaca syariba."
+    },
+    {
+     "kiri": "نَامَ",
+     "kanan": "telah tidur",
+     "alasan": "Dibaca naama."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k26",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-08"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "تُفَّاحَةٌ",
+     "kanan": "apel",
+     "alasan": "Dibaca tuffaahatun."
+    },
+    {
+     "kiri": "مَاءٌ",
+     "kanan": "air",
+     "alasan": "Dibaca maa'un."
+    },
+    {
+     "kiri": "يَلْعَبُ",
+     "kanan": "sedang bermain",
+     "alasan": "Dibaca yal'abu."
+    },
+    {
+     "kiri": "حَضَرَ",
+     "kanan": "telah hadir",
+     "alasan": "Dibaca hadhara."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k27",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Siswa itu telah membaca buku.\"",
+   "potongan": [
+    "قَرَأَ",
+    "الطَّالِبُ",
+    "الْكِتَابَ"
+   ],
+   "pengecoh": [
+    "الْكِتَابُ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الطَّالِبُ fa'il, الْكِتَابَ maf'ul bih. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k28",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Anak itu telah makan sebuah apel.\"",
+   "potongan": [
+    "أَكَلَ",
+    "الْوَلَدُ",
+    "تُفَّاحَةً"
+   ],
+   "pengecoh": [
+    "الْوَلَدَ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْوَلَدُ fa'il, تُفَّاحَةً maf'ul bih. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k29",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Zainab telah minum air.\"",
+   "potongan": [
+    "شَرِبَتْ",
+    "زَيْنَبُ",
+    "الْمَاءَ"
+   ],
+   "pengecoh": [
+    "الْمَاءُ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "زَيْنَبُ fa'il, الْمَاءَ maf'ul bih. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k30",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "fail"
+   ],
+   "tanya": "Beri harakat: \"Anak itu sedang bermain.\"",
+   "jawabanSah": [
+    "يَلْعَبُ الْوَلَدُ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "يَلْعَبُ",
+     "isi": "Fi'il mudhari', marfu' dengan dhammah."
+    },
+    {
+     "kata": "الْوَلَدُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k31",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Beri harakat: \"Siswa itu telah membaca buku.\"",
+   "jawabanSah": [
+    "قَرَأَ الطَّالِبُ الْكِتَابَ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "قَرَأَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "الطَّالِبُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "الْكِتَابَ",
+     "isi": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k32",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "maful-bih"
+   ],
+   "tanya": "Beri harakat: \"Laki-laki itu membuka pintu.\"",
+   "jawabanSah": [
+    "يَفْتَحُ الرَّجُلُ الْبَابَ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "يَفْتَحُ",
+     "isi": "Fi'il mudhari', marfu' dengan dhammah."
+    },
+    {
+     "kata": "الرَّجُلُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "الْبَابَ",
+     "isi": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k33",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "dhamir-fail"
+   ],
+   "tanya": "Beri harakat: \"Guru itu telah menolongnya.\"",
+   "jawabanSah": [
+    "نَصَرَهُ الْمُعَلِّمُ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "نَصَرَهُ",
+     "isi": "Fi'il madhi, mabni atas fathah. Dhamir yang menempel adalah maf'ul bih."
+    },
+    {
+     "kata": "الْمُعَلِّمُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k34",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-08"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "جَاءَ",
+   "pilihan": [
+    {
+     "teks": "telah datang",
+     "alasan": "جَاءَ berarti telah datang."
+    },
+    {
+     "teks": "telah hadir",
+     "alasan": "Itu arti حَضَرَ."
+    },
+    {
+     "teks": "sedang bermain",
+     "alasan": "Itu arti يَلْعَبُ."
+    },
+    {
+     "teks": "apel",
+     "alasan": "Itu arti تُفَّاحَةٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L08-k35",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-08"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "أَكَلَ",
+   "pilihan": [
+    {
+     "teks": "telah makan",
+     "alasan": "أَكَلَ berarti telah makan."
+    },
+    {
+     "teks": "telah tidur",
+     "alasan": "Itu arti نَامَ."
+    },
+    {
+     "teks": "telah minum",
+     "alasan": "Itu arti شَرِبَ."
+    },
+    {
+     "teks": "telah datang",
+     "alasan": "Itu arti جَاءَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Fi'il**: di awal, tetap mufrad",
+    "كَتَبَ"
+   ],
+   [
+    "**Fa'il**: pelaku, rafa'",
+    "الطَّالِبُ"
+   ],
+   [
+    "**Maf'ul bih**: sasaran, nashab",
+    "الدَّرْسَ"
+   ],
+   [
+    "**Fa'il muannats**: fi'il diberi ta",
+    "جَلَسَتْ"
+   ],
+   [
+    "**Fa'il dhamir**: menempel atau tersimpan",
+    "كَتَبْتُ"
+   ]
+  ]
+ }
+}

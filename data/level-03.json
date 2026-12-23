@@ -1,0 +1,1353 @@
+{
+ "id": 3,
+ "jenjang": "dasar",
+ "judul": "Mudzakkar, muannats, mufrad, mutsanna, jamak",
+ "prasyarat": [
+  2
+ ],
+ "tujuan": [
+  "Membedakan mudzakkar dan muannats.",
+  "Membentuk mutsanna dan tiga macam jamak dari mufrad."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab tanda-tanda i'rab (macam-macam jamak)"
+  },
+  {
+   "kitab": "Jami' ad-Durus al-'Arabiyyah",
+   "bab": "pembahasan mudzakkar, muannats, mutsanna, dan jamak"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Mudzakkar dan muannats",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Setiap isim Arab punya jenis: [[mudzakkar]] (laki-laki) atau [[muannats]] (perempuan). Benda mati pun begitu."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Tanda muannats",
+      "Contoh",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "ta marbuthah ة",
+       "مَدْرَسَةٌ",
+       "sekolah"
+      ],
+      [
+       "alif maqshurah ى",
+       "كُبْرَى",
+       "yang terbesar"
+      ],
+      [
+       "alif mamdudah اء",
+       "صَحْرَاءُ",
+       "padang pasir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Ada juga muannats tanpa tanda, misalnya شَمْسٌ (matahari) dan يَدٌ (tangan). Yang seperti ini perlu dihafal."
+    },
+    {
+     "t": "catatan",
+     "isi": "Sebaliknya, حَمْزَةُ adalah nama laki-laki. Tulisannya memakai ة, tetapi maknanya mudzakkar."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Mufrad dan mutsanna",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[mufrad]] berarti satu. [[mutsanna]] berarti dua. Bahasa Arab punya bentuk khusus untuk dua."
+    },
+    {
+     "t": "p",
+     "isi": "Caranya: tambahkan **انِ** atau **يْنِ** di akhir mufrad."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Mufrad",
+      "Mutsanna (rafa')",
+      "Mutsanna (nashab, jar)"
+     ],
+     "baris": [
+      [
+       "كِتَابٌ",
+       "كِتَابَانِ",
+       "كِتَابَيْنِ"
+      ],
+      [
+       "مَدْرَسَةٌ",
+       "مَدْرَسَتَانِ",
+       "مَدْرَسَتَيْنِ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Ta marbuthah berubah menjadi ta biasa saat ditambah akhiran. Kapan memakai انِ atau يْنِ dibahas di level 11."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Tiga macam jamak",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Jamak berarti **tiga atau lebih**. Ada tiga macam."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Macam",
+      "Cara",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "[[jamak mudzakkar salim]]",
+       "+ ونَ atau ينَ",
+       "مُسْلِمُونَ"
+      ],
+      [
+       "[[jamak muannats salim]]",
+       "+ اتٌ",
+       "مُسْلِمَاتٌ"
+      ],
+      [
+       "[[jamak taksir]]",
+       "bentuk mufradnya berubah",
+       "كُتُبٌ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "\"Salim\" berarti utuh: bentuk mufradnya tidak rusak. \"Taksir\" berarti pecah: susunan mufradnya berubah, sehingga perlu dihafal."
+    },
+    {
+     "t": "catatan",
+     "isi": "Jamak mudzakkar salim hanya untuk nama dan sifat laki-laki berakal. Jamak benda mati umumnya diperlakukan seperti satu perempuan: الْكُتُبُ جَدِيدَةٌ (buku-buku itu baru)."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "هَذَا قَلَمٌ",
+   "arti": "Ini pena.",
+   "ket": "mufrad mudzakkar",
+   "status": "diperiksa-penyusun",
+   "baca": "haadzaa qalamun"
+  },
+  {
+   "ar": "هَذِهِ مَدْرَسَةٌ",
+   "arti": "Ini sekolah.",
+   "ket": "mufrad muannats",
+   "status": "diperiksa-penyusun",
+   "baca": "haadzihi madrasatun"
+  },
+  {
+   "ar": "الطَّالِبَانِ مُجْتَهِدَانِ",
+   "arti": "Dua siswa itu rajin.",
+   "ket": "mutsanna",
+   "status": "diperiksa-penyusun",
+   "baca": "ath-thaalibaani mujtahidaani"
+  },
+  {
+   "ar": "الْمُسْلِمُونَ صَادِقُونَ",
+   "arti": "Orang-orang muslim itu jujur.",
+   "ket": "jamak mudzakkar salim",
+   "status": "diperiksa-penyusun",
+   "baca": "al-muslimuuna shaadiquuna"
+  },
+  {
+   "ar": "الْمُعَلِّمَاتُ حَاضِرَاتٌ",
+   "arti": "Para guru perempuan itu hadir.",
+   "ket": "jamak muannats salim",
+   "status": "diperiksa-penyusun",
+   "baca": "al-mu'allimaatu haadhiraatun"
+  },
+  {
+   "ar": "الْبُيُوتُ كَبِيرَةٌ",
+   "arti": "Rumah-rumah itu besar.",
+   "ket": "jamak taksir benda mati, sifatnya muannats mufrad",
+   "status": "diperiksa-penyusun",
+   "baca": "al-buyuutu kabiiratun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Menganggap semua kata berakhir ات sebagai jamak muannats salim",
+   "salah": "أَوْقَاتٌ (waktu-waktu) disebut jamak muannats salim",
+   "benar": "أَوْقَاتٌ adalah jamak taksir",
+   "alasan": "Mufradnya وَقْتٌ. Huruf ت di situ asli, bukan tambahan."
+  },
+  {
+   "judul": "Tertukar antara mutsanna dan jamak",
+   "salah": "مُسْلِمَيْنِ dibaca sebagai jamak",
+   "benar": "مُسْلِمَيْنِ (dua), مُسْلِمِينَ (banyak)",
+   "alasan": "Mutsanna: fathah sebelum ya, kasrah pada nun. Jamak: kebalikannya."
+  },
+  {
+   "judul": "Memakai jamak mudzakkar salim untuk benda",
+   "salah": "كِتَابُونَ",
+   "benar": "كُتُبٌ",
+   "alasan": "Akhiran ونَ hanya untuk laki-laki berakal."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L03-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kelamin"
+   ],
+   "tanya": "Mengapa شَمْسٌ diperlakukan sebagai muannats?",
+   "pilihan": [
+    {
+     "teks": "Karena orang Arab memakainya sebagai muannats, walau tanpa tanda",
+     "alasan": "Ini disebut muannats sama'i, diketahui dari pemakaian."
+    },
+    {
+     "teks": "Karena berakhir ta marbuthah",
+     "alasan": "Tidak ada ة pada kata ini."
+    },
+    {
+     "teks": "Karena menunjuk manusia perempuan",
+     "alasan": "Matahari bukan manusia."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Dalam bahasa Arab, jamak dimulai dari jumlah berapa?",
+   "pilihan": [
+    {
+     "teks": "Tiga",
+     "alasan": "Dua punya bentuk sendiri, yaitu mutsanna."
+    },
+    {
+     "teks": "Dua",
+     "alasan": "Dua adalah mutsanna."
+    },
+    {
+     "teks": "Sepuluh",
+     "alasan": "Tiga sampai sembilan pun sudah jamak."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kelamin"
+   ],
+   "tanya": "Mudzakkar atau muannats?",
+   "ar": "سَيَّارَةٌ",
+   "arti": "mobil",
+   "pilihan": [
+    {
+     "teks": "muannats",
+     "alasan": "Berakhir ta marbuthah."
+    },
+    {
+     "teks": "mudzakkar",
+     "alasan": "Belum tepat. Berakhir ta marbuthah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Termasuk bentuk apa?",
+   "ar": "بُيُوتٌ",
+   "arti": "rumah-rumah",
+   "pilihan": [
+    {
+     "teks": "jamak taksir",
+     "alasan": "Mufradnya بَيْتٌ. Huruf ت di sini asli, bukan tambahan."
+    },
+    {
+     "teks": "jamak mudzakkar salim",
+     "alasan": "Belum tepat. Mufradnya بَيْتٌ. Huruf ت di sini asli, bukan tambahan."
+    },
+    {
+     "teks": "jamak muannats salim",
+     "alasan": "Belum tepat. Mufradnya بَيْتٌ. Huruf ت di sini asli, bukan tambahan."
+    },
+    {
+     "teks": "mufrad",
+     "alasan": "Belum tepat. Mufradnya بَيْتٌ. Huruf ت di sini asli, bukan tambahan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk bentuk apa?",
+   "pasangan": [
+    {
+     "kiri": "سَيَّارَاتٌ",
+     "kanan": "jamak muannats salim",
+     "alasan": "Berakhir اتٌ dari سَيَّارَةٌ."
+    },
+    {
+     "kiri": "بُيُوتٌ",
+     "kanan": "jamak taksir",
+     "alasan": "Mufradnya بَيْتٌ. Huruf ت di sini asli, bukan tambahan."
+    },
+    {
+     "kiri": "بَيْتَانِ",
+     "kanan": "mutsanna",
+     "alasan": "Berakhir انِ dan bermakna dua."
+    },
+    {
+     "kiri": "مُؤْمِنُونَ",
+     "kanan": "jamak mudzakkar salim",
+     "alasan": "Berakhir ونَ dan bermakna laki-laki berakal."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l06",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Susun kalimat: \"Dua siswa itu rajin.\"",
+   "potongan": [
+    "الطَّالِبَانِ",
+    "مُجْتَهِدَانِ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Keduanya mutsanna, jadi sama-sama berakhir انِ.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l07",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Beri harakat agar dibaca \"aqlaamun\" (pena-pena)",
+   "jawabanSah": [
+    "أَقْلَامٌ"
+   ],
+   "penjelasan": "أَقْلَامٌ berarti pena-pena.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l08",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "طَالِبٌ",
+   "pilihan": [
+    {
+     "teks": "siswa",
+     "alasan": "طَالِبٌ berarti siswa."
+    },
+    {
+     "teks": "mobil",
+     "alasan": "Itu arti سَيَّارَةٌ."
+    },
+    {
+     "teks": "para laki-laki",
+     "alasan": "Itu arti رِجَالٌ."
+    },
+    {
+     "teks": "jujur",
+     "alasan": "Itu arti صَادِقٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "طَالِبَةٌ",
+   "pilihan": [
+    {
+     "teks": "siswi",
+     "alasan": "طَالِبَةٌ berarti siswi."
+    },
+    {
+     "teks": "jujur",
+     "alasan": "Itu arti صَادِقٌ."
+    },
+    {
+     "teks": "siswa",
+     "alasan": "Itu arti طَالِبٌ."
+    },
+    {
+     "teks": "rajin",
+     "alasan": "Itu arti مُجْتَهِدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "كُتُبٌ",
+   "pilihan": [
+    {
+     "teks": "buku-buku",
+     "alasan": "كُتُبٌ berarti buku-buku."
+    },
+    {
+     "teks": "siswi",
+     "alasan": "Itu arti طَالِبَةٌ."
+    },
+    {
+     "teks": "jujur",
+     "alasan": "Itu arti صَادِقٌ."
+    },
+    {
+     "teks": "rajin",
+     "alasan": "Itu arti مُجْتَهِدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "أَقْلَامٌ",
+   "pilihan": [
+    {
+     "teks": "pena-pena",
+     "alasan": "أَقْلَامٌ berarti pena-pena."
+    },
+    {
+     "teks": "siswi",
+     "alasan": "Itu arti طَالِبَةٌ."
+    },
+    {
+     "teks": "hadir",
+     "alasan": "Itu arti حَاضِرٌ."
+    },
+    {
+     "teks": "para laki-laki",
+     "alasan": "Itu arti رِجَالٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kelamin"
+   ],
+   "tanya": "Manakah bentuk muannats dari مُسْلِمٌ?",
+   "pilihan": [
+    {
+     "teks": "مُسْلِمَةٌ",
+     "alasan": "Cukup ditambah ة dan huruf sebelumnya difathah."
+    },
+    {
+     "teks": "مُسْلِمُونَ",
+     "alasan": "Ini jamak mudzakkar."
+    },
+    {
+     "teks": "مُسْلِمَانِ",
+     "alasan": "Ini bentuk dua orang."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mutsanna"
+   ],
+   "tanya": "Apa bentuk mutsanna dari طَالِبَةٌ (siswi)?",
+   "pilihan": [
+    {
+     "teks": "طَالِبَتَانِ",
+     "alasan": "ة berubah menjadi ت, lalu ditambah انِ."
+    },
+    {
+     "teks": "طَالِبَانِ",
+     "alasan": "Ini mutsanna dari طَالِبٌ (siswa)."
+    },
+    {
+     "teks": "طَالِبَاتٌ",
+     "alasan": "Ini jamak, bukan dua."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mutsanna"
+   ],
+   "tanya": "رَجُلَانِ berarti apa?",
+   "pilihan": [
+    {
+     "teks": "Dua laki-laki",
+     "alasan": "Akhiran انِ menunjukkan dua."
+    },
+    {
+     "teks": "Para laki-laki",
+     "alasan": "Jamaknya رِجَالٌ."
+    },
+    {
+     "teks": "Seorang laki-laki",
+     "alasan": "Mufradnya رَجُلٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Apa jamak dari مُعَلِّمَةٌ (guru perempuan)?",
+   "pilihan": [
+    {
+     "teks": "مُعَلِّمَاتٌ",
+     "alasan": "ة dibuang, lalu ditambah اتٌ."
+    },
+    {
+     "teks": "مُعَلِّمُونَ",
+     "alasan": "Ini jamak guru laki-laki."
+    },
+    {
+     "teks": "مُعَلِّمَتَانِ",
+     "alasan": "Ini dua guru perempuan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Mengapa كُتُبٌ disebut jamak taksir?",
+   "pilihan": [
+    {
+     "teks": "Karena susunan mufrad كِتَابٌ berubah",
+     "alasan": "Alifnya hilang dan harakatnya berganti."
+    },
+    {
+     "teks": "Karena berakhir ونَ",
+     "alasan": "Tidak ada tambahan ونَ."
+    },
+    {
+     "teks": "Karena bermakna dua",
+     "alasan": "Mutsannanya كِتَابَانِ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kelamin"
+   ],
+   "tanya": "Mudzakkar atau muannats?",
+   "ar": "قَلَمٌ",
+   "arti": "pena",
+   "pilihan": [
+    {
+     "teks": "mudzakkar",
+     "alasan": "Tidak ada tanda muannats."
+    },
+    {
+     "teks": "muannats",
+     "alasan": "Belum tepat. Tidak ada tanda muannats."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kelamin"
+   ],
+   "tanya": "Mudzakkar atau muannats?",
+   "ar": "صَحْرَاءُ",
+   "arti": "padang pasir",
+   "pilihan": [
+    {
+     "teks": "muannats",
+     "alasan": "Berakhir alif mamdudah."
+    },
+    {
+     "teks": "mudzakkar",
+     "alasan": "Belum tepat. Berakhir alif mamdudah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kelamin"
+   ],
+   "tanya": "Mudzakkar atau muannats?",
+   "ar": "بَابٌ",
+   "arti": "pintu",
+   "pilihan": [
+    {
+     "teks": "mudzakkar",
+     "alasan": "Tidak ada tanda muannats."
+    },
+    {
+     "teks": "muannats",
+     "alasan": "Belum tepat. Tidak ada tanda muannats."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kelamin"
+   ],
+   "tanya": "Mudzakkar atau muannats?",
+   "ar": "يَدٌ",
+   "arti": "tangan",
+   "pilihan": [
+    {
+     "teks": "muannats",
+     "alasan": "Anggota badan yang berpasangan umumnya muannats."
+    },
+    {
+     "teks": "mudzakkar",
+     "alasan": "Belum tepat. Anggota badan yang berpasangan umumnya muannats."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kelamin"
+   ],
+   "tanya": "Mudzakkar atau muannats?",
+   "ar": "حَمْزَةُ",
+   "arti": "Hamzah",
+   "pilihan": [
+    {
+     "teks": "mudzakkar",
+     "alasan": "Nama laki-laki, walaupun memakai ة."
+    },
+    {
+     "teks": "muannats",
+     "alasan": "Belum tepat. Nama laki-laki, walaupun memakai ة."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Termasuk bentuk apa?",
+   "ar": "مُؤْمِنُونَ",
+   "arti": "orang-orang beriman",
+   "pilihan": [
+    {
+     "teks": "jamak mudzakkar salim",
+     "alasan": "Berakhir ونَ dan bermakna laki-laki berakal."
+    },
+    {
+     "teks": "mufrad",
+     "alasan": "Belum tepat. Berakhir ونَ dan bermakna laki-laki berakal."
+    },
+    {
+     "teks": "jamak muannats salim",
+     "alasan": "Belum tepat. Berakhir ونَ dan bermakna laki-laki berakal."
+    },
+    {
+     "teks": "mutsanna",
+     "alasan": "Belum tepat. Berakhir ونَ dan bermakna laki-laki berakal."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Termasuk bentuk apa?",
+   "ar": "بَيْتَانِ",
+   "arti": "dua rumah",
+   "pilihan": [
+    {
+     "teks": "mutsanna",
+     "alasan": "Berakhir انِ dan bermakna dua."
+    },
+    {
+     "teks": "jamak muannats salim",
+     "alasan": "Belum tepat. Berakhir انِ dan bermakna dua."
+    },
+    {
+     "teks": "jamak mudzakkar salim",
+     "alasan": "Belum tepat. Berakhir انِ dan bermakna dua."
+    },
+    {
+     "teks": "jamak taksir",
+     "alasan": "Belum tepat. Berakhir انِ dan bermakna dua."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Termasuk bentuk apa?",
+   "ar": "أَقْلَامٌ",
+   "arti": "pena-pena",
+   "pilihan": [
+    {
+     "teks": "jamak taksir",
+     "alasan": "Mufradnya قَلَمٌ, susunannya berubah."
+    },
+    {
+     "teks": "mufrad",
+     "alasan": "Belum tepat. Mufradnya قَلَمٌ, susunannya berubah."
+    },
+    {
+     "teks": "mutsanna",
+     "alasan": "Belum tepat. Mufradnya قَلَمٌ, susunannya berubah."
+    },
+    {
+     "teks": "jamak mudzakkar salim",
+     "alasan": "Belum tepat. Mufradnya قَلَمٌ, susunannya berubah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Termasuk bentuk apa?",
+   "ar": "سَيَّارَاتٌ",
+   "arti": "mobil-mobil",
+   "pilihan": [
+    {
+     "teks": "jamak muannats salim",
+     "alasan": "Berakhir اتٌ dari سَيَّارَةٌ."
+    },
+    {
+     "teks": "mufrad",
+     "alasan": "Belum tepat. Berakhir اتٌ dari سَيَّارَةٌ."
+    },
+    {
+     "teks": "jamak mudzakkar salim",
+     "alasan": "Belum tepat. Berakhir اتٌ dari سَيَّارَةٌ."
+    },
+    {
+     "teks": "jamak taksir",
+     "alasan": "Belum tepat. Berakhir اتٌ dari سَيَّارَةٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Termasuk bentuk apa?",
+   "ar": "بَيْتٌ",
+   "arti": "rumah",
+   "pilihan": [
+    {
+     "teks": "mufrad",
+     "alasan": "Menunjukkan satu, tanpa akhiran."
+    },
+    {
+     "teks": "mutsanna",
+     "alasan": "Belum tepat. Menunjukkan satu, tanpa akhiran."
+    },
+    {
+     "teks": "jamak muannats salim",
+     "alasan": "Belum tepat. Menunjukkan satu, tanpa akhiran."
+    },
+    {
+     "teks": "jamak mudzakkar salim",
+     "alasan": "Belum tepat. Menunjukkan satu, tanpa akhiran."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Termasuk bentuk apa?",
+   "ar": "مُهَنْدِسِينَ",
+   "arti": "para insinyur",
+   "pilihan": [
+    {
+     "teks": "jamak mudzakkar salim",
+     "alasan": "Berakhir ينَ dengan kasrah sebelum ya."
+    },
+    {
+     "teks": "jamak taksir",
+     "alasan": "Belum tepat. Berakhir ينَ dengan kasrah sebelum ya."
+    },
+    {
+     "teks": "jamak muannats salim",
+     "alasan": "Belum tepat. Berakhir ينَ dengan kasrah sebelum ya."
+    },
+    {
+     "teks": "mufrad",
+     "alasan": "Belum tepat. Berakhir ينَ dengan kasrah sebelum ya."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Termasuk bentuk apa?",
+   "ar": "وَلَدَيْنِ",
+   "arti": "dua anak",
+   "pilihan": [
+    {
+     "teks": "mutsanna",
+     "alasan": "Berakhir يْنِ dengan fathah sebelum ya."
+    },
+    {
+     "teks": "jamak taksir",
+     "alasan": "Belum tepat. Berakhir يْنِ dengan fathah sebelum ya."
+    },
+    {
+     "teks": "jamak muannats salim",
+     "alasan": "Belum tepat. Berakhir يْنِ dengan fathah sebelum ya."
+    },
+    {
+     "teks": "mufrad",
+     "alasan": "Belum tepat. Berakhir يْنِ dengan fathah sebelum ya."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k18",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk bentuk apa?",
+   "pasangan": [
+    {
+     "kiri": "وَلَدَيْنِ",
+     "kanan": "mutsanna",
+     "alasan": "Berakhir يْنِ dengan fathah sebelum ya."
+    },
+    {
+     "kiri": "بُيُوتٌ",
+     "kanan": "jamak taksir",
+     "alasan": "Mufradnya بَيْتٌ. Huruf ت di sini asli, bukan tambahan."
+    },
+    {
+     "kiri": "بَيْتٌ",
+     "kanan": "mufrad",
+     "alasan": "Menunjukkan satu, tanpa akhiran."
+    },
+    {
+     "kiri": "سَيَّارَاتٌ",
+     "kanan": "jamak muannats salim",
+     "alasan": "Berakhir اتٌ dari سَيَّارَةٌ."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k19",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "سَيَّارَةٌ",
+     "kanan": "mobil",
+     "alasan": "Dibaca sayyaaratun."
+    },
+    {
+     "kiri": "بَابٌ",
+     "kanan": "pintu",
+     "alasan": "Dibaca baabun."
+    },
+    {
+     "kiri": "طَالِبٌ",
+     "kanan": "siswa",
+     "alasan": "Dibaca thaalibun."
+    },
+    {
+     "kiri": "طَالِبَةٌ",
+     "kanan": "siswi",
+     "alasan": "Dibaca thaalibatun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k20",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "كُتُبٌ",
+     "kanan": "buku-buku",
+     "alasan": "Dibaca kutubun."
+    },
+    {
+     "kiri": "أَقْلَامٌ",
+     "kanan": "pena-pena",
+     "alasan": "Dibaca aqlaamun."
+    },
+    {
+     "kiri": "رِجَالٌ",
+     "kanan": "para laki-laki",
+     "alasan": "Dibaca rijaalun."
+    },
+    {
+     "kiri": "صَادِقٌ",
+     "kanan": "jujur",
+     "alasan": "Dibaca shaadiqun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k21",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Susun kalimat: \"Rumah-rumah itu besar.\"",
+   "potongan": [
+    "الْبُيُوتُ",
+    "كَبِيرَةٌ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Jamak benda mati diperlakukan seperti muannats mufrad.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k22",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "jamak"
+   ],
+   "tanya": "Susun kalimat: \"Orang-orang muslim itu jujur.\"",
+   "potongan": [
+    "الْمُسْلِمُونَ",
+    "صَادِقُونَ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Jamak laki-laki berakal, jadi keduanya berakhir ونَ.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k23",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Beri harakat agar dibaca \"rijaalun\" (para laki-laki)",
+   "jawabanSah": [
+    "رِجَالٌ"
+   ],
+   "penjelasan": "رِجَالٌ berarti para laki-laki.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k24",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Beri harakat agar dibaca \"shaadiqun\" (jujur)",
+   "jawabanSah": [
+    "صَادِقٌ"
+   ],
+   "penjelasan": "صَادِقٌ berarti jujur.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k25",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Beri harakat agar dibaca \"haadhirun\" (hadir)",
+   "jawabanSah": [
+    "حَاضِرٌ"
+   ],
+   "penjelasan": "حَاضِرٌ berarti hadir.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k26",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Beri harakat agar dibaca \"mujtahidun\" (rajin)",
+   "jawabanSah": [
+    "مُجْتَهِدٌ"
+   ],
+   "penjelasan": "مُجْتَهِدٌ berarti rajin.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k27",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "سَيَّارَةٌ",
+   "pilihan": [
+    {
+     "teks": "mobil",
+     "alasan": "سَيَّارَةٌ berarti mobil."
+    },
+    {
+     "teks": "siswi",
+     "alasan": "Itu arti طَالِبَةٌ."
+    },
+    {
+     "teks": "pena-pena",
+     "alasan": "Itu arti أَقْلَامٌ."
+    },
+    {
+     "teks": "jujur",
+     "alasan": "Itu arti صَادِقٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k28",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "بَابٌ",
+   "pilihan": [
+    {
+     "teks": "pintu",
+     "alasan": "بَابٌ berarti pintu."
+    },
+    {
+     "teks": "siswi",
+     "alasan": "Itu arti طَالِبَةٌ."
+    },
+    {
+     "teks": "buku-buku",
+     "alasan": "Itu arti كُتُبٌ."
+    },
+    {
+     "teks": "para laki-laki",
+     "alasan": "Itu arti رِجَالٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "طَالِبٌ",
+   "pilihan": [
+    {
+     "teks": "siswa",
+     "alasan": "طَالِبٌ berarti siswa."
+    },
+    {
+     "teks": "mobil",
+     "alasan": "Itu arti سَيَّارَةٌ."
+    },
+    {
+     "teks": "para laki-laki",
+     "alasan": "Itu arti رِجَالٌ."
+    },
+    {
+     "teks": "jujur",
+     "alasan": "Itu arti صَادِقٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "طَالِبَةٌ",
+   "pilihan": [
+    {
+     "teks": "siswi",
+     "alasan": "طَالِبَةٌ berarti siswi."
+    },
+    {
+     "teks": "jujur",
+     "alasan": "Itu arti صَادِقٌ."
+    },
+    {
+     "teks": "siswa",
+     "alasan": "Itu arti طَالِبٌ."
+    },
+    {
+     "teks": "rajin",
+     "alasan": "Itu arti مُجْتَهِدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k31",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "كُتُبٌ",
+   "pilihan": [
+    {
+     "teks": "buku-buku",
+     "alasan": "كُتُبٌ berarti buku-buku."
+    },
+    {
+     "teks": "siswi",
+     "alasan": "Itu arti طَالِبَةٌ."
+    },
+    {
+     "teks": "jujur",
+     "alasan": "Itu arti صَادِقٌ."
+    },
+    {
+     "teks": "rajin",
+     "alasan": "Itu arti مُجْتَهِدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L03-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-03"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "أَقْلَامٌ",
+   "pilihan": [
+    {
+     "teks": "pena-pena",
+     "alasan": "أَقْلَامٌ berarti pena-pena."
+    },
+    {
+     "teks": "siswi",
+     "alasan": "Itu arti طَالِبَةٌ."
+    },
+    {
+     "teks": "hadir",
+     "alasan": "Itu arti حَاضِرٌ."
+    },
+    {
+     "teks": "para laki-laki",
+     "alasan": "Itu arti رِجَالٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Muannats**: ة, ى, اء",
+    "مُسْلِمَةٌ"
+   ],
+   [
+    "**Mutsanna**: انِ atau يْنِ",
+    "مُسْلِمَانِ"
+   ],
+   [
+    "**Jamak mudzakkar**: ونَ atau ينَ",
+    "مُسْلِمُونَ"
+   ],
+   [
+    "**Jamak muannats**: اتٌ",
+    "مُسْلِمَاتٌ"
+   ],
+   [
+    "**Jamak taksir**: bentuk berubah",
+    "كُتُبٌ"
+   ]
+  ]
+ }
+}

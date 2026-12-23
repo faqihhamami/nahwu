@@ -1,0 +1,1818 @@
+{
+ "id": 15,
+ "jenjang": "menengah",
+ "judul": "Tawabi': na'at, 'athaf, taukid, badal",
+ "prasyarat": [
+  9,
+  11,
+  12
+ ],
+ "tujuan": [
+  "Mengenali empat kata pengikut dan menyamakan i'rabnya.",
+  "Membedakan na'at dari khabar dan mudhaf ilaih."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab na'at, 'athaf, taukid, dan badal"
+  },
+  {
+   "kitab": "Al-'Imrithi",
+   "bab": "bab tawabi'"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Na'at: kata sifat",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[tawabi']] adalah kata yang i'rabnya **mengikuti** kata sebelumnya. Yang pertama adalah [[na'at]], yaitu sifat."
+    },
+    {
+     "t": "p",
+     "isi": "Na'at mengikuti yang disifati ([[man'ut]]) dalam empat hal: i'rab, ma'rifah atau nakirah, jenis, dan jumlah."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Contoh",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "طَالِبٌ مُجْتَهِدٌ",
+       "seorang siswa yang rajin"
+      ],
+      [
+       "الطَّالِبُ الْمُجْتَهِدُ",
+       "siswa yang rajin itu"
+      ],
+      [
+       "طَالِبَةٌ مُجْتَهِدَةٌ",
+       "seorang siswi yang rajin"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Bandingkan: الْبَيْتُ كَبِيرٌ (rumah itu besar) kalimat lengkap, sedangkan الْبَيْتُ الْكَبِيرُ (rumah besar itu) belum. Bedanya hanya alif lam pada kata kedua."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "'Athaf: kata sambung",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[['athaf]] menggabungkan dua kata dengan huruf penghubung. Kata sesudahnya disebut [[ma'thuf]] dan mengikuti i'rab kata sebelumnya."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Huruf",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "وَ",
+       "dan"
+      ],
+      [
+       "فَـ",
+       "lalu (segera)"
+      ],
+      [
+       "ثُمَّ",
+       "kemudian (ada jeda)"
+      ],
+      [
+       "أَوْ",
+       "atau"
+      ],
+      [
+       "أَمْ",
+       "ataukah"
+      ],
+      [
+       "لَا",
+       "bukan"
+      ],
+      [
+       "بَلْ",
+       "melainkan"
+      ]
+     ]
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Taukid: penegasan",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[taukid]] menguatkan kata sebelumnya. Ada dua macam: mengulang kata yang sama (lafzhi), atau memakai kata khusus (ma'nawi)."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Kata",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "نَفْسُ، عَيْنُ",
+       "sendiri, langsung orangnya"
+      ],
+      [
+       "كُلُّ، جَمِيعُ",
+       "semuanya"
+      ],
+      [
+       "أَجْمَعُونَ",
+       "seluruhnya"
+      ]
+     ]
+    },
+    {
+     "t": "matan",
+     "ar": "جَاءَ الْمُدِيرُ نَفْسُهُ",
+     "ket": "Kepala sekolah itu sendiri yang datang."
+    },
+    {
+     "t": "p",
+     "isi": "Kata taukid ma'nawi seperti نَفْسُ dan كُلُّ harus bersambung dhamir yang kembali ke kata yang ditegaskan."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Badal: pengganti",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[badal]] menjelaskan kata sebelumnya dan sebenarnya itulah yang dimaksud."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Macam",
+      "Contoh",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "keseluruhan",
+       "جَاءَ أَخُوكَ زَيْدٌ",
+       "saudaramu, Zaid, datang"
+      ],
+      [
+       "sebagian",
+       "أَكَلْتُ الرَّغِيفَ ثُلُثَهُ",
+       "saya makan roti itu, sepertiganya"
+      ],
+      [
+       "yang terkait",
+       "نَفَعَنِي زَيْدٌ عِلْمُهُ",
+       "Zaid bermanfaat bagiku, ilmunya"
+      ],
+      [
+       "salah ucap",
+       "رَأَيْتُ زَيْدًا الْفَرَسَ",
+       "saya melihat Zaid, maksudnya kuda"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Banyak badal keseluruhan juga sah di-i'rab sebagai 'athaf bayan, yaitu penjelas. Keduanya diterima di latihan ini."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "جَاءَ طَالِبٌ مُجْتَهِدٌ",
+   "arti": "Seorang siswa yang rajin telah datang.",
+   "ket": "طَالِبٌ fa'il, مُجْتَهِدٌ na'at.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "قَرَأَ زَيْدٌ كِتَابًا مُفِيدًا",
+   "arti": "Zaid membaca buku yang bermanfaat.",
+   "ket": "زَيْدٌ fa'il, كِتَابًا maf'ul bih, مُفِيدًا na'at.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "سَكَنَ الرَّجُلُ فِي بَيْتٍ كَبِيرٍ",
+   "arti": "Laki-laki itu tinggal di rumah yang besar.",
+   "ket": "الرَّجُلُ fa'il, بَيْتٍ isim majrur, كَبِيرٍ na'at.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "جَاءَ زَيْدٌ وَعَمْرٌو",
+   "arti": "Zaid dan Amr telah datang.",
+   "ket": "زَيْدٌ fa'il, وَعَمْرٌو ma'thuf.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "أَكَلَ الْوَلَدُ خُبْزًا وَتَمْرًا",
+   "arti": "Anak itu makan roti dan kurma.",
+   "ket": "الْوَلَدُ fa'il, خُبْزًا maf'ul bih, وَتَمْرًا ma'thuf.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "دَخَلَ الْمُعَلِّمُ ثُمَّ الطُّلَّابُ",
+   "arti": "Guru masuk, kemudian para siswa.",
+   "ket": "الْمُعَلِّمُ fa'il, الطُّلَّابُ ma'thuf.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "حَضَرَ الْمُدِيرُ نَفْسُهُ",
+   "arti": "Kepala sekolah itu sendiri telah hadir.",
+   "ket": "الْمُدِيرُ fa'il, نَفْسُهُ taukid.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "حَضَرَ الطُّلَّابُ كُلُّهُمْ",
+   "arti": "Para siswa semuanya telah hadir.",
+   "ket": "الطُّلَّابُ fa'il, كُلُّهُمْ taukid.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Na'at tidak mengikuti ma'rifahnya",
+   "salah": "الْبَيْتُ كَبِيرٌ untuk \"rumah besar itu\"",
+   "benar": "الْبَيْتُ الْكَبِيرُ",
+   "alasan": "Na'at ikut beralif lam."
+  },
+  {
+   "judul": "Memberi i'rab tetap pada kata sesudah wau",
+   "salah": "رَأَيْتُ زَيْدًا وَعَمْرٌو",
+   "benar": "رَأَيْتُ زَيْدًا وَعَمْرًا",
+   "alasan": "Ma'thuf mengikuti kata sebelumnya."
+  },
+  {
+   "judul": "Taukid tanpa dhamir",
+   "salah": "جَاءَ الْمُدِيرُ نَفْسٌ",
+   "benar": "جَاءَ الْمُدِيرُ نَفْسُهُ",
+   "alasan": "Kata نَفْسُ harus bersambung dhamir."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L15-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Lengkapi: رَأَيْتُ رَجُلًا ... (Saya melihat laki-laki yang tinggi)",
+   "pilihan": [
+    {
+     "teks": "طَوِيلًا",
+     "alasan": "Mengikuti رَجُلًا: nashab dan nakirah."
+    },
+    {
+     "teks": "طَوِيلٌ",
+     "alasan": "Yang disifati nashab, bukan rafa'."
+    },
+    {
+     "teks": "الطَّوِيلَ",
+     "alasan": "Yang disifati nakirah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Mengapa زَيْدًا pada رَأَيْتُ أَخَاكَ زَيْدًا berfathah?",
+   "pilihan": [
+    {
+     "teks": "Mengikuti أَخَاكَ yang nashab",
+     "alasan": "Badal ikut i'rab kata yang digantikan."
+    },
+    {
+     "teks": "Karena khabar",
+     "alasan": "Tidak ada mubtada di sini."
+    },
+    {
+     "teks": "Karena mudhaf ilaih",
+     "alasan": "Mudhaf ilaih berhukum jar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Kata terakhir termasuk apa?",
+   "ar": "الْبَابُ الْقَدِيمُ",
+   "arti": "pintu tua itu",
+   "pilihan": [
+    {
+     "teks": "na'at",
+     "alasan": "Menyifati pintu, sama-sama beralif lam."
+    },
+    {
+     "teks": "badal",
+     "alasan": "Belum tepat. Menyifati pintu, sama-sama beralif lam."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Belum tepat. Menyifati pintu, sama-sama beralif lam."
+    },
+    {
+     "teks": "taukid",
+     "alasan": "Belum tepat. Menyifati pintu, sama-sama beralif lam."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Kata terakhir termasuk apa?",
+   "ar": "الْمُعَلِّمُ ثُمَّ الطَّالِبُ",
+   "arti": "guru, kemudian siswa",
+   "pilihan": [
+    {
+     "teks": "ma'thuf",
+     "alasan": "Didahului ثُمَّ."
+    },
+    {
+     "teks": "taukid",
+     "alasan": "Belum tepat. Didahului ثُمَّ."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Belum tepat. Didahului ثُمَّ."
+    },
+    {
+     "teks": "badal",
+     "alasan": "Belum tepat. Didahului ثُمَّ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: kata terakhir termasuk apa?",
+   "pasangan": [
+    {
+     "kiri": "سَيَّارَةٌ سَرِيعَةٌ",
+     "kanan": "na'at",
+     "alasan": "Menyifati mobil, sama-sama nakirah."
+    },
+    {
+     "kiri": "الْمُعَلِّمُ ثُمَّ الطَّالِبُ",
+     "kanan": "ma'thuf",
+     "alasan": "Didahului ثُمَّ."
+    },
+    {
+     "kiri": "الْبَيْتُ نِصْفُهُ",
+     "kanan": "badal",
+     "alasan": "Menyebut sebagian dari rumah."
+    },
+    {
+     "kiri": "الطُّلَّابُ جَمِيعُهُمْ",
+     "kanan": "taukid",
+     "alasan": "Menegaskan bahwa semuanya termasuk."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l06",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Apa kedudukan مُجْتَهِدٌ dalam kalimat ini?",
+   "ar": "جَاءَ طَالِبٌ مُجْتَهِدٌ",
+   "arti": "Seorang siswa yang rajin telah datang.",
+   "pilihan": [
+    {
+     "teks": "na'at",
+     "alasan": "Na'at, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l07",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "جَاءَ طَالِبٌ مُجْتَهِدٌ",
+   "arti": "Seorang siswa yang rajin telah datang.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "isim majrur",
+       "mudhaf ilaih",
+       "na'at"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "kasrah",
+       "fathah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Menyifati kata sebelumnya",
+       "Didahului huruf jar",
+       "Sandaran bagi isim sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'at",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menyifati kata sebelumnya"
+      }
+     ],
+     "penjelasan": "Na'at, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l08",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "دَخَلَ الْمُعَلِّمُ ثُمَّ الطُّلَّابُ",
+   "arti": "Guru masuk, kemudian para siswa.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "ma'thuf",
+       "taukid",
+       "badal",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Mengganti dan menjelaskan kata sebelumnya",
+       "Menegaskan kata sebelumnya",
+       "Menerangkan mubtada",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "ma'thuf",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      }
+     ],
+     "penjelasan": "Ma'thuf, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l09",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "زُرْتُ صَدِيقَكَ خَالِدًا",
+   "arti": "Saya mengunjungi temanmu, Khalid.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "'athaf bayan",
+       "badal",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "kasrah",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Penjelas kata sebelumnya, tanpa huruf 'athaf",
+       "Pelaku setelah fi'il ma'lum",
+       "Mengganti dan menjelaskan kata sebelumnya",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "badal",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Mengganti dan menjelaskan kata sebelumnya"
+      },
+      {
+       "kedudukan": "'athaf bayan",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Penjelas kata sebelumnya, tanpa huruf 'athaf"
+      }
+     ],
+     "penjelasan": "Badal, manshub dengan fathah. Atau: 'athaf bayan, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l10",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Beri harakat: \"Seorang siswa yang rajin telah datang.\"",
+   "jawabanSah": [
+    "جَاءَ طَالِبٌ مُجْتَهِدٌ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "جَاءَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "طَالِبٌ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "مُجْتَهِدٌ",
+     "isi": "Na'at, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-15"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "تَمْرٌ",
+   "pilihan": [
+    {
+     "teks": "kurma",
+     "alasan": "تَمْرٌ berarti kurma."
+    },
+    {
+     "teks": "panjang, tinggi",
+     "alasan": "Itu arti طَوِيلٌ."
+    },
+    {
+     "teks": "diri, jiwa",
+     "alasan": "Itu arti نَفْسٌ."
+    },
+    {
+     "teks": "kemudian",
+     "alasan": "Itu arti ثُمَّ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Mengapa الْجَدِيدِ pada فِي الْبَيْتِ الْجَدِيدِ berkasrah?",
+   "pilihan": [
+    {
+     "teks": "Mengikuti الْبَيْتِ yang majrur",
+     "alasan": "Na'at ikut i'rab yang disifati."
+    },
+    {
+     "teks": "Karena mudhaf ilaih",
+     "alasan": "الْبَيْتِ beralif lam, jadi bukan mudhaf."
+    },
+    {
+     "teks": "Karena khabar",
+     "alasan": "Khabar berhukum rafa'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Apa beda فَـ dan ثُمَّ?",
+   "pilihan": [
+    {
+     "teks": "فَـ segera, ثُمَّ ada jeda",
+     "alasan": "Keduanya menunjukkan urutan."
+    },
+    {
+     "teks": "Tidak ada bedanya",
+     "alasan": "Jaraknya berbeda."
+    },
+    {
+     "teks": "فَـ berarti atau",
+     "alasan": "Atau adalah أَوْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Lengkapi: سَلَّمْتُ عَلَى زَيْدٍ وَ... (dan Amr)",
+   "pilihan": [
+    {
+     "teks": "عَمْرٍو",
+     "alasan": "Mengikuti زَيْدٍ yang majrur."
+    },
+    {
+     "teks": "عَمْرٌو",
+     "alasan": "Yang diikuti majrur, bukan marfu'."
+    },
+    {
+     "teks": "عَمْرًا",
+     "alasan": "Yang diikuti majrur, bukan manshub."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "taukid"
+   ],
+   "tanya": "Lengkapi: قَرَأْتُ الْكِتَابَ ... (semuanya)",
+   "pilihan": [
+    {
+     "teks": "كُلَّهُ",
+     "alasan": "Mengikuti الْكِتَابَ yang nashab."
+    },
+    {
+     "teks": "كُلُّهُ",
+     "alasan": "Yang ditegaskan nashab."
+    },
+    {
+     "teks": "كُلِّهِ",
+     "alasan": "Yang ditegaskan nashab, bukan jar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "ثُلُثَهُ pada أَكَلْتُ الرَّغِيفَ ثُلُثَهُ termasuk badal apa?",
+   "pilihan": [
+    {
+     "teks": "Sebagian dari keseluruhan",
+     "alasan": "Sepertiga adalah bagian roti."
+    },
+    {
+     "teks": "Keseluruhan",
+     "alasan": "Yang dimakan hanya sebagian."
+    },
+    {
+     "teks": "Yang terkait",
+     "alasan": "Badal isytimal bukan bagian fisik dari kata sebelumnya."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Kata terakhir termasuk apa?",
+   "ar": "الْقَلَمُ وَالْكِتَابُ",
+   "arti": "pena dan buku",
+   "pilihan": [
+    {
+     "teks": "ma'thuf",
+     "alasan": "Didahului wau 'athaf."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Belum tepat. Didahului wau 'athaf."
+    },
+    {
+     "teks": "taukid",
+     "alasan": "Belum tepat. Didahului wau 'athaf."
+    },
+    {
+     "teks": "badal",
+     "alasan": "Belum tepat. Didahului wau 'athaf."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Kata terakhir termasuk apa?",
+   "ar": "الطُّلَّابُ جَمِيعُهُمْ",
+   "arti": "para siswa semuanya",
+   "pilihan": [
+    {
+     "teks": "taukid",
+     "alasan": "Menegaskan bahwa semuanya termasuk."
+    },
+    {
+     "teks": "badal",
+     "alasan": "Belum tepat. Menegaskan bahwa semuanya termasuk."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Belum tepat. Menegaskan bahwa semuanya termasuk."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Belum tepat. Menegaskan bahwa semuanya termasuk."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Kata terakhir termasuk apa?",
+   "ar": "الْبَيْتُ نِصْفُهُ",
+   "arti": "rumah itu, separuhnya",
+   "pilihan": [
+    {
+     "teks": "badal",
+     "alasan": "Menyebut sebagian dari rumah."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Belum tepat. Menyebut sebagian dari rumah."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Belum tepat. Menyebut sebagian dari rumah."
+    },
+    {
+     "teks": "taukid",
+     "alasan": "Belum tepat. Menyebut sebagian dari rumah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Kata terakhir termasuk apa?",
+   "ar": "سَيَّارَةٌ سَرِيعَةٌ",
+   "arti": "mobil yang cepat",
+   "pilihan": [
+    {
+     "teks": "na'at",
+     "alasan": "Menyifati mobil, sama-sama nakirah."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Belum tepat. Menyifati mobil, sama-sama nakirah."
+    },
+    {
+     "teks": "badal",
+     "alasan": "Belum tepat. Menyifati mobil, sama-sama nakirah."
+    },
+    {
+     "teks": "taukid",
+     "alasan": "Belum tepat. Menyifati mobil, sama-sama nakirah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Apa kedudukan مُفِيدًا dalam kalimat ini?",
+   "ar": "قَرَأَ زَيْدٌ كِتَابًا مُفِيدًا",
+   "arti": "Zaid membaca buku yang bermanfaat.",
+   "pilihan": [
+    {
+     "teks": "na'at",
+     "alasan": "Na'at, manshub dengan fathah."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Apa kedudukan كَبِيرٍ dalam kalimat ini?",
+   "ar": "سَكَنَ الرَّجُلُ فِي بَيْتٍ كَبِيرٍ",
+   "arti": "Laki-laki itu tinggal di rumah yang besar.",
+   "pilihan": [
+    {
+     "teks": "na'at",
+     "alasan": "Na'at, majrur dengan kasrah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf: mengikuti kata sebelumnya lewat huruf 'athaf. Kata ini bukan demikian."
+    },
+    {
+     "teks": "badal",
+     "alasan": "Badal: mengganti dan menjelaskan kata sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Apa kedudukan وَعَمْرٌو dalam kalimat ini?",
+   "ar": "جَاءَ زَيْدٌ وَعَمْرٌو",
+   "arti": "Zaid dan Amr telah datang.",
+   "pilihan": [
+    {
+     "teks": "ma'thuf",
+     "alasan": "Wau huruf 'athaf. Ma'thuf, marfu' dengan dhammah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Apa kedudukan وَتَمْرًا dalam kalimat ini?",
+   "ar": "أَكَلَ الْوَلَدُ خُبْزًا وَتَمْرًا",
+   "arti": "Anak itu makan roti dan kurma.",
+   "pilihan": [
+    {
+     "teks": "ma'thuf",
+     "alasan": "Wau huruf 'athaf. Ma'thuf, manshub dengan fathah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Na'at: menyifati kata sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Apa kedudukan الطُّلَّابُ dalam kalimat ini?",
+   "ar": "دَخَلَ الْمُعَلِّمُ ثُمَّ الطُّلَّابُ",
+   "arti": "Guru masuk, kemudian para siswa.",
+   "pilihan": [
+    {
+     "teks": "ma'thuf",
+     "alasan": "Ma'thuf, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "taukid",
+     "alasan": "Taukid: menegaskan kata sebelumnya. Kata ini bukan demikian."
+    },
+    {
+     "teks": "badal",
+     "alasan": "Badal: mengganti dan menjelaskan kata sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "taukid"
+   ],
+   "tanya": "Apa kedudukan نَفْسُهُ dalam kalimat ini?",
+   "ar": "حَضَرَ الْمُدِيرُ نَفْسُهُ",
+   "arti": "Kepala sekolah itu sendiri telah hadir.",
+   "pilihan": [
+    {
+     "teks": "taukid",
+     "alasan": "Taukid, marfu' dengan dhammah. Dhamir di akhirnya mudhaf ilaih."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "taukid"
+   ],
+   "tanya": "Apa kedudukan كُلُّهُمْ dalam kalimat ini?",
+   "ar": "حَضَرَ الطُّلَّابُ كُلُّهُمْ",
+   "arti": "Para siswa semuanya telah hadir.",
+   "pilihan": [
+    {
+     "teks": "taukid",
+     "alasan": "Taukid, marfu' dengan dhammah. Dhamir di akhirnya mudhaf ilaih."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "badal",
+     "alasan": "Badal: mengganti dan menjelaskan kata sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "taukid"
+   ],
+   "tanya": "Apa kedudukan كُلَّهُ dalam kalimat ini?",
+   "ar": "قَرَأْتُ الْكِتَابَ كُلَّهُ",
+   "arti": "Saya telah membaca buku itu semuanya.",
+   "pilihan": [
+    {
+     "teks": "taukid",
+     "alasan": "Taukid, manshub dengan fathah. Dhamir di akhirnya mudhaf ilaih."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k18",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "قَرَأَ زَيْدٌ كِتَابًا مُفِيدًا",
+   "arti": "Zaid membaca buku yang bermanfaat.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "ma'thuf",
+       "na'at",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menyifati kata sebelumnya",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf",
+       "Didahului huruf jar",
+       "Sandaran bagi isim sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'at",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Menyifati kata sebelumnya"
+      }
+     ],
+     "penjelasan": "Na'at, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k19",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "سَكَنَ الرَّجُلُ فِي بَيْتٍ كَبِيرٍ",
+   "arti": "Laki-laki itu tinggal di rumah yang besar.",
+   "kata": [
+    {
+     "posisi": 4,
+     "pilihan": {
+      "kedudukan": [
+       "badal",
+       "mubtada",
+       "na'at",
+       "ma'thuf"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "wau",
+       "kasrah",
+       "ya"
+      ],
+      "alasan": [
+       "Mengganti dan menjelaskan kata sebelumnya",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf",
+       "Menyifati kata sebelumnya",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'at",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Menyifati kata sebelumnya"
+      }
+     ],
+     "penjelasan": "Na'at, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k20",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "جَاءَ زَيْدٌ وَعَمْرٌو",
+   "arti": "Zaid dan Amr telah datang.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "ma'thuf",
+       "mudhaf ilaih",
+       "isim majrur",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Didahului huruf jar",
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "ma'thuf",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      }
+     ],
+     "penjelasan": "Wau huruf 'athaf. Ma'thuf, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k21",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "أَكَلَ الْوَلَدُ خُبْزًا وَتَمْرًا",
+   "arti": "Anak itu makan roti dan kurma.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "ma'thuf",
+       "fa'il",
+       "mudhaf ilaih",
+       "na'at"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "fathah",
+       "wau",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Mengikuti kata sebelumnya lewat huruf 'athaf",
+       "Pelaku setelah fi'il ma'lum",
+       "Menyifati kata sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "ma'thuf",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Mengikuti kata sebelumnya lewat huruf 'athaf"
+      }
+     ],
+     "penjelasan": "Wau huruf 'athaf. Ma'thuf, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k22",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "taukid"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "حَضَرَ الْمُدِيرُ نَفْسُهُ",
+   "arti": "Kepala sekolah itu sendiri telah hadir.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "taukid",
+       "isim majrur",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Didahului huruf jar",
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan",
+       "Menegaskan kata sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "taukid",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menegaskan kata sebelumnya"
+      }
+     ],
+     "penjelasan": "Taukid, marfu' dengan dhammah. Dhamir di akhirnya mudhaf ilaih."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k23",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "taukid"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "حَضَرَ الطُّلَّابُ كُلُّهُمْ",
+   "arti": "Para siswa semuanya telah hadir.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "taukid",
+       "isim majrur",
+       "badal"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "fathah",
+       "dhammah",
+       "wau"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Mengganti dan menjelaskan kata sebelumnya",
+       "Menegaskan kata sebelumnya",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "taukid",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Menegaskan kata sebelumnya"
+      }
+     ],
+     "penjelasan": "Taukid, marfu' dengan dhammah. Dhamir di akhirnya mudhaf ilaih."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k24",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "taukid"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "قَرَأْتُ الْكِتَابَ كُلَّهُ",
+   "arti": "Saya telah membaca buku itu semuanya.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "fa'il",
+       "khabar",
+       "taukid"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "dhammah",
+       "fathah",
+       "alif"
+      ],
+      "alasan": [
+       "Menegaskan kata sebelumnya",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "taukid",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Menegaskan kata sebelumnya"
+      }
+     ],
+     "penjelasan": "Taukid, manshub dengan fathah. Dhamir di akhirnya mudhaf ilaih."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k25",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "badal"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "جَاءَ أَخُوكَ زَيْدٌ",
+   "arti": "Saudaramu, Zaid, telah datang.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "'athaf bayan",
+       "badal",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Penjelas kata sebelumnya, tanpa huruf 'athaf",
+       "Didahului huruf jar",
+       "Mengganti dan menjelaskan kata sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "badal",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Mengganti dan menjelaskan kata sebelumnya"
+      },
+      {
+       "kedudukan": "'athaf bayan",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Penjelas kata sebelumnya, tanpa huruf 'athaf"
+      }
+     ],
+     "penjelasan": "Badal, marfu' dengan dhammah. Atau: 'athaf bayan, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k26",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-15"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "طَوِيلٌ",
+     "kanan": "panjang, tinggi",
+     "alasan": "Dibaca thawiilun."
+    },
+    {
+     "kiri": "قَدِيمٌ",
+     "kanan": "lama, tua",
+     "alasan": "Dibaca qadiimun."
+    },
+    {
+     "kiri": "تَمْرٌ",
+     "kanan": "kurma",
+     "alasan": "Dibaca tamrun."
+    },
+    {
+     "kiri": "مُدِيرٌ",
+     "kanan": "kepala, direktur",
+     "alasan": "Dibaca mudiirun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k27",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-15"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "نَفْسٌ",
+     "kanan": "diri, jiwa",
+     "alasan": "Dibaca nafsun."
+    },
+    {
+     "kiri": "ثُمَّ",
+     "kanan": "kemudian",
+     "alasan": "Dibaca tsumma."
+    },
+    {
+     "kiri": "صَدِيقٌ",
+     "kanan": "teman",
+     "alasan": "Dibaca shadiiqun."
+    },
+    {
+     "kiri": "دَخَلَ",
+     "kanan": "telah masuk",
+     "alasan": "Dibaca dakhala."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k28",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "naat"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Seorang siswa yang rajin telah datang.\"",
+   "potongan": [
+    "جَاءَ",
+    "طَالِبٌ",
+    "مُجْتَهِدٌ"
+   ],
+   "pengecoh": [
+    "مُجْتَهِدٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "طَالِبٌ fa'il, مُجْتَهِدٌ na'at. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k29",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Zaid dan Amr telah datang.\"",
+   "potongan": [
+    "جَاءَ",
+    "زَيْدٌ",
+    "وَعَمْرٌو"
+   ],
+   "pengecoh": [
+    "زَيْدٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "زَيْدٌ fa'il, وَعَمْرٌو ma'thuf. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k30",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "athaf"
+   ],
+   "tanya": "Beri harakat: \"Zaid dan Amr telah datang.\"",
+   "jawabanSah": [
+    "جَاءَ زَيْدٌ وَعَمْرٌو"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "جَاءَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "زَيْدٌ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "وَعَمْرٌو",
+     "isi": "Wau huruf 'athaf. Ma'thuf, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k31",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "taukid"
+   ],
+   "tanya": "Beri harakat: \"Saya telah membaca buku itu semuanya.\"",
+   "jawabanSah": [
+    "قَرَأْتُ الْكِتَابَ كُلَّهُ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "قَرَأْتُ",
+     "isi": "Fi'il madhi, mabni atas sukun. Dhamir yang menempel adalah fa'ilnya."
+    },
+    {
+     "kata": "الْكِتَابَ",
+     "isi": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "kata": "كُلَّهُ",
+     "isi": "Taukid, manshub dengan fathah. Dhamir di akhirnya mudhaf ilaih."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-15"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "طَوِيلٌ",
+   "pilihan": [
+    {
+     "teks": "panjang, tinggi",
+     "alasan": "طَوِيلٌ berarti panjang, tinggi."
+    },
+    {
+     "teks": "telah masuk",
+     "alasan": "Itu arti دَخَلَ."
+    },
+    {
+     "teks": "kemudian",
+     "alasan": "Itu arti ثُمَّ."
+    },
+    {
+     "teks": "kurma",
+     "alasan": "Itu arti تَمْرٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L15-k33",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-15"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "قَدِيمٌ",
+   "pilihan": [
+    {
+     "teks": "lama, tua",
+     "alasan": "قَدِيمٌ berarti lama, tua."
+    },
+    {
+     "teks": "telah masuk",
+     "alasan": "Itu arti دَخَلَ."
+    },
+    {
+     "teks": "kemudian",
+     "alasan": "Itu arti ثُمَّ."
+    },
+    {
+     "teks": "diri, jiwa",
+     "alasan": "Itu arti نَفْسٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Na'at**: sifat",
+    "طَالِبٌ مُجْتَهِدٌ"
+   ],
+   [
+    "**'Athaf**: dengan penghubung",
+    "زَيْدٌ وَعَمْرٌو"
+   ],
+   [
+    "**Taukid**: penegasan",
+    "نَفْسُهُ"
+   ],
+   [
+    "**Badal**: pengganti",
+    "أَخُوكَ زَيْدٌ"
+   ],
+   [
+    "**Kunci**: i'rab selalu ikut",
+    "كَبِيرٍ"
+   ]
+  ]
+ }
+}

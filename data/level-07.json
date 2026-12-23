@@ -1,0 +1,1765 @@
+{
+ "id": 7,
+ "jenjang": "dasar",
+ "judul": "Fi'il mudhari' dan amr",
+ "prasyarat": [
+  6
+ ],
+ "tujuan": [
+  "Mentasrif fi'il mudhari' untuk 14 dhamir.",
+  "Membentuk fi'il amr dari mudhari'."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Amtsilah At-Tashrifiyyah",
+   "bab": "tashrif lughawi mudhari' dan amr"
+  },
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab af'al"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Fi'il mudhari'",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[fi'il mudhari']] menunjukkan perbuatan yang **sedang atau akan** terjadi. Cirinya diawali salah satu huruf **أ ن ي ت**, biasa dihafal dengan kata أَنَيْتُ."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Awalan",
+      "Untuk",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "أ",
+       "saya",
+       "أَكْتُبُ"
+      ],
+      [
+       "ن",
+       "kami",
+       "نَكْتُبُ"
+      ],
+      [
+       "ي",
+       "dia dan mereka",
+       "يَكْتُبُ"
+      ],
+      [
+       "ت",
+       "kamu, kalian, dan dia (pr)",
+       "تَكْتُبُ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Untuk makna \"akan\", tambahkan سَـ atau سَوْفَ: سَيَكْتُبُ (dia akan menulis)."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Akhiran fi'il mudhari'",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Selain awalan, sebagian bentuk juga memakai akhiran."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Akhiran",
+      "Untuk",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "انِ",
+       "dua orang",
+       "يَكْتُبَانِ"
+      ],
+      [
+       "ونَ",
+       "banyak laki-laki",
+       "يَكْتُبُونَ، تَكْتُبُونَ"
+      ],
+      [
+       "ينَ",
+       "kamu (pr)",
+       "تَكْتُبِينَ"
+      ],
+      [
+       "نَ",
+       "banyak perempuan",
+       "يَكْتُبْنَ، تَكْتُبْنَ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Satu bentuk bisa punya dua arti. تَكْتُبُ bisa berarti \"kamu (lk) menulis\" atau \"dia (pr) menulis\". Konteks yang menentukan."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Fi'il amr: perintah",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[fi'il amr]] dipakai untuk menyuruh orang yang diajak bicara. Dibentuk dari mudhari' dengan tiga langkah:"
+    },
+    {
+     "t": "daftar",
+     "isi": [
+      "Buang awalan ت: تَكْتُبُ menjadi كْتُبُ.",
+      "Sukunkan akhirnya: كْتُبْ.",
+      "Jika awalnya kini mati, tambahkan hamzah washal: اُكْتُبْ."
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Harakat hamzahnya melihat huruf **kedua dari akhir** (ain fi'il). Jika dhammah, hamzahnya dhammah. Selain itu kasrah."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Mudhari'",
+      "Amr",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "تَكْتُبُ",
+       "اُكْتُبْ",
+       "tulislah"
+      ],
+      [
+       "تَجْلِسُ",
+       "اِجْلِسْ",
+       "duduklah"
+      ],
+      [
+       "تَفْتَحُ",
+       "اِفْتَحْ",
+       "bukalah"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Untuk melarang, pakai لَا dan mudhari' yang disukun: لَا تَكْتُبْ (jangan menulis)."
+    }
+   ],
+   "catatanKhilaf": "Ulama Bashrah menganggap amr mabni. Ulama Kufah menganggapnya mu'rab dan majzum dengan lam amr yang dikira-kirakan. Al-Jurumiyah memakai istilah yang sejalan dengan pendapat Kufah."
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "يَقْرَأُ الطَّالِبُ الْكِتَابَ",
+   "arti": "Siswa itu sedang membaca buku.",
+   "ket": "",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "سَأَذْهَبُ إِلَى السُّوقِ",
+   "arti": "Saya akan pergi ke pasar.",
+   "ket": "",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْمُسْلِمُونَ يَجْلِسُونَ فِي الْمَسْجِدِ",
+   "arti": "Orang-orang muslim itu duduk di masjid.",
+   "ket": "",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "اِفْتَحِ الْبَابَ",
+   "arti": "Bukalah pintu itu!",
+   "ket": "Sukunnya menjadi kasrah karena bertemu alif lam.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "لَا تَجْلِسْ عَلَى الطَّرِيقِ",
+   "arti": "Jangan duduk di jalan!",
+   "ket": "",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Tertukar يَكْتُبُونَ dan يَكْتُبْنَ",
+   "salah": "يَكْتُبْنَ untuk laki-laki",
+   "benar": "يَكْتُبُونَ untuk laki-laki",
+   "alasan": "نَ tanpa wau khusus untuk perempuan."
+  },
+  {
+   "judul": "Salah harakat hamzah amr",
+   "salah": "اِكْتُبْ",
+   "benar": "اُكْتُبْ",
+   "alasan": "Ain fi'ilnya dhammah, jadi hamzahnya dhammah."
+  },
+  {
+   "judul": "Memakai amr untuk melarang",
+   "salah": "لَا اُكْتُبْ",
+   "benar": "لَا تَكْتُبْ",
+   "alasan": "Larangan dibentuk dari mudhari'."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L07-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "Huruf awalan fi'il mudhari' adalah ...",
+   "pilihan": [
+    {
+     "teks": "أ ن ي ت",
+     "alasan": "Dikumpulkan dalam kata أَنَيْتُ."
+    },
+    {
+     "teks": "ا و ي ن",
+     "alasan": "Wau bukan huruf mudhara'ah."
+    },
+    {
+     "teks": "م س ت ن",
+     "alasan": "Mim dan sin bukan huruf mudhara'ah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "\"Jangan duduk!\" adalah ...",
+   "pilihan": [
+    {
+     "teks": "لَا تَجْلِسْ",
+     "alasan": "لَا larangan menyukunkan mudhari'."
+    },
+    {
+     "teks": "لَا تَجْلِسُ",
+     "alasan": "Dengan dhammah artinya \"kamu tidak duduk\", bukan larangan."
+    },
+    {
+     "teks": "لَا اِجْلِسْ",
+     "alasan": "Larangan memakai mudhari', bukan amr."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "Termasuk fi'il apa?",
+   "ar": "يَفْتَحُ",
+   "arti": "membuka",
+   "pilihan": [
+    {
+     "teks": "mudhari'",
+     "alasan": "Diawali ya mudhara'ah."
+    },
+    {
+     "teks": "madhi",
+     "alasan": "Belum tepat. Diawali ya mudhara'ah."
+    },
+    {
+     "teks": "amr",
+     "alasan": "Belum tepat. Diawali ya mudhara'ah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "Termasuk fi'il apa?",
+   "ar": "اُنْصُرْ",
+   "arti": "tolonglah",
+   "pilihan": [
+    {
+     "teks": "amr",
+     "alasan": "Bermakna perintah dan diakhiri sukun."
+    },
+    {
+     "teks": "madhi",
+     "alasan": "Belum tepat. Bermakna perintah dan diakhiri sukun."
+    },
+    {
+     "teks": "mudhari'",
+     "alasan": "Belum tepat. Bermakna perintah dan diakhiri sukun."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk fi'il apa?",
+   "pasangan": [
+    {
+     "kiri": "يَفْتَحُ",
+     "kanan": "mudhari'",
+     "alasan": "Diawali ya mudhara'ah."
+    },
+    {
+     "kiri": "اُنْصُرْ",
+     "kanan": "amr",
+     "alasan": "Bermakna perintah dan diakhiri sukun."
+    },
+    {
+     "kiri": "فَتَحَ",
+     "kanan": "madhi",
+     "alasan": "Berakhir fathah, bermakna lampau."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l06",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Lengkapi tasrif كَتَبَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "يَكْتُبُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "يَكْتُبَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "يَكْتُبُونَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "تَكْتُبُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "تَكْتُبَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "يَكْتُبْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "تَكْتُبُ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "تَكْتُبُونَ",
+    "نَكْتُبُ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l07",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Lengkapi tasrif فَهِمَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "يَفْهَمُ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "يَفْهَمَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "يَفْهَمُونَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "تَفْهَمُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "تَفْهَمَانِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "يَفْهَمْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "تَفْهَمُ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "تَفْهَمُونَ",
+    "تَفْهَمْنَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l08",
+   "untuk": "latihan",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "Lengkapi tasrif جَلَسَ: amr",
+   "baris": [
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "اِجْلِسْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "اِجْلِسَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "اِجْلِسُوا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "اِجْلِسِي",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "اِجْلِسَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "اِجْلِسْنَ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "تَجْلِسُ",
+    "جَلَسْنَا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "السُّوقُ",
+   "pilihan": [
+    {
+     "teks": "pasar itu",
+     "alasan": "السُّوقُ berarti pasar itu."
+    },
+    {
+     "teks": "jalan itu",
+     "alasan": "Itu arti الطَّرِيقُ."
+    },
+    {
+     "teks": "duduklah",
+     "alasan": "Itu arti اِجْلِسْ."
+    },
+    {
+     "teks": "sedang menulis",
+     "alasan": "Itu arti يَكْتُبُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "الطَّرِيقُ",
+   "pilihan": [
+    {
+     "teks": "jalan itu",
+     "alasan": "الطَّرِيقُ berarti jalan itu."
+    },
+    {
+     "teks": "telah membuka",
+     "alasan": "Itu arti فَتَحَ."
+    },
+    {
+     "teks": "sedang duduk",
+     "alasan": "Itu arti يَجْلِسُ."
+    },
+    {
+     "teks": "duduklah",
+     "alasan": "Itu arti اِجْلِسْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "يَكْتُبُ",
+   "pilihan": [
+    {
+     "teks": "sedang menulis",
+     "alasan": "يَكْتُبُ berarti sedang menulis."
+    },
+    {
+     "teks": "duduklah",
+     "alasan": "Itu arti اِجْلِسْ."
+    },
+    {
+     "teks": "telah membaca",
+     "alasan": "Itu arti قَرَأَ."
+    },
+    {
+     "teks": "telah membuka",
+     "alasan": "Itu arti فَتَحَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "\"Kami sedang membaca\" adalah ...",
+   "pilihan": [
+    {
+     "teks": "نَقْرَأُ",
+     "alasan": "Awalan nun untuk نَحْنُ."
+    },
+    {
+     "teks": "أَقْرَأُ",
+     "alasan": "Ini \"saya membaca\"."
+    },
+    {
+     "teks": "يَقْرَأُ",
+     "alasan": "Ini \"dia membaca\"."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "تَفْهَمِينَ berarti apa?",
+   "pilihan": [
+    {
+     "teks": "Kamu (pr) memahami",
+     "alasan": "Awalan ت dengan akhiran ينَ."
+    },
+    {
+     "teks": "Mereka (lk) memahami",
+     "alasan": "Itu يَفْهَمُونَ."
+    },
+    {
+     "teks": "Kalian (pr) memahami",
+     "alasan": "Itu تَفْهَمْنَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Bentuk يَجْلِسُ untuk هُمْ adalah ...",
+   "pilihan": [
+    {
+     "teks": "يَجْلِسُونَ",
+     "alasan": "Ditambah ونَ."
+    },
+    {
+     "teks": "يَجْلِسْنَ",
+     "alasan": "Ini untuk هُنَّ."
+    },
+    {
+     "teks": "تَجْلِسُونَ",
+     "alasan": "Ini untuk أَنْتُمْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "Apa amr dari تَذْهَبُ?",
+   "pilihan": [
+    {
+     "teks": "اِذْهَبْ",
+     "alasan": "Ha berfathah, jadi hamzahnya kasrah."
+    },
+    {
+     "teks": "اُذْهَبْ",
+     "alasan": "Hamzah dhammah hanya jika ain fi'ilnya dhammah."
+    },
+    {
+     "teks": "اِذْهَبُ",
+     "alasan": "Amr harus berakhir sukun."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "Mengapa hamzah اُنْصُرْ berdhammah?",
+   "pilihan": [
+    {
+     "teks": "Karena shad pada تَنْصُرُ berdhammah",
+     "alasan": "Hamzah mengikuti dhammah ain fi'il."
+    },
+    {
+     "teks": "Karena akhirnya sukun",
+     "alasan": "Semua amr mufrad shahih berakhir sukun."
+    },
+    {
+     "teks": "Karena pelakunya perempuan",
+     "alasan": "Untuk perempuan: اُنْصُرِي."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "\"Tulislah!\" kepada banyak laki-laki adalah ...",
+   "pilihan": [
+    {
+     "teks": "اُكْتُبُوا",
+     "alasan": "Wau jamak untuk أَنْتُمْ."
+    },
+    {
+     "teks": "اُكْتُبْنَ",
+     "alasan": "Ini untuk banyak perempuan."
+    },
+    {
+     "teks": "اُكْتُبَا",
+     "alasan": "Ini untuk dua orang."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "Termasuk fi'il apa?",
+   "ar": "اِفْتَحْ",
+   "arti": "bukalah",
+   "pilihan": [
+    {
+     "teks": "amr",
+     "alasan": "Diakhiri sukun dan bermakna perintah."
+    },
+    {
+     "teks": "mudhari'",
+     "alasan": "Belum tepat. Diakhiri sukun dan bermakna perintah."
+    },
+    {
+     "teks": "madhi",
+     "alasan": "Belum tepat. Diakhiri sukun dan bermakna perintah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "Termasuk fi'il apa?",
+   "ar": "فَتَحَ",
+   "arti": "telah membuka",
+   "pilihan": [
+    {
+     "teks": "madhi",
+     "alasan": "Berakhir fathah, bermakna lampau."
+    },
+    {
+     "teks": "mudhari'",
+     "alasan": "Belum tepat. Berakhir fathah, bermakna lampau."
+    },
+    {
+     "teks": "amr",
+     "alasan": "Belum tepat. Berakhir fathah, bermakna lampau."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "Termasuk fi'il apa?",
+   "ar": "نَجْلِسُ",
+   "arti": "kami duduk",
+   "pilihan": [
+    {
+     "teks": "mudhari'",
+     "alasan": "Diawali nun mudhara'ah."
+    },
+    {
+     "teks": "madhi",
+     "alasan": "Belum tepat. Diawali nun mudhara'ah."
+    },
+    {
+     "teks": "amr",
+     "alasan": "Belum tepat. Diawali nun mudhara'ah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "Termasuk fi'il apa?",
+   "ar": "نَصَرَ",
+   "arti": "telah menolong",
+   "pilihan": [
+    {
+     "teks": "madhi",
+     "alasan": "Nun di sini huruf asli, bukan awalan."
+    },
+    {
+     "teks": "amr",
+     "alasan": "Belum tepat. Nun di sini huruf asli, bukan awalan."
+    },
+    {
+     "teks": "mudhari'",
+     "alasan": "Belum tepat. Nun di sini huruf asli, bukan awalan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k11",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Lengkapi tasrif كَتَبَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "تَكْتُبَانِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "تَكْتُبُونَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "تَكْتُبِينَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "تَكْتُبَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "تَكْتُبْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنَا",
+     "arti": "saya",
+     "bentuk": "أَكْتُبُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "نَحْنُ",
+     "arti": "kami atau kita",
+     "bentuk": "نَكْتُبُ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "يَكْتُبُ",
+    "يَكْتُبْنَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k12",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Lengkapi tasrif كَتَبَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "تَكْتُبَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "يَكْتُبْنَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "تَكْتُبُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "تَكْتُبَانِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "تَكْتُبُونَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "تَكْتُبِينَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "تَكْتُبَانِ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "يَكْتُبُ",
+    "تَكْتُبْنَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k13",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Lengkapi tasrif جَلَسَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "يَجْلِسُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "يَجْلِسَانِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "يَجْلِسُونَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "تَجْلِسُ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "تَجْلِسَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "يَجْلِسْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "تَجْلِسُ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "نَجْلِسُ",
+    "تَجْلِسُونَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k14",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Lengkapi tasrif جَلَسَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "تَجْلِسَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "تَجْلِسُونَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "تَجْلِسِينَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "تَجْلِسَانِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "تَجْلِسْنَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنَا",
+     "arti": "saya",
+     "bentuk": "أَجْلِسُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "نَحْنُ",
+     "arti": "kami atau kita",
+     "bentuk": "نَجْلِسُ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "تَجْلِسُ",
+    "يَجْلِسُونَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k15",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Lengkapi tasrif فَهِمَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "يَفْهَمُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "يَفْهَمَانِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "يَفْهَمُونَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "تَفْهَمُ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "تَفْهَمَانِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "يَفْهَمْنَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "تَفْهَمُ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "تَفْهَمِينَ",
+    "تَفْهَمُونَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k16",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Lengkapi tasrif فَتَحَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "هُوَ",
+     "arti": "dia (lk)",
+     "bentuk": "يَفْتَحُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "يَفْتَحَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "يَفْتَحُونَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "تَفْتَحُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "تَفْتَحَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "يَفْتَحْنَ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "تَفْتَحُ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "تَفْتَحِينَ",
+    "أَفْتَحُ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k17",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "mudhari-tasrif"
+   ],
+   "tanya": "Lengkapi tasrif فَتَحَ: mudhari'",
+   "baris": [
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (lk)",
+     "bentuk": "يَفْتَحَانِ",
+     "kosong": false
+    },
+    {
+     "dhamir": "هُمْ",
+     "arti": "mereka (lk)",
+     "bentuk": "يَفْتَحُونَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هِيَ",
+     "arti": "dia (pr)",
+     "bentuk": "تَفْتَحُ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُمَا",
+     "arti": "mereka berdua (pr)",
+     "bentuk": "تَفْتَحَانِ",
+     "kosong": true
+    },
+    {
+     "dhamir": "هُنَّ",
+     "arti": "mereka (pr)",
+     "bentuk": "يَفْتَحْنَ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "تَفْتَحُ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "تَفْتَحَانِ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "تَفْتَحِينَ",
+    "يَفْتَحُ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k18",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "Lengkapi tasrif كَتَبَ: amr",
+   "baris": [
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "اُكْتُبْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "اُكْتُبَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "اُكْتُبُوا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "اُكْتُبِي",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "اُكْتُبَا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "اُكْتُبْنَ",
+     "kosong": false
+    }
+   ],
+   "pengecoh": [
+    "تَكْتُبُ",
+    "كَتَبْتَ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k19",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "Lengkapi tasrif كَتَبَ: amr",
+   "baris": [
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "اُكْتُبْ",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "اُكْتُبَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "اُكْتُبُوا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "اُكْتُبِي",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "اُكْتُبَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "اُكْتُبْنَ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "تَكْتُبَانِ",
+    "كَتَبْتُمَا"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k20",
+   "untuk": "kuis",
+   "tipe": "isi-tasrif",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "Lengkapi tasrif جَلَسَ: amr",
+   "baris": [
+    {
+     "dhamir": "أَنْتَ",
+     "arti": "kamu (lk)",
+     "bentuk": "اِجْلِسْ",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (lk)",
+     "bentuk": "اِجْلِسَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُمْ",
+     "arti": "kalian (lk)",
+     "bentuk": "اِجْلِسُوا",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتِ",
+     "arti": "kamu (pr)",
+     "bentuk": "اِجْلِسِي",
+     "kosong": false
+    },
+    {
+     "dhamir": "أَنْتُمَا",
+     "arti": "kalian berdua (pr)",
+     "bentuk": "اِجْلِسَا",
+     "kosong": true
+    },
+    {
+     "dhamir": "أَنْتُنَّ",
+     "arti": "kalian (pr)",
+     "bentuk": "اِجْلِسْنَ",
+     "kosong": true
+    }
+   ],
+   "pengecoh": [
+    "تَجْلِسَانِ",
+    "تَجْلِسُ"
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k21",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "mudhari"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk fi'il apa?",
+   "pasangan": [
+    {
+     "kiri": "فَتَحَ",
+     "kanan": "madhi",
+     "alasan": "Berakhir fathah, bermakna lampau."
+    },
+    {
+     "kiri": "اُنْصُرْ",
+     "kanan": "amr",
+     "alasan": "Bermakna perintah dan diakhiri sukun."
+    },
+    {
+     "kiri": "نَجْلِسُ",
+     "kanan": "mudhari'",
+     "alasan": "Diawali nun mudhara'ah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k22",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "قَرَأَ",
+     "kanan": "telah membaca",
+     "alasan": "Dibaca qara'a."
+    },
+    {
+     "kiri": "فَتَحَ",
+     "kanan": "telah membuka",
+     "alasan": "Dibaca fataha."
+    },
+    {
+     "kiri": "السُّوقُ",
+     "kanan": "pasar itu",
+     "alasan": "Dibaca as-suuqu."
+    },
+    {
+     "kiri": "الطَّرِيقُ",
+     "kanan": "jalan itu",
+     "alasan": "Dibaca ath-thariiqu."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k23",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "Susun kalimat: \"Saya akan pergi ke pasar.\"",
+   "potongan": [
+    "سَأَذْهَبُ",
+    "إِلَى",
+    "السُّوقِ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "سَـ bermakna akan, أ berarti saya.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k24",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "amr"
+   ],
+   "tanya": "Susun kalimat: \"Jangan duduk di jalan!\"",
+   "potongan": [
+    "لَا",
+    "تَجْلِسْ",
+    "عَلَى",
+    "الطَّرِيقِ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Larangan memakai لَا dan mudhari' yang disukun.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k25",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "قَرَأَ",
+   "pilihan": [
+    {
+     "teks": "telah membaca",
+     "alasan": "قَرَأَ berarti telah membaca."
+    },
+    {
+     "teks": "jalan itu",
+     "alasan": "Itu arti الطَّرِيقُ."
+    },
+    {
+     "teks": "sedang duduk",
+     "alasan": "Itu arti يَجْلِسُ."
+    },
+    {
+     "teks": "telah membuka",
+     "alasan": "Itu arti فَتَحَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k26",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "فَتَحَ",
+   "pilihan": [
+    {
+     "teks": "telah membuka",
+     "alasan": "فَتَحَ berarti telah membuka."
+    },
+    {
+     "teks": "telah membaca",
+     "alasan": "Itu arti قَرَأَ."
+    },
+    {
+     "teks": "sedang duduk",
+     "alasan": "Itu arti يَجْلِسُ."
+    },
+    {
+     "teks": "pasar itu",
+     "alasan": "Itu arti السُّوقُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k27",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "السُّوقُ",
+   "pilihan": [
+    {
+     "teks": "pasar itu",
+     "alasan": "السُّوقُ berarti pasar itu."
+    },
+    {
+     "teks": "jalan itu",
+     "alasan": "Itu arti الطَّرِيقُ."
+    },
+    {
+     "teks": "duduklah",
+     "alasan": "Itu arti اِجْلِسْ."
+    },
+    {
+     "teks": "sedang menulis",
+     "alasan": "Itu arti يَكْتُبُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k28",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "الطَّرِيقُ",
+   "pilihan": [
+    {
+     "teks": "jalan itu",
+     "alasan": "الطَّرِيقُ berarti jalan itu."
+    },
+    {
+     "teks": "telah membuka",
+     "alasan": "Itu arti فَتَحَ."
+    },
+    {
+     "teks": "sedang duduk",
+     "alasan": "Itu arti يَجْلِسُ."
+    },
+    {
+     "teks": "duduklah",
+     "alasan": "Itu arti اِجْلِسْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "يَكْتُبُ",
+   "pilihan": [
+    {
+     "teks": "sedang menulis",
+     "alasan": "يَكْتُبُ berarti sedang menulis."
+    },
+    {
+     "teks": "duduklah",
+     "alasan": "Itu arti اِجْلِسْ."
+    },
+    {
+     "teks": "telah membaca",
+     "alasan": "Itu arti قَرَأَ."
+    },
+    {
+     "teks": "telah membuka",
+     "alasan": "Itu arti فَتَحَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "يَجْلِسُ",
+   "pilihan": [
+    {
+     "teks": "sedang duduk",
+     "alasan": "يَجْلِسُ berarti sedang duduk."
+    },
+    {
+     "teks": "duduklah",
+     "alasan": "Itu arti اِجْلِسْ."
+    },
+    {
+     "teks": "pasar itu",
+     "alasan": "Itu arti السُّوقُ."
+    },
+    {
+     "teks": "sedang menulis",
+     "alasan": "Itu arti يَكْتُبُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L07-k31",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-07"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "اِجْلِسْ",
+   "pilihan": [
+    {
+     "teks": "duduklah",
+     "alasan": "اِجْلِسْ berarti duduklah."
+    },
+    {
+     "teks": "telah membaca",
+     "alasan": "Itu arti قَرَأَ."
+    },
+    {
+     "teks": "sedang duduk",
+     "alasan": "Itu arti يَجْلِسُ."
+    },
+    {
+     "teks": "jalan itu",
+     "alasan": "Itu arti الطَّرِيقُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Awalan**: أ ن ي ت",
+    "يَكْتُبُ"
+   ],
+   [
+    "**Dua orang**: انِ",
+    "يَكْتُبَانِ"
+   ],
+   [
+    "**Banyak lk**: ونَ",
+    "يَكْتُبُونَ"
+   ],
+   [
+    "**Banyak pr**: نَ",
+    "يَكْتُبْنَ"
+   ],
+   [
+    "**Amr**: buang ta, sukunkan",
+    "اُكْتُبْ"
+   ],
+   [
+    "**Larangan**: لَا + sukun",
+    "لَا تَكْتُبْ"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,2010 @@
+{
+ "istilah": [
+  {
+   "nama": "'adad",
+   "ar": "عَدَدٌ",
+   "arti": "Bilangan.",
+   "level": 20
+  },
+  {
+   "nama": "ajwaf",
+   "ar": "أَجْوَفُ",
+   "arti": "Fi'il yang huruf tengah akarnya huruf illat, seperti قَالَ.",
+   "level": 18
+  },
+  {
+   "nama": "akar kata",
+   "ar": "جَذْرٌ",
+   "arti": "Huruf-huruf dasar pembentuk kata, umumnya tiga huruf.",
+   "level": 10
+  },
+  {
+   "nama": "al-af'al al-khamsah",
+   "ar": "الْأَفْعَالُ الْخَمْسَةُ",
+   "arti": "Lima bentuk mudhari' yang tanda rafa'nya tetapnya nun.",
+   "level": 12
+  },
+  {
+   "nama": "al-asma' al-khamsah",
+   "ar": "الْأَسْمَاءُ الْخَمْسَةُ",
+   "arti": "Lima isim yang i'rabnya dengan wau, alif, dan ya.",
+   "level": 12
+  },
+  {
+   "nama": "alif lam qamariyah",
+   "ar": "لَامٌ قَمَرِيَّةٌ",
+   "arti": "Lam pada ال yang dibaca jelas, seperti pada الْقَمَرُ.",
+   "level": 1
+  },
+  {
+   "nama": "alif lam syamsiyah",
+   "ar": "لَامٌ شَمْسِيَّةٌ",
+   "arti": "Lam pada ال yang melebur ke huruf sesudahnya, seperti pada الشَّمْسُ.",
+   "level": 1
+  },
+  {
+   "nama": "alif maqshurah",
+   "ar": "أَلِفٌ مَقْصُورَةٌ",
+   "arti": "Bunyi aa di akhir kata. Sering ditulis ى tanpa titik, seperti pada إِلَى.",
+   "level": 1
+  },
+  {
+   "nama": "'athaf",
+   "ar": "عَطْفٌ",
+   "arti": "Penyambungan dua kata atau kalimat dengan huruf penghubung.",
+   "level": 15
+  },
+  {
+   "nama": "badal",
+   "ar": "بَدَلٌ",
+   "arti": "Kata pengganti yang menjelaskan kata sebelumnya.",
+   "level": 15
+  },
+  {
+   "nama": "dhamir",
+   "ar": "ضَمِيرٌ",
+   "arti": "Kata ganti.",
+   "level": 4
+  },
+  {
+   "nama": "dhammah",
+   "ar": "ضَمَّةٌ",
+   "arti": "Wau kecil di atas huruf, berbunyi u.",
+   "level": 1
+  },
+  {
+   "nama": "dzamm",
+   "ar": "ذَمٌّ",
+   "arti": "Celaan, misalnya dengan بِئْسَ.",
+   "level": 22
+  },
+  {
+   "nama": "fa'il",
+   "ar": "فَاعِلٌ",
+   "arti": "Pelaku, isim marfu' setelah fi'il ma'lum.",
+   "level": 8
+  },
+  {
+   "nama": "fathah",
+   "ar": "فَتْحَةٌ",
+   "arti": "Garis di atas huruf, berbunyi a.",
+   "level": 1
+  },
+  {
+   "nama": "fi mahalli",
+   "ar": "فِي مَحَلِّ",
+   "arti": "Menempati kedudukan i'rab tertentu tanpa perubahan harakat.",
+   "level": 12
+  },
+  {
+   "nama": "fi'il",
+   "ar": "فِعْلٌ",
+   "arti": "Kata kerja.",
+   "level": 2
+  },
+  {
+   "nama": "fi'il amr",
+   "ar": "فِعْلُ أَمْرٍ",
+   "arti": "Kata kerja perintah.",
+   "level": 7
+  },
+  {
+   "nama": "fi'il madhi",
+   "ar": "فِعْلٌ مَاضٍ",
+   "arti": "Kata kerja untuk perbuatan yang sudah terjadi.",
+   "level": 6
+  },
+  {
+   "nama": "fi'il mudhari'",
+   "ar": "فِعْلٌ مُضَارِعٌ",
+   "arti": "Kata kerja untuk perbuatan yang sedang atau akan terjadi.",
+   "level": 7
+  },
+  {
+   "nama": "ghaib",
+   "ar": "غَائِبٌ",
+   "arti": "Orang ketiga: dia, mereka.",
+   "level": 4
+  },
+  {
+   "nama": "hal",
+   "ar": "حَالٌ",
+   "arti": "Isim manshub yang menjelaskan keadaan saat perbuatan terjadi.",
+   "level": 16
+  },
+  {
+   "nama": "hamzah qatha'",
+   "ar": "هَمْزَةُ الْقَطْعِ",
+   "arti": "Hamzah yang selalu dibaca, ditulis dengan kepala hamzah.",
+   "level": 1
+  },
+  {
+   "nama": "hamzah washal",
+   "ar": "هَمْزَةُ الْوَصْلِ",
+   "arti": "Hamzah di awal kata yang gugur jika didahului bacaan lain.",
+   "level": 1
+  },
+  {
+   "nama": "harakat",
+   "ar": "حَرَكَةٌ",
+   "arti": "Tanda bunyi pendek pada huruf: fathah, kasrah, dhammah.",
+   "level": 1
+  },
+  {
+   "nama": "harf",
+   "ar": "حَرْفٌ",
+   "arti": "Kata tugas yang maknanya baru jelas bersama kata lain.",
+   "level": 2
+  },
+  {
+   "nama": "huruf illat",
+   "ar": "حَرْفُ عِلَّةٍ",
+   "arti": "Wau, ya, dan alif, yang bentuknya mudah berubah.",
+   "level": 18
+  },
+  {
+   "nama": "huruf jar",
+   "ar": "حَرْفُ جَرٍّ",
+   "arti": "Harf yang menjarkan isim sesudahnya.",
+   "level": 9
+  },
+  {
+   "nama": "i'lal",
+   "ar": "إِعْلَالٌ",
+   "arti": "Perubahan huruf illat dengan diganti, dipindah harakatnya, atau dibuang.",
+   "level": 18
+  },
+  {
+   "nama": "i'rab",
+   "ar": "إِعْرَابٌ",
+   "arti": "Perubahan akhir kata karena kedudukannya dalam kalimat.",
+   "level": 11
+  },
+  {
+   "nama": "i'tiradhiyah",
+   "ar": "جُمْلَةٌ اِعْتِرَاضِيَّةٌ",
+   "arti": "Kalimat sisipan di tengah kalimat lain.",
+   "level": 23
+  },
+  {
+   "nama": "ibtida'iyah",
+   "ar": "جُمْلَةٌ اِبْتِدَائِيَّةٌ",
+   "arti": "Kalimat pembuka, tidak punya kedudukan i'rab.",
+   "level": 23
+  },
+  {
+   "nama": "idgham",
+   "ar": "إِدْغَامٌ",
+   "arti": "Peleburan dua huruf menjadi satu huruf bertasydid.",
+   "level": 18
+  },
+  {
+   "nama": "idhafah",
+   "ar": "إِضَافَةٌ",
+   "arti": "Penyandaran satu isim kepada isim lain.",
+   "level": 9
+  },
+  {
+   "nama": "isim",
+   "ar": "اِسْمٌ",
+   "arti": "Kata benda, termasuk nama, sifat, dan kata ganti.",
+   "level": 2
+  },
+  {
+   "nama": "isim alat",
+   "ar": "اِسْمُ آلَةٍ",
+   "arti": "Isim untuk alat, seperti مِفْتَاحٌ.",
+   "level": 19
+  },
+  {
+   "nama": "isim fa'il",
+   "ar": "اِسْمُ فَاعِلٍ",
+   "arti": "Isim yang menunjukkan pelaku, seperti كَاتِبٌ.",
+   "level": 19
+  },
+  {
+   "nama": "isim inna",
+   "ar": "اِسْمُ إِنَّ",
+   "arti": "Asalnya mubtada, dinashabkan oleh إِنَّ dan saudaranya.",
+   "level": 13
+  },
+  {
+   "nama": "isim isyarah",
+   "ar": "اِسْمُ إِشَارَةٍ",
+   "arti": "Kata tunjuk.",
+   "level": 4
+  },
+  {
+   "nama": "isim kana",
+   "ar": "اِسْمُ كَانَ",
+   "arti": "Asalnya mubtada, tetap rafa' setelah كَانَ dan saudaranya.",
+   "level": 13
+  },
+  {
+   "nama": "isim maf'ul",
+   "ar": "اِسْمُ مَفْعُولٍ",
+   "arti": "Isim yang menunjukkan yang dikenai perbuatan, seperti مَكْتُوبٌ.",
+   "level": 19
+  },
+  {
+   "nama": "isim makan",
+   "ar": "اِسْمُ مَكَانٍ",
+   "arti": "Isim untuk tempat terjadinya perbuatan.",
+   "level": 19
+  },
+  {
+   "nama": "isim musytaq",
+   "ar": "اِسْمٌ مُشْتَقٌّ",
+   "arti": "Isim yang dibentuk dari akar fi'il.",
+   "level": 19
+  },
+  {
+   "nama": "isim tafdhil",
+   "ar": "اِسْمُ تَفْضِيلٍ",
+   "arti": "Isim yang bermakna lebih atau paling.",
+   "level": 19
+  },
+  {
+   "nama": "isim zaman",
+   "ar": "اِسْمُ زَمَانٍ",
+   "arti": "Isim untuk waktu terjadinya perbuatan.",
+   "level": 19
+  },
+  {
+   "nama": "istitsna'",
+   "ar": "اِسْتِثْنَاءٌ",
+   "arti": "Pengecualian.",
+   "level": 16
+  },
+  {
+   "nama": "jamak muannats salim",
+   "ar": "جَمْعُ مُؤَنَّثٍ سَالِمٌ",
+   "arti": "Jamak dengan akhiran اتٌ.",
+   "level": 3
+  },
+  {
+   "nama": "jamak mudzakkar salim",
+   "ar": "جَمْعُ مُذَكَّرٍ سَالِمٌ",
+   "arti": "Jamak dengan akhiran ونَ atau ينَ.",
+   "level": 3
+  },
+  {
+   "nama": "jamak taksir",
+   "ar": "جَمْعُ تَكْسِيرٍ",
+   "arti": "Jamak yang susunan mufradnya berubah.",
+   "level": 3
+  },
+  {
+   "nama": "jar",
+   "ar": "جَرٌّ",
+   "arti": "Hukum i'rab setelah huruf jar atau idhafah. Tanda aslinya kasrah.",
+   "level": 9
+  },
+  {
+   "nama": "jazm",
+   "ar": "جَزْمٌ",
+   "arti": "Hukum i'rab khusus fi'il mudhari'. Tanda aslinya sukun.",
+   "level": 11
+  },
+  {
+   "nama": "jumlah fi'liyah",
+   "ar": "جُمْلَةٌ فِعْلِيَّةٌ",
+   "arti": "Kalimat yang diawali fi'il.",
+   "level": 8
+  },
+  {
+   "nama": "jumlah ismiyah",
+   "ar": "جُمْلَةٌ اِسْمِيَّةٌ",
+   "arti": "Kalimat yang diawali isim.",
+   "level": 5
+  },
+  {
+   "nama": "kasrah",
+   "ar": "كَسْرَةٌ",
+   "arti": "Garis di bawah huruf, berbunyi i.",
+   "level": 1
+  },
+  {
+   "nama": "khabar",
+   "ar": "خَبَرٌ",
+   "arti": "Bagian yang menerangkan mubtada.",
+   "level": 5
+  },
+  {
+   "nama": "khabar inna",
+   "ar": "خَبَرُ إِنَّ",
+   "arti": "Khabar yang tetap rafa' setelah إِنَّ dan saudaranya.",
+   "level": 13
+  },
+  {
+   "nama": "khabar kana",
+   "ar": "خَبَرُ كَانَ",
+   "arti": "Khabar yang dinashabkan oleh كَانَ dan saudaranya.",
+   "level": 13
+  },
+  {
+   "nama": "lafif",
+   "ar": "لَفِيفٌ",
+   "arti": "Fi'il yang akarnya memuat dua huruf illat.",
+   "level": 18
+  },
+  {
+   "nama": "lazim",
+   "ar": "لَازِمٌ",
+   "arti": "Fi'il yang tidak memerlukan maf'ul bih.",
+   "level": 8
+  },
+  {
+   "nama": "lin",
+   "ar": "لِينٌ",
+   "arti": "Wau atau ya bersukun setelah fathah, berbunyi au atau ai.",
+   "level": 1
+  },
+  {
+   "nama": "ma'dud",
+   "ar": "مَعْدُودٌ",
+   "arti": "Benda yang dihitung oleh bilangan.",
+   "level": 20
+  },
+  {
+   "nama": "ma'lum",
+   "ar": "مَعْلُومٌ",
+   "arti": "Bentuk aktif: pelakunya disebut.",
+   "level": 14
+  },
+  {
+   "nama": "ma'rifah",
+   "ar": "مَعْرِفَةٌ",
+   "arti": "Isim yang sudah tertentu.",
+   "level": 5
+  },
+  {
+   "nama": "ma'thuf",
+   "ar": "مَعْطُوفٌ",
+   "arti": "Kata setelah huruf 'athaf, mengikuti i'rab kata sebelumnya.",
+   "level": 15
+  },
+  {
+   "nama": "mabni",
+   "ar": "مَبْنِيٌّ",
+   "arti": "Kata yang akhirnya tetap, apa pun kedudukannya.",
+   "level": 5
+  },
+  {
+   "nama": "mad",
+   "ar": "مَدٌّ",
+   "arti": "Bacaan panjang dengan alif, wau, atau ya.",
+   "level": 1
+  },
+  {
+   "nama": "madh",
+   "ar": "مَدْحٌ",
+   "arti": "Pujian, misalnya dengan نِعْمَ.",
+   "level": 22
+  },
+  {
+   "nama": "maf'ul bih",
+   "ar": "مَفْعُولٌ بِهِ",
+   "arti": "Sasaran perbuatan, berhukum nashab.",
+   "level": 8
+  },
+  {
+   "nama": "maf'ul fih",
+   "ar": "مَفْعُولٌ فِيهِ",
+   "arti": "Keterangan waktu atau tempat, disebut juga zharaf.",
+   "level": 16
+  },
+  {
+   "nama": "maf'ul li ajlih",
+   "ar": "مَفْعُولٌ لِأَجْلِهِ",
+   "arti": "Mashdar yang menjelaskan sebab.",
+   "level": 16
+  },
+  {
+   "nama": "maf'ul ma'ah",
+   "ar": "مَفْعُولٌ مَعَهُ",
+   "arti": "Isim setelah wau yang bermakna bersama.",
+   "level": 16
+  },
+  {
+   "nama": "maf'ul muthlaq",
+   "ar": "مَفْعُولٌ مُطْلَقٌ",
+   "arti": "Mashdar yang seakar dengan fi'ilnya.",
+   "level": 16
+  },
+  {
+   "nama": "mahmuz",
+   "ar": "مَهْمُوزٌ",
+   "arti": "Fi'il yang akarnya memuat hamzah.",
+   "level": 18
+  },
+  {
+   "nama": "majhul",
+   "ar": "مَجْهُولٌ",
+   "arti": "Bentuk pasif: pelakunya tidak disebut.",
+   "level": 14
+  },
+  {
+   "nama": "majrur",
+   "ar": "مَجْرُورٌ",
+   "arti": "Isim yang berhukum jar.",
+   "level": 9
+  },
+  {
+   "nama": "makhsus",
+   "ar": "مَخْصُوصٌ",
+   "arti": "Yang dipuji atau dicela secara khusus.",
+   "level": 22
+  },
+  {
+   "nama": "mamnu' minash sharf",
+   "ar": "مَمْنُوعٌ مِنَ الصَّرْفِ",
+   "arti": "Isim yang tidak bertanwin dan jarnya dengan fathah.",
+   "level": 21
+  },
+  {
+   "nama": "man'ut",
+   "ar": "مَنْعُوتٌ",
+   "arti": "Kata yang disifati.",
+   "level": 15
+  },
+  {
+   "nama": "mashdar",
+   "ar": "مَصْدَرٌ",
+   "arti": "Isim yang menunjukkan perbuatan tanpa waktu.",
+   "level": 10
+  },
+  {
+   "nama": "mazid",
+   "ar": "مَزِيدٌ",
+   "arti": "Fi'il yang mendapat huruf tambahan.",
+   "level": 17
+  },
+  {
+   "nama": "mitsal",
+   "ar": "مِثَالٌ",
+   "arti": "Fi'il yang huruf pertama akarnya huruf illat.",
+   "level": 18
+  },
+  {
+   "nama": "mu'rab",
+   "ar": "مُعْرَبٌ",
+   "arti": "Kata yang akhirnya berubah sesuai kedudukan.",
+   "level": 12
+  },
+  {
+   "nama": "mu'tal",
+   "ar": "مُعْتَلٌّ",
+   "arti": "Fi'il yang akarnya memuat huruf illat.",
+   "level": 18
+  },
+  {
+   "nama": "muannats",
+   "ar": "مُؤَنَّثٌ",
+   "arti": "Jenis perempuan.",
+   "level": 3
+  },
+  {
+   "nama": "mubtada",
+   "ar": "مُبْتَدَأٌ",
+   "arti": "Isim marfu' yang diterangkan dalam jumlah ismiyah.",
+   "level": 5
+  },
+  {
+   "nama": "mudha'af",
+   "ar": "مُضَاعَفٌ",
+   "arti": "Fi'il yang dua huruf akarnya kembar.",
+   "level": 18
+  },
+  {
+   "nama": "mudhaf",
+   "ar": "مُضَافٌ",
+   "arti": "Isim pertama dalam idhafah.",
+   "level": 9
+  },
+  {
+   "nama": "mudhaf ilaih",
+   "ar": "مُضَافٌ إِلَيْهِ",
+   "arti": "Isim kedua dalam idhafah, selalu jar.",
+   "level": 9
+  },
+  {
+   "nama": "mudzakkar",
+   "ar": "مُذَكَّرٌ",
+   "arti": "Jenis laki-laki.",
+   "level": 3
+  },
+  {
+   "nama": "mufrad",
+   "ar": "مُفْرَدٌ",
+   "arti": "Bentuk satu.",
+   "level": 3
+  },
+  {
+   "nama": "mukhathab",
+   "ar": "مُخَاطَبٌ",
+   "arti": "Orang kedua: kamu, kalian.",
+   "level": 4
+  },
+  {
+   "nama": "munada",
+   "ar": "مُنَادًى",
+   "arti": "Yang dipanggil.",
+   "level": 16
+  },
+  {
+   "nama": "muqaddarah",
+   "ar": "مُقَدَّرَةٌ",
+   "arti": "Tanda i'rab yang dikira-kirakan karena tidak bisa tampak.",
+   "level": 11
+  },
+  {
+   "nama": "mustatir",
+   "ar": "مُسْتَتِرٌ",
+   "arti": "Dhamir pelaku yang tersimpan, tidak ditulis.",
+   "level": 8
+  },
+  {
+   "nama": "mustatsna",
+   "ar": "مُسْتَثْنًى",
+   "arti": "Yang dikecualikan, terletak setelah إِلَّا.",
+   "level": 16
+  },
+  {
+   "nama": "muta'addi",
+   "ar": "مُتَعَدٍّ",
+   "arti": "Fi'il yang memerlukan maf'ul bih.",
+   "level": 8
+  },
+  {
+   "nama": "mutakallim",
+   "ar": "مُتَكَلِّمٌ",
+   "arti": "Orang pertama: saya, kami.",
+   "level": 4
+  },
+  {
+   "nama": "mutsanna",
+   "ar": "مُثَنًّى",
+   "arti": "Bentuk dua.",
+   "level": 3
+  },
+  {
+   "nama": "na'at",
+   "ar": "نَعْتٌ",
+   "arti": "Kata sifat yang mengikuti kata sebelumnya.",
+   "level": 15
+  },
+  {
+   "nama": "na'ibul fa'il",
+   "ar": "نَائِبُ الْفَاعِلِ",
+   "arti": "Pengganti fa'il dalam kalimat pasif, berhukum rafa'.",
+   "level": 14
+  },
+  {
+   "nama": "nahwu",
+   "ar": "نَحْوٌ",
+   "arti": "Ilmu tentang keadaan akhir kata dan susunannya dalam kalimat.",
+   "level": 1
+  },
+  {
+   "nama": "nakirah",
+   "ar": "نَكِرَةٌ",
+   "arti": "Isim yang belum tertentu.",
+   "level": 5
+  },
+  {
+   "nama": "naqish",
+   "ar": "نَاقِصٌ",
+   "arti": "Fi'il yang huruf akhir akarnya huruf illat.",
+   "level": 18
+  },
+  {
+   "nama": "nashab",
+   "ar": "نَصْبٌ",
+   "arti": "Hukum i'rab untuk pelengkap. Tanda aslinya fathah.",
+   "level": 8
+  },
+  {
+   "nama": "nawasikh",
+   "ar": "نَوَاسِخُ",
+   "arti": "Kata yang mengubah i'rab mubtada dan khabar.",
+   "level": 13
+  },
+  {
+   "nama": "qasam",
+   "ar": "قَسَمٌ",
+   "arti": "Sumpah.",
+   "level": 22
+  },
+  {
+   "nama": "rafa'",
+   "ar": "رَفْعٌ",
+   "arti": "Hukum i'rab untuk pokok kalimat. Tanda aslinya dhammah.",
+   "level": 5
+  },
+  {
+   "nama": "shahih",
+   "ar": "صَحِيحٌ",
+   "arti": "Kata yang akarnya tidak memuat huruf illat.",
+   "level": 10
+  },
+  {
+   "nama": "shighat mubalaghah",
+   "ar": "صِيغَةُ مُبَالَغَةٍ",
+   "arti": "Bentuk yang bermakna sangat atau sering.",
+   "level": 19
+  },
+  {
+   "nama": "shorof",
+   "ar": "صَرْفٌ",
+   "arti": "Ilmu tentang bentuk kata dan perubahannya. Ditulis juga sharaf.",
+   "level": 1
+  },
+  {
+   "nama": "sifat musyabbahah",
+   "ar": "صِفَةٌ مُشَبَّهَةٌ",
+   "arti": "Isim yang menunjukkan sifat menetap.",
+   "level": 19
+  },
+  {
+   "nama": "sukun",
+   "ar": "سُكُونٌ",
+   "arti": "Tanda huruf mati, tanpa bunyi a, i, u.",
+   "level": 1
+  },
+  {
+   "nama": "ta marbuthah",
+   "ar": "تَاءٌ مَرْبُوطَةٌ",
+   "arti": "Huruf ة di akhir isim. Dibaca t saat bersambung dan h saat berhenti.",
+   "level": 1
+  },
+  {
+   "nama": "ta'ajjub",
+   "ar": "تَعَجُّبٌ",
+   "arti": "Ungkapan kagum.",
+   "level": 22
+  },
+  {
+   "nama": "tafsiriyah",
+   "ar": "جُمْلَةٌ تَفْسِيرِيَّةٌ",
+   "arti": "Kalimat penjelas.",
+   "level": 23
+  },
+  {
+   "nama": "tamyiz",
+   "ar": "تَمْيِيزٌ",
+   "arti": "Isim manshub yang menghilangkan kesamaran.",
+   "level": 16
+  },
+  {
+   "nama": "tanwin",
+   "ar": "تَنْوِينٌ",
+   "arti": "Bunyi n mati di akhir isim, ditulis dengan harakat rangkap.",
+   "level": 1
+  },
+  {
+   "nama": "tasrif istilahi",
+   "ar": "تَصْرِيفٌ اِصْطِلَاحِيٌّ",
+   "arti": "Perubahan satu akar menjadi berbagai bentuk kata.",
+   "level": 10
+  },
+  {
+   "nama": "tasydid",
+   "ar": "تَشْدِيدٌ",
+   "arti": "Tanda huruf ganda. Disebut juga syaddah.",
+   "level": 1
+  },
+  {
+   "nama": "taukid",
+   "ar": "تَوْكِيدٌ",
+   "arti": "Penegasan kata sebelumnya.",
+   "level": 15
+  },
+  {
+   "nama": "tawabi'",
+   "ar": "تَوَابِعُ",
+   "arti": "Kata-kata yang i'rabnya mengikuti kata sebelumnya.",
+   "level": 15
+  },
+  {
+   "nama": "tsulatsi mujarrad",
+   "ar": "ثُلَاثِيٌّ مُجَرَّدٌ",
+   "arti": "Fi'il yang hanya berisi tiga huruf asli.",
+   "level": 10
+  },
+  {
+   "nama": "uslub syarat",
+   "ar": "أُسْلُوبُ شَرْطٍ",
+   "arti": "Susunan kalimat bersyarat.",
+   "level": 22
+  },
+  {
+   "nama": "waqaf",
+   "ar": "وَقْفٌ",
+   "arti": "Berhenti membaca di akhir kata.",
+   "level": 1
+  },
+  {
+   "nama": "wazan",
+   "ar": "وَزْنٌ",
+   "arti": "Pola kata dengan lambang ف ع ل.",
+   "level": 10
+  }
+ ],
+ "kosakata": [
+  {
+   "ar": "كَتَبَ",
+   "baca": "kataba",
+   "arti": "dia (laki-laki) telah menulis",
+   "level": 1
+  },
+  {
+   "ar": "قَلَمٌ",
+   "baca": "qalamun",
+   "arti": "pena",
+   "level": 1
+  },
+  {
+   "ar": "كِتَابٌ",
+   "baca": "kitaabun",
+   "arti": "buku",
+   "level": 1
+  },
+  {
+   "ar": "بَيْتٌ",
+   "baca": "baitun",
+   "arti": "rumah",
+   "level": 1
+  },
+  {
+   "ar": "مُسْلِمٌ",
+   "baca": "muslimun",
+   "arti": "seorang muslim",
+   "level": 1
+  },
+  {
+   "ar": "مُعَلِّمٌ",
+   "baca": "mu'allimun",
+   "arti": "guru",
+   "level": 1
+  },
+  {
+   "ar": "مَدْرَسَةٌ",
+   "baca": "madrasatun",
+   "arti": "sekolah",
+   "level": 1
+  },
+  {
+   "ar": "يَقُولُ",
+   "baca": "yaquulu",
+   "arti": "dia (laki-laki) berkata",
+   "level": 1
+  },
+  {
+   "ar": "الْقَمَرُ",
+   "baca": "al-qamaru",
+   "arti": "bulan",
+   "level": 1
+  },
+  {
+   "ar": "الشَّمْسُ",
+   "baca": "asy-syamsu",
+   "arti": "matahari",
+   "level": 1
+  },
+  {
+   "ar": "مِنْ",
+   "baca": "min",
+   "arti": "dari",
+   "level": 1
+  },
+  {
+   "ar": "فِي",
+   "baca": "fii",
+   "arti": "di, di dalam",
+   "level": 1
+  },
+  {
+   "ar": "إِلَى",
+   "baca": "ilaa",
+   "arti": "ke",
+   "level": 1
+  },
+  {
+   "ar": "عِلْمٌ",
+   "baca": "'ilmun",
+   "arti": "ilmu",
+   "level": 1
+  },
+  {
+   "ar": "عَلِمَ",
+   "baca": "'alima",
+   "arti": "dia telah mengetahui",
+   "level": 1
+  },
+  {
+   "ar": "عَلَّمَ",
+   "baca": "'allama",
+   "arti": "dia telah mengajarkan",
+   "level": 1
+  },
+  {
+   "ar": "عَلَمٌ",
+   "baca": "'alamun",
+   "arti": "bendera",
+   "level": 1
+  },
+  {
+   "ar": "دَرَسَ",
+   "baca": "darasa",
+   "arti": "dia telah belajar",
+   "level": 1
+  },
+  {
+   "ar": "دَرَّسَ",
+   "baca": "darrasa",
+   "arti": "dia telah mengajar",
+   "level": 1
+  },
+  {
+   "ar": "قَالَ",
+   "baca": "qaala",
+   "arti": "dia telah berkata",
+   "level": 1
+  },
+  {
+   "ar": "قِيلَ",
+   "baca": "qiila",
+   "arti": "dikatakan",
+   "level": 1
+  },
+  {
+   "ar": "قُلْ",
+   "baca": "qul",
+   "arti": "katakanlah",
+   "level": 1
+  },
+  {
+   "ar": "اُكْتُبْ",
+   "baca": "uktub",
+   "arti": "tulislah",
+   "level": 1
+  },
+  {
+   "ar": "كُتِبَ",
+   "baca": "kutiba",
+   "arti": "telah ditulis",
+   "level": 1
+  },
+  {
+   "ar": "أَكَلَ",
+   "baca": "akala",
+   "arti": "dia telah makan",
+   "level": 1
+  },
+  {
+   "ar": "فَهِمَ",
+   "baca": "fahima",
+   "arti": "dia telah memahami",
+   "level": 1
+  },
+  {
+   "ar": "شَرِبَ",
+   "baca": "syariba",
+   "arti": "dia telah minum",
+   "level": 1
+  },
+  {
+   "ar": "يَوْمٌ",
+   "baca": "yaumun",
+   "arti": "hari",
+   "level": 1
+  },
+  {
+   "ar": "رَبٌّ",
+   "baca": "rabbun",
+   "arti": "Tuhan, pemilik",
+   "level": 1
+  },
+  {
+   "ar": "رَجُلٌ",
+   "baca": "rajulun",
+   "arti": "laki-laki",
+   "level": 1
+  },
+  {
+   "ar": "نُورٌ",
+   "baca": "nuurun",
+   "arti": "cahaya",
+   "level": 1
+  },
+  {
+   "ar": "الْمَسْجِدُ",
+   "baca": "al-masjidu",
+   "arti": "masjid itu",
+   "level": 2
+  },
+  {
+   "ar": "وَلَدٌ",
+   "baca": "waladun",
+   "arti": "anak laki-laki",
+   "level": 2
+  },
+  {
+   "ar": "ذَهَبَ",
+   "baca": "dzahaba",
+   "arti": "telah pergi",
+   "level": 2
+  },
+  {
+   "ar": "خَرَجَ",
+   "baca": "kharaja",
+   "arti": "telah keluar",
+   "level": 2
+  },
+  {
+   "ar": "جَلَسَ",
+   "baca": "jalasa",
+   "arti": "telah duduk",
+   "level": 2
+  },
+  {
+   "ar": "كَبِيرٌ",
+   "baca": "kabiirun",
+   "arti": "besar",
+   "level": 2
+  },
+  {
+   "ar": "جَمِيلٌ",
+   "baca": "jamiilun",
+   "arti": "indah",
+   "level": 2
+  },
+  {
+   "ar": "عَلَى",
+   "baca": "'alaa",
+   "arti": "di atas",
+   "level": 2
+  },
+  {
+   "ar": "هَلْ",
+   "baca": "hal",
+   "arti": "apakah",
+   "level": 2
+  },
+  {
+   "ar": "سَيَّارَةٌ",
+   "baca": "sayyaaratun",
+   "arti": "mobil",
+   "level": 3
+  },
+  {
+   "ar": "بَابٌ",
+   "baca": "baabun",
+   "arti": "pintu",
+   "level": 3
+  },
+  {
+   "ar": "طَالِبٌ",
+   "baca": "thaalibun",
+   "arti": "siswa",
+   "level": 3
+  },
+  {
+   "ar": "طَالِبَةٌ",
+   "baca": "thaalibatun",
+   "arti": "siswi",
+   "level": 3
+  },
+  {
+   "ar": "كُتُبٌ",
+   "baca": "kutubun",
+   "arti": "buku-buku",
+   "level": 3
+  },
+  {
+   "ar": "أَقْلَامٌ",
+   "baca": "aqlaamun",
+   "arti": "pena-pena",
+   "level": 3
+  },
+  {
+   "ar": "رِجَالٌ",
+   "baca": "rijaalun",
+   "arti": "para laki-laki",
+   "level": 3
+  },
+  {
+   "ar": "صَادِقٌ",
+   "baca": "shaadiqun",
+   "arti": "jujur",
+   "level": 3
+  },
+  {
+   "ar": "حَاضِرٌ",
+   "baca": "haadhirun",
+   "arti": "hadir",
+   "level": 3
+  },
+  {
+   "ar": "مُجْتَهِدٌ",
+   "baca": "mujtahidun",
+   "arti": "rajin",
+   "level": 3
+  },
+  {
+   "ar": "هَذَا",
+   "baca": "haadzaa",
+   "arti": "ini (lk)",
+   "level": 4
+  },
+  {
+   "ar": "هَذِهِ",
+   "baca": "haadzihi",
+   "arti": "ini (pr)",
+   "level": 4
+  },
+  {
+   "ar": "ذَلِكَ",
+   "baca": "dzaalika",
+   "arti": "itu (lk)",
+   "level": 4
+  },
+  {
+   "ar": "تِلْكَ",
+   "baca": "tilka",
+   "arti": "itu (pr)",
+   "level": 4
+  },
+  {
+   "ar": "هَؤُلَاءِ",
+   "baca": "haa'ulaa'i",
+   "arti": "mereka ini",
+   "level": 4
+  },
+  {
+   "ar": "أُولَئِكَ",
+   "baca": "ulaa'ika",
+   "arti": "mereka itu",
+   "level": 4
+  },
+  {
+   "ar": "نَصَرَ",
+   "baca": "nashara",
+   "arti": "telah menolong",
+   "level": 4
+  },
+  {
+   "ar": "لَكَ",
+   "baca": "laka",
+   "arti": "untukmu",
+   "level": 4
+  },
+  {
+   "ar": "جَدِيدٌ",
+   "baca": "jadiidun",
+   "arti": "baru",
+   "level": 5
+  },
+  {
+   "ar": "سَرِيعٌ",
+   "baca": "sarii'un",
+   "arti": "cepat",
+   "level": 5
+  },
+  {
+   "ar": "مُفِيدٌ",
+   "baca": "mufiidun",
+   "arti": "bermanfaat",
+   "level": 5
+  },
+  {
+   "ar": "طَبِيبٌ",
+   "baca": "thabiibun",
+   "arti": "dokter",
+   "level": 5
+  },
+  {
+   "ar": "طُلَّابٌ",
+   "baca": "thullaabun",
+   "arti": "para siswa",
+   "level": 5
+  },
+  {
+   "ar": "طَالِعَةٌ",
+   "baca": "thaali'atun",
+   "arti": "terbit",
+   "level": 5
+  },
+  {
+   "ar": "الدَّرْسُ",
+   "baca": "ad-darsu",
+   "arti": "pelajaran itu",
+   "level": 6
+  },
+  {
+   "ar": "ذَهَبْنَا",
+   "baca": "dzahabnaa",
+   "arti": "kami telah pergi",
+   "level": 6
+  },
+  {
+   "ar": "جَلَسُوا",
+   "baca": "jalasuu",
+   "arti": "mereka telah duduk",
+   "level": 6
+  },
+  {
+   "ar": "قَرَأَ",
+   "baca": "qara'a",
+   "arti": "telah membaca",
+   "level": 7
+  },
+  {
+   "ar": "فَتَحَ",
+   "baca": "fataha",
+   "arti": "telah membuka",
+   "level": 7
+  },
+  {
+   "ar": "السُّوقُ",
+   "baca": "as-suuqu",
+   "arti": "pasar itu",
+   "level": 7
+  },
+  {
+   "ar": "الطَّرِيقُ",
+   "baca": "ath-thariiqu",
+   "arti": "jalan itu",
+   "level": 7
+  },
+  {
+   "ar": "يَكْتُبُ",
+   "baca": "yaktubu",
+   "arti": "sedang menulis",
+   "level": 7
+  },
+  {
+   "ar": "يَجْلِسُ",
+   "baca": "yajlisu",
+   "arti": "sedang duduk",
+   "level": 7
+  },
+  {
+   "ar": "اِجْلِسْ",
+   "baca": "ijlis",
+   "arti": "duduklah",
+   "level": 7
+  },
+  {
+   "ar": "جَاءَ",
+   "baca": "jaa'a",
+   "arti": "telah datang",
+   "level": 8
+  },
+  {
+   "ar": "نَامَ",
+   "baca": "naama",
+   "arti": "telah tidur",
+   "level": 8
+  },
+  {
+   "ar": "تُفَّاحَةٌ",
+   "baca": "tuffaahatun",
+   "arti": "apel",
+   "level": 8
+  },
+  {
+   "ar": "مَاءٌ",
+   "baca": "maa'un",
+   "arti": "air",
+   "level": 8
+  },
+  {
+   "ar": "يَلْعَبُ",
+   "baca": "yal'abu",
+   "arti": "sedang bermain",
+   "level": 8
+  },
+  {
+   "ar": "حَضَرَ",
+   "baca": "hadhara",
+   "arti": "telah hadir",
+   "level": 8
+  },
+  {
+   "ar": "مَكْتَبٌ",
+   "baca": "maktabun",
+   "arti": "meja, kantor",
+   "level": 9
+  },
+  {
+   "ar": "طَاوِلَةٌ",
+   "baca": "thaawilatun",
+   "arti": "meja",
+   "level": 9
+  },
+  {
+   "ar": "قَرْيَةٌ",
+   "baca": "qaryatun",
+   "arti": "desa",
+   "level": 9
+  },
+  {
+   "ar": "عَنْ",
+   "baca": "'an",
+   "arti": "tentang, dari",
+   "level": 9
+  },
+  {
+   "ar": "مَدِينَةٌ",
+   "baca": "madiinatun",
+   "arti": "kota",
+   "level": 9
+  },
+  {
+   "ar": "مِفْتَاحٌ",
+   "baca": "miftaahun",
+   "arti": "kunci",
+   "level": 9
+  },
+  {
+   "ar": "حَدِيقَةٌ",
+   "baca": "hadiiqatun",
+   "arti": "kebun",
+   "level": 9
+  },
+  {
+   "ar": "نَاصِرٌ",
+   "baca": "naashirun",
+   "arti": "penolong",
+   "level": 10
+  },
+  {
+   "ar": "مَنْصُورٌ",
+   "baca": "manshuurun",
+   "arti": "yang ditolong",
+   "level": 10
+  },
+  {
+   "ar": "عَالِمٌ",
+   "baca": "'aalimun",
+   "arti": "orang berilmu",
+   "level": 10
+  },
+  {
+   "ar": "فَقِيرٌ",
+   "baca": "faqiirun",
+   "arti": "orang fakir",
+   "level": 10
+  },
+  {
+   "ar": "مَفْتُوحٌ",
+   "baca": "maftuuhun",
+   "arti": "terbuka",
+   "level": 10
+  },
+  {
+   "ar": "وَاجِبٌ",
+   "baca": "waajibun",
+   "arti": "wajib",
+   "level": 10
+  },
+  {
+   "ar": "ضَرَبَ",
+   "baca": "dharaba",
+   "arti": "telah memukul",
+   "level": 10
+  },
+  {
+   "ar": "حَسُنَ",
+   "baca": "hasuna",
+   "arti": "bagus",
+   "level": 10
+  },
+  {
+   "ar": "رَأَيْتُ",
+   "baca": "ra'aitu",
+   "arti": "saya telah melihat",
+   "level": 11
+  },
+  {
+   "ar": "مُهَنْدِسٌ",
+   "baca": "muhandisun",
+   "arti": "insinyur",
+   "level": 11
+  },
+  {
+   "ar": "مَجَلَّةٌ",
+   "baca": "majallatun",
+   "arti": "majalah",
+   "level": 11
+  },
+  {
+   "ar": "فَتًى",
+   "baca": "fatan",
+   "arti": "pemuda",
+   "level": 11
+  },
+  {
+   "ar": "قَاضٍ",
+   "baca": "qaadhin",
+   "arti": "hakim",
+   "level": 11
+  },
+  {
+   "ar": "كُرَةٌ",
+   "baca": "kuratun",
+   "arti": "bola",
+   "level": 11
+  },
+  {
+   "ar": "لَنْ",
+   "baca": "lan",
+   "arti": "tidak akan",
+   "level": 11
+  },
+  {
+   "ar": "أُرِيدُ",
+   "baca": "uriidu",
+   "arti": "saya ingin",
+   "level": 11
+  },
+  {
+   "ar": "أَبٌ",
+   "baca": "abun",
+   "arti": "ayah",
+   "level": 12
+  },
+  {
+   "ar": "أَخٌ",
+   "baca": "akhun",
+   "arti": "saudara laki-laki",
+   "level": 12
+  },
+  {
+   "ar": "ذُو",
+   "baca": "dzuu",
+   "arti": "pemilik",
+   "level": 12
+  },
+  {
+   "ar": "الَّذِي",
+   "baca": "alladzii",
+   "arti": "yang",
+   "level": 12
+  },
+  {
+   "ar": "أَيْنَ",
+   "baca": "aina",
+   "arti": "di mana",
+   "level": 12
+  },
+  {
+   "ar": "زُرْتُ",
+   "baca": "zurtu",
+   "arti": "saya telah mengunjungi",
+   "level": 12
+  },
+  {
+   "ar": "عَمٌّ",
+   "baca": "'ammun",
+   "arti": "paman",
+   "level": 12
+  },
+  {
+   "ar": "أُمٌّ",
+   "baca": "ummun",
+   "arti": "ibu",
+   "level": 12
+  },
+  {
+   "ar": "بَارِدٌ",
+   "baca": "baaridun",
+   "arti": "dingin",
+   "level": 13
+  },
+  {
+   "ar": "مَرِيضٌ",
+   "baca": "mariidhun",
+   "arti": "orang sakit",
+   "level": 13
+  },
+  {
+   "ar": "وَاسِعٌ",
+   "baca": "waasi'un",
+   "arti": "luas",
+   "level": 13
+  },
+  {
+   "ar": "قَرِيبٌ",
+   "baca": "qariibun",
+   "arti": "dekat",
+   "level": 13
+  },
+  {
+   "ar": "سَهْلٌ",
+   "baca": "sahlun",
+   "arti": "mudah",
+   "level": 13
+  },
+  {
+   "ar": "نَافِعٌ",
+   "baca": "naafi'un",
+   "arti": "bermanfaat",
+   "level": 13
+  },
+  {
+   "ar": "قَصْرٌ",
+   "baca": "qashrun",
+   "arti": "istana",
+   "level": 13
+  },
+  {
+   "ar": "كَرِيمٌ",
+   "baca": "kariimun",
+   "arti": "dermawan",
+   "level": 13
+  },
+  {
+   "ar": "سُرِقَ",
+   "baca": "suriqa",
+   "arti": "telah dicuri",
+   "level": 14
+  },
+  {
+   "ar": "خُبْزٌ",
+   "baca": "khubzun",
+   "arti": "roti",
+   "level": 14
+  },
+  {
+   "ar": "رِسَالَةٌ",
+   "baca": "risaalatun",
+   "arti": "surat",
+   "level": 14
+  },
+  {
+   "ar": "طَعَامٌ",
+   "baca": "tha'aamun",
+   "arti": "makanan",
+   "level": 14
+  },
+  {
+   "ar": "لَبَنٌ",
+   "baca": "labanun",
+   "arti": "susu",
+   "level": 14
+  },
+  {
+   "ar": "مَلَابِسُ",
+   "baca": "malaabisu",
+   "arti": "pakaian",
+   "level": 14
+  },
+  {
+   "ar": "طِفْلٌ",
+   "baca": "thiflun",
+   "arti": "bayi, anak kecil",
+   "level": 14
+  },
+  {
+   "ar": "يُقَالُ",
+   "baca": "yuqaalu",
+   "arti": "dikatakan",
+   "level": 14
+  },
+  {
+   "ar": "طَوِيلٌ",
+   "baca": "thawiilun",
+   "arti": "panjang, tinggi",
+   "level": 15
+  },
+  {
+   "ar": "قَدِيمٌ",
+   "baca": "qadiimun",
+   "arti": "lama, tua",
+   "level": 15
+  },
+  {
+   "ar": "تَمْرٌ",
+   "baca": "tamrun",
+   "arti": "kurma",
+   "level": 15
+  },
+  {
+   "ar": "مُدِيرٌ",
+   "baca": "mudiirun",
+   "arti": "kepala, direktur",
+   "level": 15
+  },
+  {
+   "ar": "نَفْسٌ",
+   "baca": "nafsun",
+   "arti": "diri, jiwa",
+   "level": 15
+  },
+  {
+   "ar": "ثُمَّ",
+   "baca": "tsumma",
+   "arti": "kemudian",
+   "level": 15
+  },
+  {
+   "ar": "صَدِيقٌ",
+   "baca": "shadiiqun",
+   "arti": "teman",
+   "level": 15
+  },
+  {
+   "ar": "دَخَلَ",
+   "baca": "dakhala",
+   "arti": "telah masuk",
+   "level": 15
+  },
+  {
+   "ar": "أَمَامَ",
+   "baca": "amaama",
+   "arti": "di depan",
+   "level": 16
+  },
+  {
+   "ar": "خَلْفَ",
+   "baca": "khalfa",
+   "arti": "di belakang",
+   "level": 16
+  },
+  {
+   "ar": "فَوْقَ",
+   "baca": "fauqa",
+   "arti": "di atas",
+   "level": 16
+  },
+  {
+   "ar": "تَحْتَ",
+   "baca": "tahta",
+   "arti": "di bawah",
+   "level": 16
+  },
+  {
+   "ar": "نَهْرٌ",
+   "baca": "nahrun",
+   "arti": "sungai",
+   "level": 16
+  },
+  {
+   "ar": "رَاكِبٌ",
+   "baca": "raakibun",
+   "arti": "pengendara",
+   "level": 16
+  },
+  {
+   "ar": "مَسْرُورٌ",
+   "baca": "masruurun",
+   "arti": "gembira",
+   "level": 16
+  },
+  {
+   "ar": "عَسَلٌ",
+   "baca": "'asalun",
+   "arti": "madu",
+   "level": 16
+  },
+  {
+   "ar": "لَيْلٌ",
+   "baca": "lailun",
+   "arti": "malam",
+   "level": 16
+  },
+  {
+   "ar": "أَكْرَمَ",
+   "baca": "akrama",
+   "arti": "memuliakan",
+   "level": 17
+  },
+  {
+   "ar": "شَاهَدَ",
+   "baca": "syaahada",
+   "arti": "menyaksikan",
+   "level": 17
+  },
+  {
+   "ar": "تَعَلَّمَ",
+   "baca": "ta'allama",
+   "arti": "belajar",
+   "level": 17
+  },
+  {
+   "ar": "اِجْتَمَعَ",
+   "baca": "ijtama'a",
+   "arti": "berkumpul",
+   "level": 17
+  },
+  {
+   "ar": "اِنْكَسَرَ",
+   "baca": "inkasara",
+   "arti": "pecah",
+   "level": 17
+  },
+  {
+   "ar": "اِسْتَخْرَجَ",
+   "baca": "istakhraja",
+   "arti": "mengeluarkan",
+   "level": 17
+  },
+  {
+   "ar": "أَرْسَلَ",
+   "baca": "arsala",
+   "arti": "mengirim",
+   "level": 17
+  },
+  {
+   "ar": "ضَيْفٌ",
+   "baca": "dhaifun",
+   "arti": "tamu",
+   "level": 17
+  },
+  {
+   "ar": "وَعَدَ",
+   "baca": "wa'ada",
+   "arti": "telah berjanji",
+   "level": 18
+  },
+  {
+   "ar": "بَاعَ",
+   "baca": "baa'a",
+   "arti": "telah menjual",
+   "level": 18
+  },
+  {
+   "ar": "دَعَا",
+   "baca": "da'aa",
+   "arti": "telah memanggil",
+   "level": 18
+  },
+  {
+   "ar": "رَمَى",
+   "baca": "ramaa",
+   "arti": "telah melempar",
+   "level": 18
+  },
+  {
+   "ar": "مَدَّ",
+   "baca": "madda",
+   "arti": "telah memanjangkan",
+   "level": 18
+  },
+  {
+   "ar": "وَصَلَ",
+   "baca": "washala",
+   "arti": "telah tiba",
+   "level": 18
+  },
+  {
+   "ar": "سَأَلَ",
+   "baca": "sa'ala",
+   "arti": "telah bertanya",
+   "level": 18
+  },
+  {
+   "ar": "رَدَّ",
+   "baca": "radda",
+   "arti": "telah mengembalikan",
+   "level": 18
+  },
+  {
+   "ar": "كَاتِبٌ",
+   "baca": "kaatibun",
+   "arti": "penulis",
+   "level": 19
+  },
+  {
+   "ar": "أَكْبَرُ",
+   "baca": "akbaru",
+   "arti": "lebih besar",
+   "level": 19
+  },
+  {
+   "ar": "أَفْضَلُ",
+   "baca": "afdhalu",
+   "arti": "lebih utama",
+   "level": 19
+  },
+  {
+   "ar": "مَجْلِسٌ",
+   "baca": "majlisun",
+   "arti": "tempat duduk, majelis",
+   "level": 19
+  },
+  {
+   "ar": "مَوْعِدٌ",
+   "baca": "mau'idun",
+   "arti": "janji temu",
+   "level": 19
+  },
+  {
+   "ar": "مِكْنَسَةٌ",
+   "baca": "miknasatun",
+   "arti": "sapu",
+   "level": 19
+  },
+  {
+   "ar": "شُجَاعٌ",
+   "baca": "syujaa'un",
+   "arti": "pemberani",
+   "level": 19
+  },
+  {
+   "ar": "عَطْشَانُ",
+   "baca": "'athsyaanu",
+   "arti": "haus",
+   "level": 19
+  },
+  {
+   "ar": "وَاحِدٌ",
+   "baca": "waahidun",
+   "arti": "satu",
+   "level": 20
+  },
+  {
+   "ar": "ثَلَاثَةٌ",
+   "baca": "tsalaatsatun",
+   "arti": "tiga",
+   "level": 20
+  },
+  {
+   "ar": "أَرْبَعَةٌ",
+   "baca": "arba'atun",
+   "arti": "empat",
+   "level": 20
+  },
+  {
+   "ar": "خَمْسَةٌ",
+   "baca": "khamsatun",
+   "arti": "lima",
+   "level": 20
+  },
+  {
+   "ar": "عَشَرَةٌ",
+   "baca": "'asyaratun",
+   "arti": "sepuluh",
+   "level": 20
+  },
+  {
+   "ar": "عِشْرُونَ",
+   "baca": "'isyruuna",
+   "arti": "dua puluh",
+   "level": 20
+  },
+  {
+   "ar": "مِئَةٌ",
+   "baca": "mi'atun",
+   "arti": "seratus",
+   "level": 20
+  },
+  {
+   "ar": "أَلْفٌ",
+   "baca": "alfun",
+   "arti": "seribu",
+   "level": 20
+  },
+  {
+   "ar": "غُرْفَةٌ",
+   "baca": "ghurfatun",
+   "arti": "kamar",
+   "level": 20
+  },
+  {
+   "ar": "صَفْحَةٌ",
+   "baca": "shafhatun",
+   "arti": "halaman",
+   "level": 20
+  },
+  {
+   "ar": "مَسَاجِدُ",
+   "baca": "masaajidu",
+   "arti": "masjid-masjid",
+   "level": 21
+  },
+  {
+   "ar": "مَدَارِسُ",
+   "baca": "madaarisu",
+   "arti": "sekolah-sekolah",
+   "level": 21
+  },
+  {
+   "ar": "مَفَاتِيحُ",
+   "baca": "mafaatiihu",
+   "arti": "kunci-kunci",
+   "level": 21
+  },
+  {
+   "ar": "رَمَضَانُ",
+   "baca": "ramadhaanu",
+   "arti": "Ramadan",
+   "level": 21
+  },
+  {
+   "ar": "أَحْمَرُ",
+   "baca": "ahmaru",
+   "arti": "merah",
+   "level": 21
+  },
+  {
+   "ar": "أَسْوَدُ",
+   "baca": "aswadu",
+   "arti": "hitam",
+   "level": 21
+  },
+  {
+   "ar": "بَيْضَاءُ",
+   "baca": "baidhaa'u",
+   "arti": "putih (pr)",
+   "level": 21
+  },
+  {
+   "ar": "دَفَاتِرُ",
+   "baca": "dafaatiru",
+   "arti": "buku-buku tulis",
+   "level": 21
+  },
+  {
+   "ar": "نَجَحَ",
+   "baca": "najaha",
+   "arti": "berhasil",
+   "level": 22
+  },
+  {
+   "ar": "زَرَعَ",
+   "baca": "zara'a",
+   "arti": "menanam",
+   "level": 22
+  },
+  {
+   "ar": "حَصَدَ",
+   "baca": "hashada",
+   "arti": "menuai",
+   "level": 22
+  },
+  {
+   "ar": "صِدْقٌ",
+   "baca": "shidqun",
+   "arti": "kejujuran",
+   "level": 22
+  },
+  {
+   "ar": "كَذِبٌ",
+   "baca": "kadzibun",
+   "arti": "dusta",
+   "level": 22
+  },
+  {
+   "ar": "سَمَاءٌ",
+   "baca": "samaa'un",
+   "arti": "langit",
+   "level": 22
+  },
+  {
+   "ar": "نِعْمَ",
+   "baca": "ni'ma",
+   "arti": "sebaik-baik",
+   "level": 22
+  },
+  {
+   "ar": "بِئْسَ",
+   "baca": "bi'sa",
+   "arti": "seburuk-buruk",
+   "level": 22
+  },
+  {
+   "ar": "أَمِينٌ",
+   "baca": "amiinun",
+   "arti": "dapat dipercaya",
+   "level": 22
+  },
+  {
+   "ar": "ضَحِكَ",
+   "baca": "dhahika",
+   "arti": "tertawa",
+   "level": 23
+  },
+  {
+   "ar": "بَكَى",
+   "baca": "bakaa",
+   "arti": "menangis",
+   "level": 23
+  },
+  {
+   "ar": "يَنْفَعُ",
+   "baca": "yanfa'u",
+   "arti": "bermanfaat",
+   "level": 23
+  },
+  {
+   "ar": "جَائِعٌ",
+   "baca": "jaa'i'un",
+   "arti": "lapar",
+   "level": 23
+  },
+  {
+   "ar": "حَيْثُ",
+   "baca": "haitsu",
+   "arti": "di mana, tempat",
+   "level": 23
+  },
+  {
+   "ar": "أَبْيَضُ",
+   "baca": "abyadhu",
+   "arti": "putih",
+   "level": 23
+  },
+  {
+   "ar": "فَصْلٌ",
+   "baca": "fashlun",
+   "arti": "kelas",
+   "level": 24
+  },
+  {
+   "ar": "بَعِيدٌ",
+   "baca": "ba'iidun",
+   "arti": "jauh",
+   "level": 24
+  },
+  {
+   "ar": "بَحَثَ",
+   "baca": "bahatsa",
+   "arti": "mencari",
+   "level": 24
+  },
+  {
+   "ar": "وَجَدَ",
+   "baca": "wajada",
+   "arti": "menemukan",
+   "level": 24
+  },
+  {
+   "ar": "أَهْلٌ",
+   "baca": "ahlun",
+   "arti": "penduduk, keluarga",
+   "level": 24
+  },
+  {
+   "ar": "رَجَعَ",
+   "baca": "raja'a",
+   "arti": "pulang",
+   "level": 24
+  },
+  {
+   "ar": "فَرِحَ",
+   "baca": "fariha",
+   "arti": "gembira",
+   "level": 24
+  },
+  {
+   "ar": "طَلَبٌ",
+   "baca": "thalabun",
+   "arti": "pencarian",
+   "level": 24
+  }
+ ]
+}

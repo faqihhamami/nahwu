@@ -1,0 +1,1866 @@
+{
+ "id": 22,
+ "jenjang": "lanjut",
+ "judul": "Uslub syarat, qasam, ta'ajjub, madh dan dzamm",
+ "prasyarat": [
+  12,
+  13,
+  16,
+  19
+ ],
+ "tujuan": [
+  "Mengurai kalimat syarat dan jawabnya.",
+  "Mengenali qasam, ta'ajjub, madh, dan dzamm."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab af'al (huruf jazm)"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab ta'ajjub, bab ni'ma dan bi'sa, bab 'amil jazm"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Uslub syarat",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[uslub syarat]] berarti \"jika ..., maka ...\". Bagiannya tiga: **alat syarat**, **fi'il syarat**, dan **jawab syarat**."
+    },
+    {
+     "t": "p",
+     "isi": "Alat ini **menjazmkan dua fi'il**:"
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Alat",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "إِنْ",
+       "jika"
+      ],
+      [
+       "مَنْ",
+       "barang siapa"
+      ],
+      [
+       "مَا، مَهْمَا",
+       "apa pun"
+      ],
+      [
+       "مَتَى، أَيَّانَ",
+       "kapan pun"
+      ],
+      [
+       "أَيْنَمَا، حَيْثُمَا",
+       "di mana pun"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Alat yang **tidak menjazmkan**: إِذَا (apabila), لَوْ (seandainya), لَوْلَا (kalau bukan karena), كُلَّمَا (setiap kali)."
+    },
+    {
+     "t": "catatan",
+     "isi": "Jika jawabnya jumlah ismiyah, perintah, atau diawali قَدْ, سَـ, لَنْ, dan sejenisnya, jawab itu diberi **فَـ**: إِنْ تَجْتَهِدْ فَالنَّجَاحُ قَرِيبٌ."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Qasam: sumpah",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[qasam]] tersusun dari **huruf qasam** (وَ، بِـ، تَـ), yang disumpahi, dan **jawab qasam**."
+    },
+    {
+     "t": "matan",
+     "ar": "وَاللَّهِ إِنَّ الْعِلْمَ نَافِعٌ",
+     "ket": "Demi Allah, sesungguhnya ilmu itu bermanfaat."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Jawab qasam",
+      "Penguatnya"
+     ],
+     "baris": [
+      [
+       "jumlah ismiyah positif",
+       "إِنَّ, atau إِنَّ dan lam"
+      ],
+      [
+       "fi'il madhi positif",
+       "لَقَدْ"
+      ],
+      [
+       "fi'il mudhari' positif, makna akan datang",
+       "lam dan nun taukid: لَأَكْتُبَنَّ"
+      ],
+      [
+       "kalimat negatif",
+       "tanpa penguat, langsung مَا atau لَا"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Huruf qasam adalah huruf jar, sehingga اللَّهِ berkasrah."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Ta'ajjub: kekaguman",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Dua pola [[ta'ajjub]] yang baku:"
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Pola",
+      "Contoh",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "مَا أَفْعَلَهُ",
+       "مَا أَجْمَلَ السَّمَاءَ",
+       "Alangkah indahnya langit!"
+      ],
+      [
+       "أَفْعِلْ بِهِ",
+       "أَجْمِلْ بِالسَّمَاءِ",
+       "Alangkah indahnya langit!"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "I'rab pola pertama: مَا mubtada, أَجْمَلَ fi'il madhi dan fa'ilnya dhamir tersimpan, السَّمَاءَ **maf'ul bih**. Jumlah fi'liyahnya menjadi khabar."
+    },
+    {
+     "t": "catatan",
+     "isi": "Bandingkan: مَا أَجْمَلَ السَّمَاءَ (alangkah indahnya langit) dan مَا أَجْمَلُ شَيْءٍ (apa yang paling indah?). Harakat akhir mengubah maknanya."
+    }
+   ],
+   "catatanKhilaf": "Ulama Bashrah menganggap أَفْعَلَ dalam ta'ajjub sebagai fi'il. Mayoritas ulama Kufah menganggapnya isim."
+  },
+  {
+   "judul": "Madh dan dzamm: pujian dan celaan",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[madh]] memakai **نِعْمَ** (sebaik-baik), [[dzamm]] memakai **بِئْسَ** (seburuk-buruk). Keduanya fi'il madhi yang bentuknya tetap."
+    },
+    {
+     "t": "matan",
+     "ar": "نِعْمَ الصَّدِيقُ الْكِتَابُ",
+     "ket": "Sebaik-baik teman adalah buku."
+    },
+    {
+     "t": "p",
+     "isi": "الصَّدِيقُ adalah **fa'il**. الْكِتَابُ disebut [[makhsus]], yaitu yang dipuji. Ada dua i'rab yang sah untuknya:"
+    },
+    {
+     "t": "daftar",
+     "isi": [
+      "mubtada yang diakhirkan, dan jumlah sebelumnya menjadi khabar",
+      "khabar dari mubtada yang dibuang, perkiraannya هُوَ الْكِتَابُ"
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "حَبَّذَا juga dipakai untuk memuji, dan لَا حَبَّذَا untuk mencela."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "إِنْ تَجْتَهِدْ تَنْجَحْ",
+   "arti": "Jika kamu bersungguh-sungguh, kamu berhasil.",
+   "ket": "تَجْتَهِدْ fi'il syarat, تَنْجَحْ jawab syarat.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "مَنْ يَزْرَعْ يَحْصُدْ",
+   "arti": "Barang siapa menanam, ia menuai.",
+   "ket": "مَنْ mubtada, يَزْرَعْ fi'il syarat, يَحْصُدْ jawab syarat. مَنْ isim syarat yang menjadi mubtada.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "إِنْ تَدْرُسُوا تَنْجَحُوا",
+   "arti": "Jika kalian belajar, kalian berhasil.",
+   "ket": "تَدْرُسُوا fi'il syarat, تَنْجَحُوا jawab syarat.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "وَاللَّهِ إِنَّ الصِّدْقَ نَافِعٌ",
+   "arti": "Demi Allah, sesungguhnya kejujuran itu bermanfaat.",
+   "ket": "وَاللَّهِ isim majrur, الصِّدْقَ isim inna, نَافِعٌ khabar inna.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "مَا أَجْمَلَ السَّمَاءَ",
+   "arti": "Alangkah indahnya langit!",
+   "ket": "مَا mubtada, السَّمَاءَ maf'ul bih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "مَا أَكْرَمَ أَبَاكَ",
+   "arti": "Alangkah dermawannya ayahmu!",
+   "ket": "مَا mubtada, أَبَاكَ maf'ul bih. أَبَاكَ nashab dengan alif.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "نِعْمَ الصَّدِيقُ الْكِتَابُ",
+   "arti": "Sebaik-baik teman adalah buku.",
+   "ket": "الصَّدِيقُ fa'il, الْكِتَابُ mubtada muakhkhar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "بِئْسَ الْخُلُقُ الْكَذِبُ",
+   "arti": "Seburuk-buruk akhlak adalah dusta.",
+   "ket": "الْخُلُقُ fa'il, الْكَذِبُ mubtada muakhkhar.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Merafa'kan fi'il setelah إِنْ syarat",
+   "salah": "إِنْ تَدْرُسُ تَنْجَحُ",
+   "benar": "إِنْ تَدْرُسْ تَنْجَحْ",
+   "alasan": "Keduanya majzum."
+  },
+  {
+   "judul": "Merafa'kan yang dikagumi",
+   "salah": "مَا أَجْمَلَ السَّمَاءُ",
+   "benar": "مَا أَجْمَلَ السَّمَاءَ",
+   "alasan": "Ia maf'ul bih."
+  },
+  {
+   "judul": "Meninggalkan fa pada jawab ismiyah",
+   "salah": "إِنْ تَصْدُقْ أَنْتَ أَمِينٌ",
+   "benar": "إِنْ تَصْدُقْ فَأَنْتَ أَمِينٌ",
+   "alasan": "Jawab berupa jumlah ismiyah wajib memakai فَـ."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L22-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Lengkapi: إِنْ ... تَنْجَحْ (Jika kamu bersungguh-sungguh, kamu berhasil)",
+   "pilihan": [
+    {
+     "teks": "تَجْتَهِدْ",
+     "alasan": "إِنْ menjazmkan fi'il syarat."
+    },
+    {
+     "teks": "تَجْتَهِدُ",
+     "alasan": "Rafa' tidak dipakai setelah إِنْ."
+    },
+    {
+     "teks": "تَجْتَهِدَ",
+     "alasan": "Nashab untuk setelah أَنْ, bukan إِنْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Bagaimana i'rab الْكِتَابُ pada نِعْمَ الصَّدِيقُ الْكِتَابُ?",
+   "pilihan": [
+    {
+     "teks": "Mubtada muakhkhar, atau khabar dari mubtada yang dibuang",
+     "alasan": "Keduanya sah menurut ulama."
+    },
+    {
+     "teks": "Hanya boleh fa'il",
+     "alasan": "Fa'ilnya sudah ada, yaitu الصَّدِيقُ."
+    },
+    {
+     "teks": "Mudhaf ilaih",
+     "alasan": "Mudhaf ilaih berhukum jar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Termasuk uslub apa?",
+   "ar": "تَاللَّهِ لَأَجْتَهِدَنَّ",
+   "arti": "Demi Allah, sungguh aku akan bersungguh-sungguh",
+   "pilihan": [
+    {
+     "teks": "qasam",
+     "alasan": "Diawali ta qasam."
+    },
+    {
+     "teks": "syarat",
+     "alasan": "Belum tepat. Diawali ta qasam."
+    },
+    {
+     "teks": "madh",
+     "alasan": "Belum tepat. Diawali ta qasam."
+    },
+    {
+     "teks": "ta'ajjub",
+     "alasan": "Belum tepat. Diawali ta qasam."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Termasuk uslub apa?",
+   "ar": "لَوْ دَرَسَ لَنَجَحَ",
+   "arti": "Seandainya ia belajar, ia berhasil",
+   "pilihan": [
+    {
+     "teks": "syarat",
+     "alasan": "لَوْ alat syarat yang tidak menjazmkan."
+    },
+    {
+     "teks": "dzamm",
+     "alasan": "Belum tepat. لَوْ alat syarat yang tidak menjazmkan."
+    },
+    {
+     "teks": "madh",
+     "alasan": "Belum tepat. لَوْ alat syarat yang tidak menjazmkan."
+    },
+    {
+     "teks": "ta'ajjub",
+     "alasan": "Belum tepat. لَوْ alat syarat yang tidak menjazmkan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk uslub apa?",
+   "pasangan": [
+    {
+     "kiri": "بِئْسَ الْقَوْلُ الْكَذِبُ",
+     "kanan": "dzamm",
+     "alasan": "Memakai بِئْسَ."
+    },
+    {
+     "kiri": "أَكْرِمْ بِزَيْدٍ",
+     "kanan": "ta'ajjub",
+     "alasan": "Pola أَفْعِلْ بِهِ."
+    },
+    {
+     "kiri": "مَهْمَا تَفْعَلْ تَجِدْ",
+     "kanan": "syarat",
+     "alasan": "مَهْمَا menjazmkan dua fi'il."
+    },
+    {
+     "kiri": "نِعْمَ الْعَمَلُ الصِّدْقُ",
+     "kanan": "madh",
+     "alasan": "Memakai نِعْمَ."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l06",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Apa kedudukan تَجْتَهِدْ dalam kalimat ini?",
+   "ar": "إِنْ تَجْتَهِدْ تَنْجَحْ",
+   "arti": "Jika kamu bersungguh-sungguh, kamu berhasil.",
+   "pilihan": [
+    {
+     "teks": "fi'il syarat",
+     "alasan": "Fi'il syarat, majzum dengan sukun."
+    },
+    {
+     "teks": "fi'il mudhari' marfu'",
+     "alasan": "Fi'il mudhari' marfu': tidak didahului penyebab nashab atau jazm. Kata ini bukan demikian."
+    },
+    {
+     "teks": "jawab syarat",
+     "alasan": "Jawab syarat: akibat dari syarat, ikut dijazmkan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l07",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "إِنْ تَجْتَهِدْ تَنْجَحْ",
+   "arti": "Jika kamu bersungguh-sungguh, kamu berhasil.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "fi'il mudhari' marfu'",
+       "fi'il syarat",
+       "jawab syarat"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jazm"
+      ],
+      "tanda": [
+       "dibuangnya huruf illat",
+       "sukun",
+       "tetapnya nun",
+       "dhammah"
+      ],
+      "alasan": [
+       "Jatuh langsung setelah alat syarat yang menjazmkan",
+       "Tidak didahului penyebab nashab atau jazm",
+       "Akibat dari syarat, ikut dijazmkan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fi'il syarat",
+       "hukum": "jazm",
+       "tanda": "sukun",
+       "alasan": "Jatuh langsung setelah alat syarat yang menjazmkan"
+      }
+     ],
+     "penjelasan": "Fi'il syarat, majzum dengan sukun."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "jawab syarat",
+       "fi'il syarat",
+       "fi'il mudhari' marfu'"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jazm"
+      ],
+      "tanda": [
+       "tetapnya nun",
+       "dibuangnya nun",
+       "sukun",
+       "fathah"
+      ],
+      "alasan": [
+       "Jatuh langsung setelah alat syarat yang menjazmkan",
+       "Akibat dari syarat, ikut dijazmkan",
+       "Tidak didahului penyebab nashab atau jazm"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "jawab syarat",
+       "hukum": "jazm",
+       "tanda": "sukun",
+       "alasan": "Akibat dari syarat, ikut dijazmkan"
+      }
+     ],
+     "penjelasan": "Jawab syarat, majzum dengan sukun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l08",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "بِئْسَ الْخُلُقُ الْكَذِبُ",
+   "arti": "Seburuk-buruk akhlak adalah dusta.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "khabar",
+       "mubtada muakhkhar",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "ya",
+       "dhammah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sasaran perbuatan",
+       "Mubtada yang diakhirkan, khabarnya di depan",
+       "Sandaran bagi isim sebelumnya",
+       "Mubtadanya dibuang, perkiraannya هُوَ"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada muakhkhar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Mubtada yang diakhirkan, khabarnya di depan"
+      },
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Mubtadanya dibuang, perkiraannya هُوَ"
+      }
+     ],
+     "penjelasan": "Mubtada muakhkhar, marfu' dengan dhammah. Atau: Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l09",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Jika kamu bersungguh-sungguh, kamu berhasil.\"",
+   "potongan": [
+    "إِنْ",
+    "تَجْتَهِدْ",
+    "تَنْجَحْ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "تَجْتَهِدْ fi'il syarat, تَنْجَحْ jawab syarat. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l10",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Beri harakat: \"Jika kamu bersungguh-sungguh, kamu berhasil.\"",
+   "jawabanSah": [
+    "إِنْ تَجْتَهِدْ تَنْجَحْ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "إِنْ",
+     "isi": "Huruf syarat yang menjazmkan, mabni."
+    },
+    {
+     "kata": "تَجْتَهِدْ",
+     "isi": "Fi'il syarat, majzum dengan sukun."
+    },
+    {
+     "kata": "تَنْجَحْ",
+     "isi": "Jawab syarat, majzum dengan sukun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-22"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "حَصَدَ",
+   "pilihan": [
+    {
+     "teks": "menuai",
+     "alasan": "حَصَدَ berarti menuai."
+    },
+    {
+     "teks": "dusta",
+     "alasan": "Itu arti كَذِبٌ."
+    },
+    {
+     "teks": "langit",
+     "alasan": "Itu arti سَمَاءٌ."
+    },
+    {
+     "teks": "kejujuran",
+     "alasan": "Itu arti صِدْقٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Mengapa ada فَـ pada مَنْ جَاءَ فَهُوَ ضَيْفٌ?",
+   "pilihan": [
+    {
+     "teks": "Jawabnya jumlah ismiyah",
+     "alasan": "Jumlah ismiyah tidak bisa langsung menjadi jawab yang dijazmkan."
+    },
+    {
+     "teks": "Karena fa 'athaf",
+     "alasan": "Fa di sini penghubung jawab."
+    },
+    {
+     "teks": "Karena fi'ilnya madhi",
+     "alasan": "Yang menentukan bentuk jawabnya."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Alat syarat mana yang tidak menjazmkan?",
+   "pilihan": [
+    {
+     "teks": "إِذَا",
+     "alasan": "Berarti apabila, tanpa jazm dalam pemakaian umum."
+    },
+    {
+     "teks": "مَنْ",
+     "alasan": "Menjazmkan dua fi'il."
+    },
+    {
+     "teks": "مَتَى",
+     "alasan": "Menjazmkan dua fi'il."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "qasam"
+   ],
+   "tanya": "Mengapa اللَّهِ pada وَاللَّهِ berkasrah?",
+   "pilihan": [
+    {
+     "teks": "Wau qasam adalah huruf jar",
+     "alasan": "Isim sesudahnya majrur."
+    },
+    {
+     "teks": "Karena mudhaf ilaih",
+     "alasan": "Tidak ada mudhaf sebelumnya."
+    },
+    {
+     "teks": "Karena ma'thuf",
+     "alasan": "Wau ini untuk sumpah, bukan 'athaf."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "qasam"
+   ],
+   "tanya": "Lengkapi: وَاللَّهِ ... الدَّرْسَ (Demi Allah, sungguh aku akan menulis pelajaran)",
+   "pilihan": [
+    {
+     "teks": "لَأَكْتُبَنَّ",
+     "alasan": "Mudhari' positif akan datang memakai lam dan nun taukid."
+    },
+    {
+     "teks": "أَكْتُبُ",
+     "alasan": "Perlu penguat dalam jawab qasam."
+    },
+    {
+     "teks": "كَتَبْتُ",
+     "alasan": "Madhi tidak bermakna akan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "taajjub"
+   ],
+   "tanya": "Mana yang benar untuk \"Alangkah bagusnya buku itu\"?",
+   "pilihan": [
+    {
+     "teks": "مَا أَحْسَنَ الْكِتَابَ",
+     "alasan": "أَحْسَنَ fi'il, الْكِتَابَ maf'ul bih."
+    },
+    {
+     "teks": "مَا أَحْسَنَ الْكِتَابُ",
+     "alasan": "Dengan dhammah maknanya \"buku itu tidak berbuat baik\"."
+    },
+    {
+     "teks": "مَا أَحْسَنُ الْكِتَابِ",
+     "alasan": "Ini pertanyaan: apa yang terbaik dari buku itu?"
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Dalam بِئْسَ الْخُلُقُ الْكَذِبُ, apa kedudukan الْخُلُقُ?",
+   "pilihan": [
+    {
+     "teks": "Fa'il",
+     "alasan": "Fa'il dari بِئْسَ."
+    },
+    {
+     "teks": "Yang dicela secara khusus",
+     "alasan": "Itu الْكَذِبُ, dusta."
+    },
+    {
+     "teks": "Maf'ul bih",
+     "alasan": "Ia berdhammah, jadi rafa'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Termasuk uslub apa?",
+   "ar": "مَهْمَا تَفْعَلْ تَجِدْ",
+   "arti": "Apa pun yang kamu lakukan, akan kamu dapati",
+   "pilihan": [
+    {
+     "teks": "syarat",
+     "alasan": "مَهْمَا menjazmkan dua fi'il."
+    },
+    {
+     "teks": "dzamm",
+     "alasan": "Belum tepat. مَهْمَا menjazmkan dua fi'il."
+    },
+    {
+     "teks": "qasam",
+     "alasan": "Belum tepat. مَهْمَا menjazmkan dua fi'il."
+    },
+    {
+     "teks": "ta'ajjub",
+     "alasan": "Belum tepat. مَهْمَا menjazmkan dua fi'il."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Termasuk uslub apa?",
+   "ar": "نِعْمَ الْعَمَلُ الصِّدْقُ",
+   "arti": "Sebaik-baik perbuatan adalah jujur",
+   "pilihan": [
+    {
+     "teks": "madh",
+     "alasan": "Memakai نِعْمَ."
+    },
+    {
+     "teks": "syarat",
+     "alasan": "Belum tepat. Memakai نِعْمَ."
+    },
+    {
+     "teks": "qasam",
+     "alasan": "Belum tepat. Memakai نِعْمَ."
+    },
+    {
+     "teks": "dzamm",
+     "alasan": "Belum tepat. Memakai نِعْمَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Termasuk uslub apa?",
+   "ar": "بِئْسَ الْقَوْلُ الْكَذِبُ",
+   "arti": "Seburuk-buruk ucapan adalah dusta",
+   "pilihan": [
+    {
+     "teks": "dzamm",
+     "alasan": "Memakai بِئْسَ."
+    },
+    {
+     "teks": "ta'ajjub",
+     "alasan": "Belum tepat. Memakai بِئْسَ."
+    },
+    {
+     "teks": "qasam",
+     "alasan": "Belum tepat. Memakai بِئْسَ."
+    },
+    {
+     "teks": "syarat",
+     "alasan": "Belum tepat. Memakai بِئْسَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Termasuk uslub apa?",
+   "ar": "أَكْرِمْ بِزَيْدٍ",
+   "arti": "Alangkah dermawannya Zaid",
+   "pilihan": [
+    {
+     "teks": "ta'ajjub",
+     "alasan": "Pola أَفْعِلْ بِهِ."
+    },
+    {
+     "teks": "syarat",
+     "alasan": "Belum tepat. Pola أَفْعِلْ بِهِ."
+    },
+    {
+     "teks": "dzamm",
+     "alasan": "Belum tepat. Pola أَفْعِلْ بِهِ."
+    },
+    {
+     "teks": "qasam",
+     "alasan": "Belum tepat. Pola أَفْعِلْ بِهِ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Apa kedudukan تَنْجَحْ dalam kalimat ini?",
+   "ar": "إِنْ تَجْتَهِدْ تَنْجَحْ",
+   "arti": "Jika kamu bersungguh-sungguh, kamu berhasil.",
+   "pilihan": [
+    {
+     "teks": "jawab syarat",
+     "alasan": "Jawab syarat, majzum dengan sukun."
+    },
+    {
+     "teks": "fi'il mudhari' marfu'",
+     "alasan": "Fi'il mudhari' marfu': tidak didahului penyebab nashab atau jazm. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fi'il syarat",
+     "alasan": "Fi'il syarat: jatuh langsung setelah alat syarat yang menjazmkan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Apa kedudukan يَزْرَعْ dalam kalimat ini?",
+   "ar": "مَنْ يَزْرَعْ يَحْصُدْ",
+   "arti": "Barang siapa menanam, ia menuai.",
+   "pilihan": [
+    {
+     "teks": "fi'il syarat",
+     "alasan": "Fi'il syarat, majzum dengan sukun."
+    },
+    {
+     "teks": "fi'il mudhari' marfu'",
+     "alasan": "Fi'il mudhari' marfu': tidak didahului penyebab nashab atau jazm. Kata ini bukan demikian."
+    },
+    {
+     "teks": "jawab syarat",
+     "alasan": "Jawab syarat: akibat dari syarat, ikut dijazmkan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Apa kedudukan يَحْصُدْ dalam kalimat ini?",
+   "ar": "مَنْ يَزْرَعْ يَحْصُدْ",
+   "arti": "Barang siapa menanam, ia menuai.",
+   "pilihan": [
+    {
+     "teks": "jawab syarat",
+     "alasan": "Jawab syarat, majzum dengan sukun."
+    },
+    {
+     "teks": "fi'il mudhari' marfu'",
+     "alasan": "Fi'il mudhari' marfu': tidak didahului penyebab nashab atau jazm. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fi'il syarat",
+     "alasan": "Fi'il syarat: jatuh langsung setelah alat syarat yang menjazmkan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Apa kedudukan تَدْرُسُوا dalam kalimat ini?",
+   "ar": "إِنْ تَدْرُسُوا تَنْجَحُوا",
+   "arti": "Jika kalian belajar, kalian berhasil.",
+   "pilihan": [
+    {
+     "teks": "fi'il syarat",
+     "alasan": "Fi'il syarat, majzum dengan dibuangnya nun. Dhamir yang menempel adalah fa'ilnya."
+    },
+    {
+     "teks": "fi'il mudhari' marfu'",
+     "alasan": "Fi'il mudhari' marfu': tidak didahului penyebab nashab atau jazm. Kata ini bukan demikian."
+    },
+    {
+     "teks": "jawab syarat",
+     "alasan": "Jawab syarat: akibat dari syarat, ikut dijazmkan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Apa kedudukan تَنْجَحُوا dalam kalimat ini?",
+   "ar": "إِنْ تَدْرُسُوا تَنْجَحُوا",
+   "arti": "Jika kalian belajar, kalian berhasil.",
+   "pilihan": [
+    {
+     "teks": "jawab syarat",
+     "alasan": "Jawab syarat, majzum dengan dibuangnya nun. Dhamir yang menempel adalah fa'ilnya."
+    },
+    {
+     "teks": "fi'il mudhari' marfu'",
+     "alasan": "Fi'il mudhari' marfu': tidak didahului penyebab nashab atau jazm. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fi'il syarat",
+     "alasan": "Fi'il syarat: jatuh langsung setelah alat syarat yang menjazmkan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "taajjub"
+   ],
+   "tanya": "Apa kedudukan مَا dalam kalimat ini?",
+   "ar": "مَا أَجْمَلَ السَّمَاءَ",
+   "arti": "Alangkah indahnya langit!",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, mabni atas sukun, menempati kedudukan rafa'."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "taajjub"
+   ],
+   "tanya": "Apa kedudukan السَّمَاءَ dalam kalimat ini?",
+   "ar": "مَا أَجْمَلَ السَّمَاءَ",
+   "arti": "Alangkah indahnya langit!",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mubtada muakhkhar",
+     "alasan": "Mubtada muakhkhar: mubtada yang diakhirkan, khabarnya di depan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k18",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "taajjub"
+   ],
+   "tanya": "Apa kedudukan مَا dalam kalimat ini?",
+   "ar": "مَا أَكْرَمَ أَبَاكَ",
+   "arti": "Alangkah dermawannya ayahmu!",
+   "pilihan": [
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada, mabni atas sukun, menempati kedudukan rafa'."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k19",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "taajjub"
+   ],
+   "tanya": "Apa kedudukan أَبَاكَ dalam kalimat ini?",
+   "ar": "مَا أَكْرَمَ أَبَاكَ",
+   "arti": "Alangkah dermawannya ayahmu!",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih, manshub dengan alif. Dhamir di akhirnya mudhaf ilaih."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k20",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "مَنْ يَزْرَعْ يَحْصُدْ",
+   "arti": "Barang siapa menanam, ia menuai.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "jawab syarat",
+       "fi'il syarat",
+       "fi'il mudhari' marfu'"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jazm"
+      ],
+      "tanda": [
+       "dibuangnya nun",
+       "sukun",
+       "tetapnya nun",
+       "fathah"
+      ],
+      "alasan": [
+       "Jatuh langsung setelah alat syarat yang menjazmkan",
+       "Akibat dari syarat, ikut dijazmkan",
+       "Tidak didahului penyebab nashab atau jazm"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fi'il syarat",
+       "hukum": "jazm",
+       "tanda": "sukun",
+       "alasan": "Jatuh langsung setelah alat syarat yang menjazmkan"
+      }
+     ],
+     "penjelasan": "Fi'il syarat, majzum dengan sukun. مَنْ isim syarat yang menjadi mubtada."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "fi'il syarat",
+       "fi'il mudhari' marfu'",
+       "jawab syarat"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jazm"
+      ],
+      "tanda": [
+       "dibuangnya huruf illat",
+       "sukun",
+       "dhammah",
+       "tetapnya nun"
+      ],
+      "alasan": [
+       "Akibat dari syarat, ikut dijazmkan",
+       "Tidak didahului penyebab nashab atau jazm",
+       "Jatuh langsung setelah alat syarat yang menjazmkan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "jawab syarat",
+       "hukum": "jazm",
+       "tanda": "sukun",
+       "alasan": "Akibat dari syarat, ikut dijazmkan"
+      }
+     ],
+     "penjelasan": "Jawab syarat, majzum dengan sukun. مَنْ isim syarat yang menjadi mubtada."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k21",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "syarat"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "إِنْ تَدْرُسُوا تَنْجَحُوا",
+   "arti": "Jika kalian belajar, kalian berhasil.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "fi'il mudhari' marfu'",
+       "fi'il syarat",
+       "jawab syarat"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jazm"
+      ],
+      "tanda": [
+       "sukun",
+       "tetapnya nun",
+       "dibuangnya nun",
+       "fathah"
+      ],
+      "alasan": [
+       "Akibat dari syarat, ikut dijazmkan",
+       "Jatuh langsung setelah alat syarat yang menjazmkan",
+       "Tidak didahului penyebab nashab atau jazm"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fi'il syarat",
+       "hukum": "jazm",
+       "tanda": "dibuangnya nun",
+       "alasan": "Jatuh langsung setelah alat syarat yang menjazmkan"
+      }
+     ],
+     "penjelasan": "Fi'il syarat, majzum dengan dibuangnya nun. Dhamir yang menempel adalah fa'ilnya."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "jawab syarat",
+       "fi'il mudhari' marfu'",
+       "fi'il syarat"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jazm"
+      ],
+      "tanda": [
+       "tetapnya nun",
+       "dibuangnya nun",
+       "sukun",
+       "dibuangnya huruf illat"
+      ],
+      "alasan": [
+       "Tidak didahului penyebab nashab atau jazm",
+       "Akibat dari syarat, ikut dijazmkan",
+       "Jatuh langsung setelah alat syarat yang menjazmkan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "jawab syarat",
+       "hukum": "jazm",
+       "tanda": "dibuangnya nun",
+       "alasan": "Akibat dari syarat, ikut dijazmkan"
+      }
+     ],
+     "penjelasan": "Jawab syarat, majzum dengan dibuangnya nun. Dhamir yang menempel adalah fa'ilnya."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k22",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "taajjub"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "مَا أَجْمَلَ السَّمَاءَ",
+   "arti": "Alangkah indahnya langit!",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "fa'il",
+       "mudhaf ilaih",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "mabni atas fathah",
+       "mabni atas sukun"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "mabni atas sukun",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, mabni atas sukun, menempati kedudukan rafa'."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "mubtada",
+       "mubtada muakhkhar",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "wau",
+       "fathah",
+       "alif"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Mubtada yang diakhirkan, khabarnya di depan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Sasaran perbuatan"
+      }
+     ],
+     "penjelasan": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k23",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "taajjub"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "مَا أَكْرَمَ أَبَاكَ",
+   "arti": "Alangkah dermawannya ayahmu!",
+   "kata": [
+    {
+     "posisi": 0,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "mudhaf ilaih",
+       "khabar",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "mabni atas sukun",
+       "mabni atas fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Didahului huruf jar",
+       "Sandaran bagi isim sebelumnya",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada",
+       "hukum": "rafa'",
+       "tanda": "mabni atas sukun",
+       "alasan": "Isim yang diterangkan dalam jumlah ismiyah"
+      }
+     ],
+     "penjelasan": "Mubtada, mabni atas sukun, menempati kedudukan rafa'. أَبَاكَ nashab dengan alif."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "khabar",
+       "mudhaf ilaih",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "fathah",
+       "wau",
+       "ya"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sandaran bagi isim sebelumnya",
+       "Menerangkan mubtada",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih",
+       "hukum": "nashab",
+       "tanda": "alif",
+       "alasan": "Sasaran perbuatan"
+      }
+     ],
+     "penjelasan": "Maf'ul bih, manshub dengan alif. Dhamir di akhirnya mudhaf ilaih. أَبَاكَ nashab dengan alif."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k24",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "نِعْمَ الصَّدِيقُ الْكِتَابُ",
+   "arti": "Sebaik-baik teman adalah buku.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada muakhkhar",
+       "khabar",
+       "mudhaf ilaih",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "dhammah",
+       "kasrah",
+       "wau"
+      ],
+      "alasan": [
+       "Mubtada yang diakhirkan, khabarnya di depan",
+       "Mubtadanya dibuang, perkiraannya هُوَ",
+       "Sasaran perbuatan",
+       "Sandaran bagi isim sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mubtada muakhkhar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Mubtada yang diakhirkan, khabarnya di depan"
+      },
+      {
+       "kedudukan": "khabar",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Mubtadanya dibuang, perkiraannya هُوَ"
+      }
+     ],
+     "penjelasan": "Mubtada muakhkhar, marfu' dengan dhammah. Atau: Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k25",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk uslub apa?",
+   "pasangan": [
+    {
+     "kiri": "بِئْسَ الْقَوْلُ الْكَذِبُ",
+     "kanan": "dzamm",
+     "alasan": "Memakai بِئْسَ."
+    },
+    {
+     "kiri": "نِعْمَ الْعَمَلُ الصِّدْقُ",
+     "kanan": "madh",
+     "alasan": "Memakai نِعْمَ."
+    },
+    {
+     "kiri": "تَاللَّهِ لَأَجْتَهِدَنَّ",
+     "kanan": "qasam",
+     "alasan": "Diawali ta qasam."
+    },
+    {
+     "kiri": "أَكْرِمْ بِزَيْدٍ",
+     "kanan": "ta'ajjub",
+     "alasan": "Pola أَفْعِلْ بِهِ."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k26",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-22"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "نَجَحَ",
+     "kanan": "berhasil",
+     "alasan": "Dibaca najaha."
+    },
+    {
+     "kiri": "زَرَعَ",
+     "kanan": "menanam",
+     "alasan": "Dibaca zara'a."
+    },
+    {
+     "kiri": "حَصَدَ",
+     "kanan": "menuai",
+     "alasan": "Dibaca hashada."
+    },
+    {
+     "kiri": "صِدْقٌ",
+     "kanan": "kejujuran",
+     "alasan": "Dibaca shidqun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k27",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-22"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "كَذِبٌ",
+     "kanan": "dusta",
+     "alasan": "Dibaca kadzibun."
+    },
+    {
+     "kiri": "سَمَاءٌ",
+     "kanan": "langit",
+     "alasan": "Dibaca samaa'un."
+    },
+    {
+     "kiri": "نِعْمَ",
+     "kanan": "sebaik-baik",
+     "alasan": "Dibaca ni'ma."
+    },
+    {
+     "kiri": "بِئْسَ",
+     "kanan": "seburuk-buruk",
+     "alasan": "Dibaca bi'sa."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k28",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "taajjub"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Alangkah indahnya langit!\"",
+   "potongan": [
+    "مَا",
+    "أَجْمَلَ",
+    "السَّمَاءَ"
+   ],
+   "pengecoh": [
+    "السَّمَاءُ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "مَا mubtada, السَّمَاءَ maf'ul bih. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k29",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Sebaik-baik teman adalah buku.\"",
+   "potongan": [
+    "نِعْمَ",
+    "الصَّدِيقُ",
+    "الْكِتَابُ"
+   ],
+   "pengecoh": [
+    "الْكِتَابَ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الصَّدِيقُ fa'il, الْكِتَابُ mubtada muakhkhar. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k30",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "taajjub"
+   ],
+   "tanya": "Beri harakat: \"Alangkah indahnya langit!\"",
+   "jawabanSah": [
+    "مَا أَجْمَلَ السَّمَاءَ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "مَا",
+     "isi": "Mubtada, mabni atas sukun, menempati kedudukan rafa'."
+    },
+    {
+     "kata": "أَجْمَلَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "السَّمَاءَ",
+     "isi": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k31",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "madh-dzamm"
+   ],
+   "tanya": "Beri harakat: \"Sebaik-baik teman adalah buku.\"",
+   "jawabanSah": [
+    "نِعْمَ الصَّدِيقُ الْكِتَابُ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "نِعْمَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "الصَّدِيقُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "الْكِتَابُ",
+     "isi": "Mubtada muakhkhar, marfu' dengan dhammah. Atau: Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-22"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "نَجَحَ",
+   "pilihan": [
+    {
+     "teks": "berhasil",
+     "alasan": "نَجَحَ berarti berhasil."
+    },
+    {
+     "teks": "langit",
+     "alasan": "Itu arti سَمَاءٌ."
+    },
+    {
+     "teks": "dusta",
+     "alasan": "Itu arti كَذِبٌ."
+    },
+    {
+     "teks": "kejujuran",
+     "alasan": "Itu arti صِدْقٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L22-k33",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-22"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "زَرَعَ",
+   "pilihan": [
+    {
+     "teks": "menanam",
+     "alasan": "زَرَعَ berarti menanam."
+    },
+    {
+     "teks": "dusta",
+     "alasan": "Itu arti كَذِبٌ."
+    },
+    {
+     "teks": "seburuk-buruk",
+     "alasan": "Itu arti بِئْسَ."
+    },
+    {
+     "teks": "langit",
+     "alasan": "Itu arti سَمَاءٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Syarat**: dua fi'il jazm",
+    "إِنْ تَجْتَهِدْ"
+   ],
+   [
+    "**Qasam**: huruf jar + jawab",
+    "وَاللَّهِ"
+   ],
+   [
+    "**Ta'ajjub**: yang dikagumi nashab",
+    "مَا أَجْمَلَ"
+   ],
+   [
+    "**Madh**: pujian",
+    "نِعْمَ"
+   ],
+   [
+    "**Dzamm**: celaan",
+    "بِئْسَ"
+   ]
+  ]
+ }
+}

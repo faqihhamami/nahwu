@@ -1,0 +1,1358 @@
+{
+ "id": 2,
+ "jenjang": "dasar",
+ "judul": "Isim, fi'il, harf",
+ "prasyarat": [
+  1
+ ],
+ "tujuan": [
+  "Membedakan isim, fi'il, dan harf dalam kalimat.",
+  "Menyebut ciri yang membuktikan jenis setiap kata."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab kalam dan pembagian kata"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab kalam dan susunannya"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Tiga jenis kata",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Semua kata Arab hanya terbagi tiga: [[isim]], [[fi'il]], dan [[harf]]. Mengenali jenisnya adalah langkah pertama setiap kali Anda membaca kalimat."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Jenis",
+      "Artinya",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "Isim",
+       "kata benda, nama, sifat, kata ganti",
+       "كِتَابٌ (buku)"
+      ],
+      [
+       "Fi'il",
+       "kata kerja yang terikat waktu",
+       "كَتَبَ (telah menulis)"
+      ],
+      [
+       "Harf",
+       "kata tugas, maknanya jelas bersama kata lain",
+       "فِي (di)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Dalam كَتَبَ زَيْدٌ فِي الْبَيْتِ (Zaid menulis di rumah) ada satu fi'il, dua isim, dan satu harf."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Ciri isim",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Sebuah kata adalah isim jika menerima salah satu ciri ini:"
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Ciri",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "Tanwin",
+       "كِتَابٌ"
+      ],
+      [
+       "Alif lam",
+       "الْكِتَابُ"
+      ],
+      [
+       "Didahului huruf jar",
+       "فِي بَيْتٍ"
+      ],
+      [
+       "Berakhir jar (kasrah)",
+       "كِتَابُ زَيْدٍ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Cukup satu ciri. Kata yang tidak bertanwin tetap isim jika menerima alif lam. Kata ganti seperti هُوَ (dia) juga isim, walaupun ciri lahirnya tidak tampak."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Ciri fi'il",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Fi'il menunjukkan perbuatan **beserta waktunya**. Cirinya:"
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Ciri",
+      "Artinya",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "قَدْ",
+       "sungguh, telah",
+       "قَدْ كَتَبَ"
+      ],
+      [
+       "سَـ",
+       "akan",
+       "سَيَكْتُبُ"
+      ],
+      [
+       "سَوْفَ",
+       "kelak",
+       "سَوْفَ يَكْتُبُ"
+      ],
+      [
+       "ta ta'nits sakinah",
+       "pelakunya perempuan",
+       "كَتَبَتْ"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "قَدْ bisa masuk ke madhi dan mudhari'. سَـ dan سَوْفَ hanya masuk ke mudhari'. Ta sukun hanya di akhir madhi."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Ciri harf",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Harf tidak menerima ciri isim maupun ciri fi'il. Jadi cirinya justru **tidak punya ciri**."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Harf",
+      "Arti",
+      "Masuk ke"
+     ],
+     "baris": [
+      [
+       "فِي، مِنْ، إِلَى",
+       "di, dari, ke",
+       "isim"
+      ],
+      [
+       "لَمْ",
+       "belum, tidak",
+       "fi'il"
+      ],
+      [
+       "هَلْ",
+       "apakah",
+       "isim dan fi'il"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Jangan tertukar: harf adalah **kata**, bukan huruf hijaiyah. Huruf ب dalam بَيْتٌ hanya bagian kata."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "كَتَبَ زَيْدٌ",
+   "arti": "Zaid telah menulis.",
+   "ket": "fi'il + isim",
+   "status": "diperiksa-penyusun",
+   "baca": "kataba zaidun"
+  },
+  {
+   "ar": "ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَةِ",
+   "arti": "Anak itu pergi ke sekolah.",
+   "ket": "fi'il + isim + harf + isim",
+   "status": "diperiksa-penyusun",
+   "baca": "dzahabal-waladu ilal-madrasati"
+  },
+  {
+   "ar": "هَلْ خَرَجَ الرَّجُلُ",
+   "arti": "Apakah laki-laki itu sudah keluar?",
+   "ket": "harf + fi'il + isim",
+   "status": "diperiksa-penyusun",
+   "baca": "hal kharajar-rajulu"
+  },
+  {
+   "ar": "سَوْفَ يَجْلِسُ الطَّالِبُ",
+   "arti": "Siswa itu akan duduk.",
+   "ket": "harf + fi'il + isim",
+   "status": "diperiksa-penyusun",
+   "baca": "saufa yajlisuth-thaalibu"
+  },
+  {
+   "ar": "الْقَلَمُ عَلَى الْكِتَابِ",
+   "arti": "Pena itu di atas buku.",
+   "ket": "isim + harf + isim",
+   "status": "diperiksa-penyusun",
+   "baca": "al-qalamu 'alal-kitaabi"
+  },
+  {
+   "ar": "قَدْ جَلَسَتْ زَيْنَبُ",
+   "arti": "Zainab telah duduk.",
+   "ket": "harf + fi'il + isim",
+   "status": "diperiksa-penyusun",
+   "baca": "qad jalasat zainabu"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Mengira harf sama dengan huruf hijaiyah",
+   "salah": "ب dalam بَيْتٌ disebut harf",
+   "benar": "فِي disebut harf",
+   "alasan": "Yang dimaksud harf adalah kata tugas yang utuh. Huruf ب di sini hanya bagian dari kata."
+  },
+  {
+   "judul": "Mengira kata sifat bukan isim",
+   "salah": "جَمِيلٌ dianggap jenis keempat",
+   "benar": "جَمِيلٌ adalah isim",
+   "alasan": "Kata sifat menerima tanwin dan alif lam seperti isim lain."
+  },
+  {
+   "judul": "Menentukan jenis dari terjemahan",
+   "salah": "خُرُوجٌ (keluar) dianggap fi'il",
+   "benar": "خُرُوجٌ adalah isim",
+   "alasan": "Lihat cirinya, bukan artinya. Kata ini bertanwin dan tidak menunjukkan waktu, jadi isim."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L02-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kata"
+   ],
+   "tanya": "Berapa jenis kata dalam bahasa Arab?",
+   "pilihan": [
+    {
+     "teks": "Tiga",
+     "alasan": "Isim, fi'il, dan harf."
+    },
+    {
+     "teks": "Dua",
+     "alasan": "Harf juga jenis tersendiri."
+    },
+    {
+     "teks": "Empat",
+     "alasan": "Kata sifat sudah termasuk isim, bukan jenis keempat."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-isim"
+   ],
+   "tanya": "Dalam ذَهَبَ إِلَى الْمَسْجِدِ, apa bukti الْمَسْجِدِ adalah isim?",
+   "pilihan": [
+    {
+     "teks": "Beralif lam dan didahului huruf jar",
+     "alasan": "Dua ciri isim berkumpul di sini."
+    },
+    {
+     "teks": "Menunjukkan waktu lampau",
+     "alasan": "Yang menunjukkan waktu adalah ذَهَبَ."
+    },
+    {
+     "teks": "Tidak punya ciri apa pun",
+     "alasan": "Ada alif lam yang jelas terlihat."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Dalam هَلْ كَتَبَ زَيْدٌ, kata mana yang harf?",
+   "pilihan": [
+    {
+     "teks": "هَلْ",
+     "alasan": "Artinya apakah, tidak menerima ciri apa pun."
+    },
+    {
+     "teks": "كَتَبَ",
+     "alasan": "Ini fi'il."
+    },
+    {
+     "teks": "زَيْدٌ",
+     "alasan": "Ini isim, bertanwin."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "مَدْرَسَةٌ",
+   "arti": "sekolah",
+   "pilihan": [
+    {
+     "teks": "isim",
+     "alasan": "Bertanwin."
+    },
+    {
+     "teks": "fi'il",
+     "alasan": "Belum tepat. Bertanwin."
+    },
+    {
+     "teks": "harf",
+     "alasan": "Belum tepat. Bertanwin."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l05",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "إِلَى",
+   "arti": "ke",
+   "pilihan": [
+    {
+     "teks": "harf",
+     "alasan": "Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "teks": "isim",
+     "alasan": "Belum tepat. Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "teks": "fi'il",
+     "alasan": "Belum tepat. Tidak menerima ciri isim maupun fi'il."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l06",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk jenis kata apa?",
+   "pasangan": [
+    {
+     "kiri": "جَمِيلٌ",
+     "kanan": "isim",
+     "alasan": "Bertanwin. Kata sifat termasuk isim."
+    },
+    {
+     "kiri": "هَلْ",
+     "kanan": "harf",
+     "alasan": "Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "kiri": "كَتَبَتْ",
+     "kanan": "fi'il",
+     "alasan": "Diakhiri ta ta'nits sakinah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l07",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Susun kalimat: \"Zaid telah menulis.\"",
+   "potongan": [
+    "كَتَبَ",
+    "زَيْدٌ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Fi'il كَتَبَ diikuti isim زَيْدٌ.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l08",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Beri harakat agar dibaca \"jalasa\" (telah duduk)",
+   "jawabanSah": [
+    "جَلَسَ"
+   ],
+   "penjelasan": "جَلَسَ berarti telah duduk.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "رَجُلٌ",
+   "pilihan": [
+    {
+     "teks": "laki-laki",
+     "alasan": "رَجُلٌ berarti laki-laki."
+    },
+    {
+     "teks": "masjid itu",
+     "alasan": "Itu arti الْمَسْجِدُ."
+    },
+    {
+     "teks": "besar",
+     "alasan": "Itu arti كَبِيرٌ."
+    },
+    {
+     "teks": "anak laki-laki",
+     "alasan": "Itu arti وَلَدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "ذَهَبَ",
+   "pilihan": [
+    {
+     "teks": "telah pergi",
+     "alasan": "ذَهَبَ berarti telah pergi."
+    },
+    {
+     "teks": "telah duduk",
+     "alasan": "Itu arti جَلَسَ."
+    },
+    {
+     "teks": "indah",
+     "alasan": "Itu arti جَمِيلٌ."
+    },
+    {
+     "teks": "apakah",
+     "alasan": "Itu arti هَلْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "خَرَجَ",
+   "pilihan": [
+    {
+     "teks": "telah keluar",
+     "alasan": "خَرَجَ berarti telah keluar."
+    },
+    {
+     "teks": "telah pergi",
+     "alasan": "Itu arti ذَهَبَ."
+    },
+    {
+     "teks": "anak laki-laki",
+     "alasan": "Itu arti وَلَدٌ."
+    },
+    {
+     "teks": "indah",
+     "alasan": "Itu arti جَمِيلٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kata"
+   ],
+   "tanya": "Kata sifat seperti كَبِيرٌ (besar) termasuk jenis apa?",
+   "pilihan": [
+    {
+     "teks": "Isim",
+     "alasan": "Kata sifat menerima tanwin dan alif lam, jadi termasuk isim."
+    },
+    {
+     "teks": "Fi'il",
+     "alasan": "Kata ini tidak menunjukkan waktu kejadian."
+    },
+    {
+     "teks": "Harf",
+     "alasan": "Kata ini punya makna sendiri."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "jenis-kata"
+   ],
+   "tanya": "Kata mana yang berupa isim?",
+   "pilihan": [
+    {
+     "teks": "بَيْتٌ",
+     "alasan": "Bertanwin, artinya rumah."
+    },
+    {
+     "teks": "ذَهَبَ",
+     "alasan": "Ini fi'il, artinya telah pergi."
+    },
+    {
+     "teks": "مِنْ",
+     "alasan": "Ini harf, artinya dari."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-isim"
+   ],
+   "tanya": "Ciri mana yang khusus dimiliki isim?",
+   "pilihan": [
+    {
+     "teks": "Menerima alif lam",
+     "alasan": "Alif lam hanya masuk ke isim."
+    },
+    {
+     "teks": "Menerima قَدْ",
+     "alasan": "Itu ciri fi'il."
+    },
+    {
+     "teks": "Menerima سَوْفَ",
+     "alasan": "Itu ciri fi'il mudhari'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-fiil"
+   ],
+   "tanya": "Kata mana yang berupa fi'il?",
+   "pilihan": [
+    {
+     "teks": "يَقْرَأُ",
+     "alasan": "Artinya sedang membaca. Bisa didahului سَوْفَ."
+    },
+    {
+     "teks": "قَلَمٌ",
+     "alasan": "Bertanwin, jadi isim."
+    },
+    {
+     "teks": "عَلَى",
+     "alasan": "Ini harf, artinya di atas."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-fiil"
+   ],
+   "tanya": "سَوْفَ hanya bisa diikuti oleh apa?",
+   "pilihan": [
+    {
+     "teks": "Fi'il mudhari'",
+     "alasan": "Contohnya سَوْفَ يَكْتُبُ."
+    },
+    {
+     "teks": "Isim",
+     "alasan": "Isim tidak menerima سَوْفَ."
+    },
+    {
+     "teks": "Fi'il madhi",
+     "alasan": "سَوْفَ bermakna akan datang, jadi tidak cocok dengan masa lampau."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-fiil"
+   ],
+   "tanya": "Apa jenis kata جَلَسَتْ?",
+   "pilihan": [
+    {
+     "teks": "Fi'il",
+     "alasan": "Ta sukun di akhirnya adalah ciri fi'il madhi."
+    },
+    {
+     "teks": "Isim",
+     "alasan": "Isim tidak menerima ta sukun."
+    },
+    {
+     "teks": "Harf",
+     "alasan": "Kata ini punya makna perbuatan: telah duduk."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Bagaimana cara memastikan sebuah kata adalah harf?",
+   "pilihan": [
+    {
+     "teks": "Tidak menerima ciri isim maupun fi'il",
+     "alasan": "Itulah tanda harf menurut ulama nahwu."
+    },
+    {
+     "teks": "Terdiri dari dua huruf",
+     "alasan": "هُوَ juga dua huruf, tetapi isim."
+    },
+    {
+     "teks": "Selalu di awal kalimat",
+     "alasan": "Harf bisa berada di tengah kalimat."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "خَرَجَ",
+   "arti": "telah keluar",
+   "pilihan": [
+    {
+     "teks": "fi'il",
+     "alasan": "Bisa didahului قَدْ dan menunjukkan waktu lampau."
+    },
+    {
+     "teks": "harf",
+     "alasan": "Belum tepat. Bisa didahului قَدْ dan menunjukkan waktu lampau."
+    },
+    {
+     "teks": "isim",
+     "alasan": "Belum tepat. Bisa didahului قَدْ dan menunjukkan waktu lampau."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "عَلَى",
+   "arti": "di atas",
+   "pilihan": [
+    {
+     "teks": "harf",
+     "alasan": "Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "teks": "isim",
+     "alasan": "Belum tepat. Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "teks": "fi'il",
+     "alasan": "Belum tepat. Tidak menerima ciri isim maupun fi'il."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "الرَّجُلُ",
+   "arti": "laki-laki itu",
+   "pilihan": [
+    {
+     "teks": "isim",
+     "alasan": "Beralif lam."
+    },
+    {
+     "teks": "harf",
+     "alasan": "Belum tepat. Beralif lam."
+    },
+    {
+     "teks": "fi'il",
+     "alasan": "Belum tepat. Beralif lam."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "يَجْلِسُ",
+   "arti": "sedang duduk",
+   "pilihan": [
+    {
+     "teks": "fi'il",
+     "alasan": "Bisa didahului سَوْفَ."
+    },
+    {
+     "teks": "harf",
+     "alasan": "Belum tepat. Bisa didahului سَوْفَ."
+    },
+    {
+     "teks": "isim",
+     "alasan": "Belum tepat. Bisa didahului سَوْفَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "هَلْ",
+   "arti": "apakah",
+   "pilihan": [
+    {
+     "teks": "harf",
+     "alasan": "Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "teks": "fi'il",
+     "alasan": "Belum tepat. Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "teks": "isim",
+     "alasan": "Belum tepat. Tidak menerima ciri isim maupun fi'il."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "زَيْدٌ",
+   "arti": "Zaid",
+   "pilihan": [
+    {
+     "teks": "isim",
+     "alasan": "Bertanwin. Nama orang termasuk isim."
+    },
+    {
+     "teks": "fi'il",
+     "alasan": "Belum tepat. Bertanwin. Nama orang termasuk isim."
+    },
+    {
+     "teks": "harf",
+     "alasan": "Belum tepat. Bertanwin. Nama orang termasuk isim."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "كَتَبَتْ",
+   "arti": "dia (pr) telah menulis",
+   "pilihan": [
+    {
+     "teks": "fi'il",
+     "alasan": "Diakhiri ta ta'nits sakinah."
+    },
+    {
+     "teks": "harf",
+     "alasan": "Belum tepat. Diakhiri ta ta'nits sakinah."
+    },
+    {
+     "teks": "isim",
+     "alasan": "Belum tepat. Diakhiri ta ta'nits sakinah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "لَمْ",
+   "arti": "tidak, belum",
+   "pilihan": [
+    {
+     "teks": "harf",
+     "alasan": "Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "teks": "fi'il",
+     "alasan": "Belum tepat. Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "teks": "isim",
+     "alasan": "Belum tepat. Tidak menerima ciri isim maupun fi'il."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "جَمِيلٌ",
+   "arti": "indah",
+   "pilihan": [
+    {
+     "teks": "isim",
+     "alasan": "Bertanwin. Kata sifat termasuk isim."
+    },
+    {
+     "teks": "harf",
+     "alasan": "Belum tepat. Bertanwin. Kata sifat termasuk isim."
+    },
+    {
+     "teks": "fi'il",
+     "alasan": "Belum tepat. Bertanwin. Kata sifat termasuk isim."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Termasuk jenis kata apa?",
+   "ar": "سَيَذْهَبُ",
+   "arti": "akan pergi",
+   "pilihan": [
+    {
+     "teks": "fi'il",
+     "alasan": "Diawali sin yang berarti akan."
+    },
+    {
+     "teks": "harf",
+     "alasan": "Belum tepat. Diawali sin yang berarti akan."
+    },
+    {
+     "teks": "isim",
+     "alasan": "Belum tepat. Diawali sin yang berarti akan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k18",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: termasuk jenis kata apa?",
+   "pasangan": [
+    {
+     "kiri": "إِلَى",
+     "kanan": "harf",
+     "alasan": "Tidak menerima ciri isim maupun fi'il."
+    },
+    {
+     "kiri": "خَرَجَ",
+     "kanan": "fi'il",
+     "alasan": "Bisa didahului قَدْ dan menunjukkan waktu lampau."
+    },
+    {
+     "kiri": "جَمِيلٌ",
+     "kanan": "isim",
+     "alasan": "Bertanwin. Kata sifat termasuk isim."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k19",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "الْمَسْجِدُ",
+     "kanan": "masjid itu",
+     "alasan": "Dibaca al-masjidu."
+    },
+    {
+     "kiri": "وَلَدٌ",
+     "kanan": "anak laki-laki",
+     "alasan": "Dibaca waladun."
+    },
+    {
+     "kiri": "رَجُلٌ",
+     "kanan": "laki-laki",
+     "alasan": "Dibaca rajulun."
+    },
+    {
+     "kiri": "ذَهَبَ",
+     "kanan": "telah pergi",
+     "alasan": "Dibaca dzahaba."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k20",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "خَرَجَ",
+     "kanan": "telah keluar",
+     "alasan": "Dibaca kharaja."
+    },
+    {
+     "kiri": "جَلَسَ",
+     "kanan": "telah duduk",
+     "alasan": "Dibaca jalasa."
+    },
+    {
+     "kiri": "كَبِيرٌ",
+     "kanan": "besar",
+     "alasan": "Dibaca kabiirun."
+    },
+    {
+     "kiri": "جَمِيلٌ",
+     "kanan": "indah",
+     "alasan": "Dibaca jamiilun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k21",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Susun kalimat: \"Pena itu di atas buku.\"",
+   "potongan": [
+    "الْقَلَمُ",
+    "عَلَى",
+    "الْكِتَابِ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Isim, lalu harf عَلَى, lalu isim yang dijarkan.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k22",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "ciri-harf"
+   ],
+   "tanya": "Susun kalimat: \"Anak itu pergi ke sekolah.\"",
+   "potongan": [
+    "ذَهَبَ",
+    "الْوَلَدُ",
+    "إِلَى",
+    "الْمَدْرَسَةِ"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "Harf إِلَى selalu diikuti isim.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k23",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Beri harakat agar dibaca \"kabiirun\" (besar)",
+   "jawabanSah": [
+    "كَبِيرٌ"
+   ],
+   "penjelasan": "كَبِيرٌ berarti besar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k24",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Beri harakat agar dibaca \"jamiilun\" (indah)",
+   "jawabanSah": [
+    "جَمِيلٌ"
+   ],
+   "penjelasan": "جَمِيلٌ berarti indah.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k25",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Beri harakat agar dibaca \"'alaa\" (di atas)",
+   "jawabanSah": [
+    "عَلَى"
+   ],
+   "penjelasan": "عَلَى berarti di atas.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k26",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Beri harakat agar dibaca \"hal\" (apakah)",
+   "jawabanSah": [
+    "هَلْ"
+   ],
+   "penjelasan": "هَلْ berarti apakah.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k27",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "الْمَسْجِدُ",
+   "pilihan": [
+    {
+     "teks": "masjid itu",
+     "alasan": "الْمَسْجِدُ berarti masjid itu."
+    },
+    {
+     "teks": "telah keluar",
+     "alasan": "Itu arti خَرَجَ."
+    },
+    {
+     "teks": "besar",
+     "alasan": "Itu arti كَبِيرٌ."
+    },
+    {
+     "teks": "anak laki-laki",
+     "alasan": "Itu arti وَلَدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k28",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "وَلَدٌ",
+   "pilihan": [
+    {
+     "teks": "anak laki-laki",
+     "alasan": "وَلَدٌ berarti anak laki-laki."
+    },
+    {
+     "teks": "di atas",
+     "alasan": "Itu arti عَلَى."
+    },
+    {
+     "teks": "telah keluar",
+     "alasan": "Itu arti خَرَجَ."
+    },
+    {
+     "teks": "telah pergi",
+     "alasan": "Itu arti ذَهَبَ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "رَجُلٌ",
+   "pilihan": [
+    {
+     "teks": "laki-laki",
+     "alasan": "رَجُلٌ berarti laki-laki."
+    },
+    {
+     "teks": "masjid itu",
+     "alasan": "Itu arti الْمَسْجِدُ."
+    },
+    {
+     "teks": "besar",
+     "alasan": "Itu arti كَبِيرٌ."
+    },
+    {
+     "teks": "anak laki-laki",
+     "alasan": "Itu arti وَلَدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "ذَهَبَ",
+   "pilihan": [
+    {
+     "teks": "telah pergi",
+     "alasan": "ذَهَبَ berarti telah pergi."
+    },
+    {
+     "teks": "telah duduk",
+     "alasan": "Itu arti جَلَسَ."
+    },
+    {
+     "teks": "indah",
+     "alasan": "Itu arti جَمِيلٌ."
+    },
+    {
+     "teks": "apakah",
+     "alasan": "Itu arti هَلْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k31",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "خَرَجَ",
+   "pilihan": [
+    {
+     "teks": "telah keluar",
+     "alasan": "خَرَجَ berarti telah keluar."
+    },
+    {
+     "teks": "telah pergi",
+     "alasan": "Itu arti ذَهَبَ."
+    },
+    {
+     "teks": "anak laki-laki",
+     "alasan": "Itu arti وَلَدٌ."
+    },
+    {
+     "teks": "indah",
+     "alasan": "Itu arti جَمِيلٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L02-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-02"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "جَلَسَ",
+   "pilihan": [
+    {
+     "teks": "telah duduk",
+     "alasan": "جَلَسَ berarti telah duduk."
+    },
+    {
+     "teks": "indah",
+     "alasan": "Itu arti جَمِيلٌ."
+    },
+    {
+     "teks": "telah keluar",
+     "alasan": "Itu arti خَرَجَ."
+    },
+    {
+     "teks": "apakah",
+     "alasan": "Itu arti هَلْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Isim**: tanwin, alif lam, jar",
+    "كِتَابٌ"
+   ],
+   [
+    "**Fi'il**: قَدْ, سَوْفَ, ta sukun",
+    "كَتَبَتْ"
+   ],
+   [
+    "**Harf**: tanpa ciri",
+    "فِي"
+   ]
+  ]
+ }
+}

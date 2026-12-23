@@ -1,0 +1,1805 @@
+{
+ "id": 20,
+ "jenjang": "lanjut",
+ "judul": "'Adad dan ma'dud",
+ "prasyarat": [
+  3,
+  9,
+  11,
+  16
+ ],
+ "tujuan": [
+  "Membaca bilangan 1 sampai 100 dan ribuan dengan jenis yang benar.",
+  "Memberi i'rab bilangan dan benda yang dihitung."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab 'adad"
+  },
+  {
+   "kitab": "Jami' ad-Durus al-'Arabiyyah",
+   "bab": "pembahasan 'adad"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Satu dan dua",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[['adad]] adalah bilangan, dan [[ma'dud]] adalah yang dihitung."
+    },
+    {
+     "t": "p",
+     "isi": "Satu dan dua ditulis **setelah** ma'dud sebagai na'at, dan mengikuti jenisnya."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Mudzakkar",
+      "Muannats"
+     ],
+     "baris": [
+      [
+       "كِتَابٌ وَاحِدٌ",
+       "سَيَّارَةٌ وَاحِدَةٌ"
+      ],
+      [
+       "كِتَابَانِ اِثْنَانِ",
+       "سَيَّارَتَانِ اِثْنَتَانِ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "كِتَابَانِ saja sudah berarti \"dua buku\". اِثْنَانِ hanya menegaskan."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Tiga sampai sepuluh",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Di sini aturannya **berlawanan**: jika ma'dud mudzakkar, bilangan memakai ة. Jika ma'dud muannats, bilangan tanpa ة."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Ma'dud",
+      "Contoh",
+      "Arti"
+     ],
+     "baris": [
+      [
+       "mudzakkar",
+       "ثَلَاثَةُ كُتُبٍ",
+       "tiga buku"
+      ],
+      [
+       "muannats",
+       "ثَلَاثُ سَيَّارَاتٍ",
+       "tiga mobil"
+      ],
+      [
+       "mudzakkar",
+       "عَشَرَةُ رِجَالٍ",
+       "sepuluh laki-laki"
+      ],
+      [
+       "muannats",
+       "عَشْرُ نِسَاءٍ",
+       "sepuluh perempuan"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Ma'dudnya **jamak dan jar** sebagai mudhaf ilaih. Bilangannya di-i'rab sesuai kedudukan."
+    },
+    {
+     "t": "catatan",
+     "isi": "Jenis dilihat dari bentuk **mufrad** ma'dud. كُتُبٌ mufradnya كِتَابٌ, mudzakkar, jadi ثَلَاثَةُ."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Sebelas sampai sembilan belas",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "Bilangan belasan tersusun dari dua kata, keduanya **mabni atas fathah**, kecuali 12 yang bagian pertamanya mu'rab seperti mutsanna."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Angka",
+      "Mudzakkar",
+      "Muannats"
+     ],
+     "baris": [
+      [
+       "11",
+       "أَحَدَ عَشَرَ طَالِبًا",
+       "إِحْدَى عَشْرَةَ طَالِبَةً"
+      ],
+      [
+       "12",
+       "اِثْنَا عَشَرَ طَالِبًا",
+       "اِثْنَتَا عَشْرَةَ طَالِبَةً"
+      ],
+      [
+       "13",
+       "ثَلَاثَةَ عَشَرَ طَالِبًا",
+       "ثَلَاثَ عَشْرَةَ طَالِبَةً"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Ma'dudnya **mufrad dan nashab** sebagai tamyiz."
+    },
+    {
+     "t": "catatan",
+     "isi": "Pada 13 sampai 19, satuannya berlawanan jenis dengan ma'dud, sedangkan عَشَرَ mengikuti ma'dud."
+    }
+   ],
+   "catatanKhilaf": null
+  },
+  {
+   "judul": "Puluhan, ratusan, dan ribuan",
+   "isi": [
+    {
+     "t": "tabel",
+     "kepala": [
+      "Angka",
+      "Bentuk",
+      "Ma'dud"
+     ],
+     "baris": [
+      [
+       "20, 30, ... 90",
+       "عِشْرُونَ، ثَلَاثُونَ، تِسْعُونَ",
+       "mufrad nashab"
+      ],
+      [
+       "21 dst.",
+       "وَاحِدٌ وَعِشْرُونَ",
+       "mufrad nashab"
+      ],
+      [
+       "100",
+       "مِئَةٌ",
+       "mufrad jar"
+      ],
+      [
+       "1000",
+       "أَلْفٌ",
+       "mufrad jar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "isi": "Puluhan di-i'rab seperti jamak mudzakkar salim: rafa' عِشْرُونَ, nashab dan jar عِشْرِينَ. Bentuknya sama untuk kedua jenis."
+    },
+    {
+     "t": "catatan",
+     "isi": "مِئَةٌ sering ditulis مِائَةٌ. Alifnya tidak dibaca: mi'atun."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "قَرَأَ زَيْدٌ كِتَابًا وَاحِدًا",
+   "arti": "Zaid membaca satu buku.",
+   "ket": "زَيْدٌ fa'il, كِتَابًا maf'ul bih, وَاحِدًا na'at.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "قَرَأَ زَيْدٌ ثَلَاثَةَ كُتُبٍ",
+   "arti": "Zaid membaca tiga buku.",
+   "ket": "زَيْدٌ fa'il, ثَلَاثَةَ maf'ul bih, كُتُبٍ mudhaf ilaih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "حَضَرَ خَمْسَةُ رِجَالٍ",
+   "arti": "Lima laki-laki telah hadir.",
+   "ket": "خَمْسَةُ fa'il, رِجَالٍ mudhaf ilaih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ",
+   "arti": "Di rumah itu ada empat kamar.",
+   "ket": "الْبَيْتِ isim majrur, أَرْبَعُ mubtada muakhkhar, غُرَفٍ mudhaf ilaih. غُرْفَةٌ muannats, jadi أَرْبَعُ tanpa ta.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "رَأَيْتُ اِثْنَيْ عَشَرَ طَالِبًا",
+   "arti": "Saya melihat dua belas siswa.",
+   "ket": "اِثْنَيْ maf'ul bih, طَالِبًا tamyiz.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "حَضَرَ عِشْرُونَ طَالِبًا",
+   "arti": "Dua puluh siswa telah hadir.",
+   "ket": "عِشْرُونَ fa'il, طَالِبًا tamyiz.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "اِشْتَرَى التَّاجِرُ ثَلَاثِينَ كِتَابًا",
+   "arti": "Pedagang itu membeli tiga puluh buku.",
+   "ket": "التَّاجِرُ fa'il, ثَلَاثِينَ maf'ul bih, كِتَابًا tamyiz.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "فِي الْمَكْتَبَةِ أَلْفُ كِتَابٍ",
+   "arti": "Di perpustakaan itu ada seribu buku.",
+   "ket": "الْمَكْتَبَةِ isim majrur, أَلْفُ mubtada muakhkhar, كِتَابٍ mudhaf ilaih.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Menyamakan jenis bilangan 3 sampai 10",
+   "salah": "ثَلَاثُ كُتُبٍ",
+   "benar": "ثَلَاثَةُ كُتُبٍ",
+   "alasan": "كِتَابٌ mudzakkar, jadi bilangannya memakai ta."
+  },
+  {
+   "judul": "Menjamakkan ma'dud setelah puluhan",
+   "salah": "عِشْرُونَ كُتُبًا",
+   "benar": "عِشْرُونَ كِتَابًا",
+   "alasan": "Ma'dud 11 sampai 99 selalu mufrad nashab."
+  },
+  {
+   "judul": "Melihat jenis dari bentuk jamak",
+   "salah": "كُتُبٌ dianggap muannats sehingga ditulis ثَلَاثُ",
+   "benar": "lihat mufradnya, كِتَابٌ",
+   "alasan": "Penentu jenis adalah bentuk mufrad."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L20-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "satu-dua"
+   ],
+   "tanya": "Mana yang benar untuk \"satu sekolah\"?",
+   "pilihan": [
+    {
+     "teks": "مَدْرَسَةٌ وَاحِدَةٌ",
+     "alasan": "Bilangan mengikuti jenis ma'dud."
+    },
+    {
+     "teks": "مَدْرَسَةٌ وَاحِدٌ",
+     "alasan": "Ma'dudnya muannats."
+    },
+    {
+     "teks": "وَاحِدَةُ مَدْرَسَةٍ",
+     "alasan": "Satu ditulis setelah ma'dud."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Lengkapi: قَرَأْتُ ... صَفْحَةً (dua puluh halaman)",
+   "pilihan": [
+    {
+     "teks": "عِشْرِينَ",
+     "alasan": "Maf'ul bih, nashab dengan ya."
+    },
+    {
+     "teks": "عِشْرُونَ",
+     "alasan": "Wau untuk rafa'."
+    },
+    {
+     "teks": "عِشْرَةَ",
+     "alasan": "Bukan bentuk dua puluh."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Bagaimana bentuk ma'dud setelah bilangan ini?",
+   "ar": "سَبْعَةُ",
+   "arti": "tujuh",
+   "pilihan": [
+    {
+     "teks": "jamak jar",
+     "alasan": "Bilangan 3 sampai 10."
+    },
+    {
+     "teks": "mufrad jar",
+     "alasan": "Belum tepat. Bilangan 3 sampai 10."
+    },
+    {
+     "teks": "mufrad nashab",
+     "alasan": "Belum tepat. Bilangan 3 sampai 10."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Bagaimana bentuk ma'dud setelah bilangan ini?",
+   "ar": "عَشَرَةُ",
+   "arti": "sepuluh",
+   "pilihan": [
+    {
+     "teks": "jamak jar",
+     "alasan": "Bilangan 3 sampai 10."
+    },
+    {
+     "teks": "mufrad nashab",
+     "alasan": "Belum tepat. Bilangan 3 sampai 10."
+    },
+    {
+     "teks": "mufrad jar",
+     "alasan": "Belum tepat. Bilangan 3 sampai 10."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l05",
+   "untuk": "latihan",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: bagaimana bentuk ma'dud setelah bilangan ini?",
+   "pasangan": [
+    {
+     "kiri": "أَلْفُ",
+     "kanan": "mufrad jar",
+     "alasan": "Seratus dan seribu."
+    },
+    {
+     "kiri": "تِسْعَةَ عَشَرَ",
+     "kanan": "mufrad nashab",
+     "alasan": "Bilangan 11 sampai 99."
+    },
+    {
+     "kiri": "عَشَرَةُ",
+     "kanan": "jamak jar",
+     "alasan": "Bilangan 3 sampai 10."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l06",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "satu-dua"
+   ],
+   "tanya": "Apa kedudukan وَاحِدًا dalam kalimat ini?",
+   "ar": "قَرَأَ زَيْدٌ كِتَابًا وَاحِدًا",
+   "arti": "Zaid membaca satu buku.",
+   "pilihan": [
+    {
+     "teks": "na'at",
+     "alasan": "Na'at, manshub dengan fathah."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    },
+    {
+     "teks": "tamyiz",
+     "alasan": "Tamyiz: menghilangkan kesamaran. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l07",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "satu-dua"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "قَرَأَ زَيْدٌ كِتَابًا وَاحِدًا",
+   "arti": "Zaid membaca satu buku.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "tamyiz",
+       "na'at",
+       "maf'ul bih",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "dhammah",
+       "alif",
+       "fathah"
+      ],
+      "alasan": [
+       "Didahului huruf jar",
+       "Menghilangkan kesamaran",
+       "Sasaran perbuatan",
+       "Menyifati kata sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "na'at",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Menyifati kata sebelumnya"
+      }
+     ],
+     "penjelasan": "Na'at, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l08",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "فِي الْمَكْتَبَةِ أَلْفُ كِتَابٍ",
+   "arti": "Di perpustakaan itu ada seribu buku.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mudhaf ilaih",
+       "maf'ul bih",
+       "na'at"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "dhammah",
+       "fathah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Menyifati kata sebelumnya",
+       "Menerangkan mubtada",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mudhaf ilaih",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Sandaran bagi isim sebelumnya"
+      }
+     ],
+     "penjelasan": "Mudhaf ilaih, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l09",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Zaid membaca tiga buku.\"",
+   "potongan": [
+    "قَرَأَ",
+    "زَيْدٌ",
+    "ثَلَاثَةَ",
+    "كُتُبٍ"
+   ],
+   "pengecoh": [
+    "كُتُبٌ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "زَيْدٌ fa'il, ثَلَاثَةَ maf'ul bih, كُتُبٍ mudhaf ilaih. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l10",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Beri harakat: \"Zaid membaca tiga buku.\"",
+   "jawabanSah": [
+    "قَرَأَ زَيْدٌ ثَلَاثَةَ كُتُبٍ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "قَرَأَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "زَيْدٌ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "ثَلَاثَةَ",
+     "isi": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "kata": "كُتُبٍ",
+     "isi": "Mudhaf ilaih, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-20"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "أَرْبَعَةٌ",
+   "pilihan": [
+    {
+     "teks": "empat",
+     "alasan": "أَرْبَعَةٌ berarti empat."
+    },
+    {
+     "teks": "tiga",
+     "alasan": "Itu arti ثَلَاثَةٌ."
+    },
+    {
+     "teks": "halaman",
+     "alasan": "Itu arti صَفْحَةٌ."
+    },
+    {
+     "teks": "seratus",
+     "alasan": "Itu arti مِئَةٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Mana yang benar untuk \"lima pena\"?",
+   "pilihan": [
+    {
+     "teks": "خَمْسَةُ أَقْلَامٍ",
+     "alasan": "قَلَمٌ mudzakkar, jadi bilangannya ber-ta."
+    },
+    {
+     "teks": "خَمْسُ أَقْلَامٍ",
+     "alasan": "Tanpa ta untuk ma'dud muannats."
+    },
+    {
+     "teks": "خَمْسَةُ قَلَمٍ",
+     "alasan": "Ma'dud 3 sampai 10 harus jamak."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Mana yang benar untuk \"tujuh malam\"? لَيْلَةٌ muannats ...",
+   "pilihan": [
+    {
+     "teks": "سَبْعُ لَيَالٍ",
+     "alasan": "Ma'dud muannats, bilangan tanpa ta."
+    },
+    {
+     "teks": "سَبْعَةُ لَيَالٍ",
+     "alasan": "Dengan ta untuk ma'dud mudzakkar."
+    },
+    {
+     "teks": "سَبْعُ لَيْلَةٍ",
+     "alasan": "Ma'dudnya harus jamak."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "belasan"
+   ],
+   "tanya": "Mana yang benar untuk \"lima belas siswa\"?",
+   "pilihan": [
+    {
+     "teks": "خَمْسَةَ عَشَرَ طَالِبًا",
+     "alasan": "Satuan berlawanan, puluhan mengikuti, ma'dud mufrad nashab."
+    },
+    {
+     "teks": "خَمْسَ عَشْرَةَ طَالِبًا",
+     "alasan": "Susunan ini untuk ma'dud muannats."
+    },
+    {
+     "teks": "خَمْسَةَ عَشَرَ طُلَّابٍ",
+     "alasan": "Ma'dud belasan harus mufrad nashab."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "belasan"
+   ],
+   "tanya": "Apa i'rab أَحَدَ عَشَرَ pada حَضَرَ أَحَدَ عَشَرَ طَالِبًا?",
+   "pilihan": [
+    {
+     "teks": "Mabni atas fathah kedua bagiannya, fi mahalli rafa'",
+     "alasan": "Ia fa'il, tetapi bentuknya tetap."
+    },
+    {
+     "teks": "Manshub dengan fathah",
+     "alasan": "Fathah di sini tanda bina', bukan nashab."
+    },
+    {
+     "teks": "Majrur",
+     "alasan": "Tidak ada yang menjarkan."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Mana yang benar untuk \"seratus buku\"?",
+   "pilihan": [
+    {
+     "teks": "مِئَةُ كِتَابٍ",
+     "alasan": "Ma'dud mufrad dan jar."
+    },
+    {
+     "teks": "مِئَةُ كُتُبٍ",
+     "alasan": "Ma'dud 100 harus mufrad."
+    },
+    {
+     "teks": "مِئَةٌ كِتَابًا",
+     "alasan": "Ma'dud 100 menjadi mudhaf ilaih."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Bagaimana bentuk ma'dud setelah bilangan ini?",
+   "ar": "أَرْبَعُونَ",
+   "arti": "empat puluh",
+   "pilihan": [
+    {
+     "teks": "mufrad nashab",
+     "alasan": "Bilangan 11 sampai 99."
+    },
+    {
+     "teks": "mufrad jar",
+     "alasan": "Belum tepat. Bilangan 11 sampai 99."
+    },
+    {
+     "teks": "jamak jar",
+     "alasan": "Belum tepat. Bilangan 11 sampai 99."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Bagaimana bentuk ma'dud setelah bilangan ini?",
+   "ar": "مِئَةُ",
+   "arti": "seratus",
+   "pilihan": [
+    {
+     "teks": "mufrad jar",
+     "alasan": "Seratus dan seribu."
+    },
+    {
+     "teks": "jamak jar",
+     "alasan": "Belum tepat. Seratus dan seribu."
+    },
+    {
+     "teks": "mufrad nashab",
+     "alasan": "Belum tepat. Seratus dan seribu."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Bagaimana bentuk ma'dud setelah bilangan ini?",
+   "ar": "تِسْعَةَ عَشَرَ",
+   "arti": "sembilan belas",
+   "pilihan": [
+    {
+     "teks": "mufrad nashab",
+     "alasan": "Bilangan 11 sampai 99."
+    },
+    {
+     "teks": "mufrad jar",
+     "alasan": "Belum tepat. Bilangan 11 sampai 99."
+    },
+    {
+     "teks": "jamak jar",
+     "alasan": "Belum tepat. Bilangan 11 sampai 99."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Bagaimana bentuk ma'dud setelah bilangan ini?",
+   "ar": "أَلْفُ",
+   "arti": "seribu",
+   "pilihan": [
+    {
+     "teks": "mufrad jar",
+     "alasan": "Seratus dan seribu."
+    },
+    {
+     "teks": "mufrad nashab",
+     "alasan": "Belum tepat. Seratus dan seribu."
+    },
+    {
+     "teks": "jamak jar",
+     "alasan": "Belum tepat. Seratus dan seribu."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Apa kedudukan زَيْدٌ dalam kalimat ini?",
+   "ar": "قَرَأَ زَيْدٌ ثَلَاثَةَ كُتُبٍ",
+   "arti": "Zaid membaca tiga buku.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Apa kedudukan ثَلَاثَةَ dalam kalimat ini?",
+   "ar": "قَرَأَ زَيْدٌ ثَلَاثَةَ كُتُبٍ",
+   "arti": "Zaid membaca tiga buku.",
+   "pilihan": [
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih, manshub dengan fathah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Apa kedudukan خَمْسَةُ dalam kalimat ini?",
+   "ar": "حَضَرَ خَمْسَةُ رِجَالٍ",
+   "arti": "Lima laki-laki telah hadir.",
+   "pilihan": [
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Apa kedudukan رِجَالٍ dalam kalimat ini?",
+   "ar": "حَضَرَ خَمْسَةُ رِجَالٍ",
+   "arti": "Lima laki-laki telah hadir.",
+   "pilihan": [
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih, majrur dengan kasrah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Na'at: menyifati kata sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Apa kedudukan غُرَفٍ dalam kalimat ini?",
+   "ar": "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ",
+   "arti": "Di rumah itu ada empat kamar.",
+   "pilihan": [
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih, majrur dengan kasrah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "belasan"
+   ],
+   "tanya": "Apa kedudukan طَالِبًا dalam kalimat ini?",
+   "ar": "رَأَيْتُ اِثْنَيْ عَشَرَ طَالِبًا",
+   "arti": "Saya melihat dua belas siswa.",
+   "pilihan": [
+    {
+     "teks": "tamyiz",
+     "alasan": "Tamyiz, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur: didahului huruf jar. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k16",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Apa kedudukan طَالِبًا dalam kalimat ini?",
+   "ar": "حَضَرَ عِشْرُونَ طَالِبًا",
+   "arti": "Dua puluh siswa telah hadir.",
+   "pilihan": [
+    {
+     "teks": "tamyiz",
+     "alasan": "Tamyiz, manshub dengan fathah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Na'at: menyifati kata sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k17",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Apa kedudukan كِتَابًا dalam kalimat ini?",
+   "ar": "اِشْتَرَى التَّاجِرُ ثَلَاثِينَ كِتَابًا",
+   "arti": "Pedagang itu membeli tiga puluh buku.",
+   "pilihan": [
+    {
+     "teks": "tamyiz",
+     "alasan": "Tamyiz, manshub dengan fathah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k18",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Apa kedudukan كِتَابٍ dalam kalimat ini?",
+   "ar": "فِي الْمَكْتَبَةِ أَلْفُ كِتَابٍ",
+   "arti": "Di perpustakaan itu ada seribu buku.",
+   "pilihan": [
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih, majrur dengan kasrah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "na'at",
+     "alasan": "Na'at: menyifati kata sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k19",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "قَرَأَ زَيْدٌ ثَلَاثَةَ كُتُبٍ",
+   "arti": "Zaid membaca tiga buku.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "maf'ul bih",
+       "mudhaf ilaih",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "dhammah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Sandaran bagi isim sebelumnya",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "isim majrur",
+       "fa'il",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "ya",
+       "kasrah",
+       "wau",
+       "fathah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Pelaku setelah fi'il ma'lum",
+       "Sasaran perbuatan",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "maf'ul bih",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Sasaran perbuatan"
+      }
+     ],
+     "penjelasan": "Maf'ul bih, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k20",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "حَضَرَ خَمْسَةُ رِجَالٍ",
+   "arti": "Lima laki-laki telah hadir.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada",
+       "fa'il",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Pelaku setelah fi'il ma'lum",
+       "Sasaran perbuatan",
+       "Menerangkan mubtada",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "fa'il",
+       "hukum": "rafa'",
+       "tanda": "dhammah",
+       "alasan": "Pelaku setelah fi'il ma'lum"
+      }
+     ],
+     "penjelasan": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "na'at",
+       "mudhaf ilaih",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "wau",
+       "kasrah",
+       "alif",
+       "ya"
+      ],
+      "alasan": [
+       "Menyifati kata sebelumnya",
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mudhaf ilaih",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Sandaran bagi isim sebelumnya"
+      }
+     ],
+     "penjelasan": "Mudhaf ilaih, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k21",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ",
+   "arti": "Di rumah itu ada empat kamar.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "mubtada",
+       "maf'ul bih",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "alif",
+       "fathah",
+       "ya",
+       "kasrah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sasaran perbuatan",
+       "Sandaran bagi isim sebelumnya",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mudhaf ilaih",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Sandaran bagi isim sebelumnya"
+      }
+     ],
+     "penjelasan": "Mudhaf ilaih, majrur dengan kasrah. غُرْفَةٌ muannats, jadi أَرْبَعُ tanpa ta."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k22",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "belasan"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "رَأَيْتُ اِثْنَيْ عَشَرَ طَالِبًا",
+   "arti": "Saya melihat dua belas siswa.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "tamyiz",
+       "mubtada",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menghilangkan kesamaran",
+       "Didahului huruf jar",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "tamyiz",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Menghilangkan kesamaran"
+      }
+     ],
+     "penjelasan": "Tamyiz, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k23",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "حَضَرَ عِشْرُونَ طَالِبًا",
+   "arti": "Dua puluh siswa telah hadir.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mubtada",
+       "khabar",
+       "tamyiz",
+       "na'at"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menyifati kata sebelumnya",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Menerangkan mubtada",
+       "Menghilangkan kesamaran"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "tamyiz",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Menghilangkan kesamaran"
+      }
+     ],
+     "penjelasan": "Tamyiz, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k24",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "اِشْتَرَى التَّاجِرُ ثَلَاثِينَ كِتَابًا",
+   "arti": "Pedagang itu membeli tiga puluh buku.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "tamyiz",
+       "maf'ul bih",
+       "fa'il"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Menghilangkan kesamaran",
+       "Pelaku setelah fi'il ma'lum",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "tamyiz",
+       "hukum": "nashab",
+       "tanda": "fathah",
+       "alasan": "Menghilangkan kesamaran"
+      }
+     ],
+     "penjelasan": "Tamyiz, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k25",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Jodohkan dengan jawabannya: bagaimana bentuk ma'dud setelah bilangan ini?",
+   "pasangan": [
+    {
+     "kiri": "عَشَرَةُ",
+     "kanan": "jamak jar",
+     "alasan": "Bilangan 3 sampai 10."
+    },
+    {
+     "kiri": "تِسْعَةَ عَشَرَ",
+     "kanan": "mufrad nashab",
+     "alasan": "Bilangan 11 sampai 99."
+    },
+    {
+     "kiri": "مِئَةُ",
+     "kanan": "mufrad jar",
+     "alasan": "Seratus dan seribu."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k26",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-20"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "وَاحِدٌ",
+     "kanan": "satu",
+     "alasan": "Dibaca waahidun."
+    },
+    {
+     "kiri": "ثَلَاثَةٌ",
+     "kanan": "tiga",
+     "alasan": "Dibaca tsalaatsatun."
+    },
+    {
+     "kiri": "أَرْبَعَةٌ",
+     "kanan": "empat",
+     "alasan": "Dibaca arba'atun."
+    },
+    {
+     "kiri": "خَمْسَةٌ",
+     "kanan": "lima",
+     "alasan": "Dibaca khamsatun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k27",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-20"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "عَشَرَةٌ",
+     "kanan": "sepuluh",
+     "alasan": "Dibaca 'asyaratun."
+    },
+    {
+     "kiri": "عِشْرُونَ",
+     "kanan": "dua puluh",
+     "alasan": "Dibaca 'isyruuna."
+    },
+    {
+     "kiri": "مِئَةٌ",
+     "kanan": "seratus",
+     "alasan": "Dibaca mi'atun."
+    },
+    {
+     "kiri": "أَلْفٌ",
+     "kanan": "seribu",
+     "alasan": "Dibaca alfun."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k28",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Di rumah itu ada empat kamar.\"",
+   "potongan": [
+    "فِي",
+    "الْبَيْتِ",
+    "أَرْبَعُ",
+    "غُرَفٍ"
+   ],
+   "pengecoh": [
+    "غُرَفٌ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْبَيْتِ isim majrur, أَرْبَعُ mubtada muakhkhar, غُرَفٍ mudhaf ilaih. غُرْفَةٌ muannats, jadi أَرْبَعُ tanpa ta.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k29",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Dua puluh siswa telah hadir.\"",
+   "potongan": [
+    "حَضَرَ",
+    "عِشْرُونَ",
+    "طَالِبًا"
+   ],
+   "pengecoh": [],
+   "pemisah": " ",
+   "penjelasan": "عِشْرُونَ fa'il, طَالِبًا tamyiz. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k30",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Pedagang itu membeli tiga puluh buku.\"",
+   "potongan": [
+    "اِشْتَرَى",
+    "التَّاجِرُ",
+    "ثَلَاثِينَ",
+    "كِتَابًا"
+   ],
+   "pengecoh": [
+    "التَّاجِرَ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "التَّاجِرُ fa'il, ثَلَاثِينَ maf'ul bih, كِتَابًا tamyiz. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k31",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "tiga-sepuluh"
+   ],
+   "tanya": "Beri harakat: \"Di rumah itu ada empat kamar.\"",
+   "jawabanSah": [
+    "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "غُرْفَةٌ muannats, jadi أَرْبَعُ tanpa ta.",
+   "analisis": [
+    {
+     "kata": "فِي",
+     "isi": "Huruf jar, mabni."
+    },
+    {
+     "kata": "الْبَيْتِ",
+     "isi": "Isim majrur, majrur dengan kasrah."
+    },
+    {
+     "kata": "أَرْبَعُ",
+     "isi": "Mubtada muakhkhar, marfu' dengan dhammah."
+    },
+    {
+     "kata": "غُرَفٍ",
+     "isi": "Mudhaf ilaih, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k32",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "puluhan"
+   ],
+   "tanya": "Beri harakat: \"Dua puluh siswa telah hadir.\"",
+   "jawabanSah": [
+    "حَضَرَ عِشْرُونَ طَالِبًا"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "حَضَرَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "عِشْرُونَ",
+     "isi": "Fa'il, marfu' dengan wau."
+    },
+    {
+     "kata": "طَالِبًا",
+     "isi": "Tamyiz, manshub dengan fathah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k33",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-20"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "وَاحِدٌ",
+   "pilihan": [
+    {
+     "teks": "satu",
+     "alasan": "وَاحِدٌ berarti satu."
+    },
+    {
+     "teks": "empat",
+     "alasan": "Itu arti أَرْبَعَةٌ."
+    },
+    {
+     "teks": "tiga",
+     "alasan": "Itu arti ثَلَاثَةٌ."
+    },
+    {
+     "teks": "seribu",
+     "alasan": "Itu arti أَلْفٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L20-k34",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-20"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "ثَلَاثَةٌ",
+   "pilihan": [
+    {
+     "teks": "tiga",
+     "alasan": "ثَلَاثَةٌ berarti tiga."
+    },
+    {
+     "teks": "seratus",
+     "alasan": "Itu arti مِئَةٌ."
+    },
+    {
+     "teks": "kamar",
+     "alasan": "Itu arti غُرْفَةٌ."
+    },
+    {
+     "teks": "satu",
+     "alasan": "Itu arti وَاحِدٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**1 dan 2**: ikut jenis, setelah ma'dud",
+    "وَاحِدَةٌ"
+   ],
+   [
+    "**3 sampai 10**: lawan jenis, jamak jar",
+    "ثَلَاثَةُ كُتُبٍ"
+   ],
+   [
+    "**11 sampai 19**: mabni, mufrad nashab",
+    "أَحَدَ عَشَرَ"
+   ],
+   [
+    "**20 sampai 90**: mufrad nashab",
+    "عِشْرُونَ"
+   ],
+   [
+    "**100, 1000**: mufrad jar",
+    "مِئَةُ كِتَابٍ"
+   ]
+  ]
+ }
+}

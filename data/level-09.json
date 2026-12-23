@@ -1,0 +1,1656 @@
+{
+ "id": 9,
+ "jenjang": "dasar",
+ "judul": "Huruf jar dan idhafah",
+ "prasyarat": [
+  5,
+  8
+ ],
+ "tujuan": [
+  "Membaca isim setelah huruf jar dengan harakat yang benar.",
+  "Menyusun dan mengurai idhafah."
+ ],
+ "rujukan": [
+  {
+   "kitab": "Al-Jurumiyah",
+   "bab": "bab makhfudhat (isim-isim yang dijarkan)"
+  },
+  {
+   "kitab": "Alfiyah Ibnu Malik",
+   "bab": "bab huruf jar dan bab idhafah"
+  }
+ ],
+ "materi": [
+  {
+   "judul": "Huruf jar",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[huruf jar]] adalah harf yang membuat isim sesudahnya berhukum [[jar]]. Tanda aslinya **kasrah**. Isim itu disebut [[majrur]]."
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Huruf",
+      "Arti umum",
+      "Contoh"
+     ],
+     "baris": [
+      [
+       "مِنْ",
+       "dari",
+       "مِنَ الْبَيْتِ"
+      ],
+      [
+       "إِلَى",
+       "ke",
+       "إِلَى الْمَسْجِدِ"
+      ],
+      [
+       "فِي",
+       "di, dalam",
+       "فِي الْكِتَابِ"
+      ],
+      [
+       "عَلَى",
+       "di atas",
+       "عَلَى الطَّاوِلَةِ"
+      ],
+      [
+       "عَنْ",
+       "tentang, dari",
+       "عَنِ الدَّرْسِ"
+      ],
+      [
+       "بِـ",
+       "dengan",
+       "بِالْقَلَمِ"
+      ],
+      [
+       "لِـ",
+       "milik, untuk",
+       "لِزَيْدٍ"
+      ],
+      [
+       "كَـ",
+       "seperti",
+       "كَالْقَمَرِ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Jika لِـ bertemu alif lam, hamzahnya hilang: لِ + الْمُعَلِّمِ menjadi لِلْمُعَلِّمِ."
+    }
+   ],
+   "catatanKhilaf": "Al-Jurumiyah menyebut jar dengan istilah khafadh, istilah yang biasa dipakai ulama Kufah. Maksudnya sama."
+  },
+  {
+   "judul": "Idhafah: menyandarkan isim",
+   "isi": [
+    {
+     "t": "p",
+     "isi": "[[idhafah]] menggabungkan dua isim menjadi satu makna, biasanya kepemilikan: كِتَابُ زَيْدٍ (buku Zaid). Isim pertama disebut [[mudhaf]], isim kedua [[mudhaf ilaih]]."
+    },
+    {
+     "t": "daftar",
+     "isi": [
+      "Mudhaf **tidak bertanwin** dan **tidak beralif lam**.",
+      "Harakat akhir mudhaf mengikuti kedudukannya dalam kalimat.",
+      "Mudhaf ilaih **selalu jar**."
+     ]
+    },
+    {
+     "t": "tabel",
+     "kepala": [
+      "Kalimat",
+      "Mudhaf",
+      "Mudhaf ilaih"
+     ],
+     "baris": [
+      [
+       "كِتَابُ زَيْدٍ جَدِيدٌ",
+       "كِتَابُ (mubtada)",
+       "زَيْدٍ"
+      ],
+      [
+       "قَرَأْتُ كِتَابَ زَيْدٍ",
+       "كِتَابَ (maf'ul bih)",
+       "زَيْدٍ"
+      ],
+      [
+       "فِي كِتَابِ زَيْدٍ",
+       "كِتَابِ (majrur)",
+       "زَيْدٍ"
+      ]
+     ]
+    },
+    {
+     "t": "catatan",
+     "isi": "Nun mutsanna dan nun jamak mudzakkar salim juga dibuang saat menjadi mudhaf: مُعَلِّمُو الْمَدْرَسَةِ (para guru sekolah)."
+    }
+   ],
+   "catatanKhilaf": null
+  }
+ ],
+ "contoh": [
+  {
+   "ar": "ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ",
+   "arti": "Siswa itu telah pergi ke sekolah.",
+   "ket": "الطَّالِبُ fa'il, الْمَدْرَسَةِ isim majrur.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "الْكِتَابُ عَلَى الْمَكْتَبِ",
+   "arti": "Buku itu di atas meja.",
+   "ket": "الْكِتَابُ mubtada, الْمَكْتَبِ isim majrur. Jar dan majrurnya berkaitan dengan khabar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "خَرَجَ الْوَلَدُ مِنَ الْبَيْتِ",
+   "arti": "Anak itu telah keluar dari rumah.",
+   "ket": "الْوَلَدُ fa'il, الْبَيْتِ isim majrur.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "كَتَبَ الْمُعَلِّمُ بِالْقَلَمِ",
+   "arti": "Guru itu menulis dengan pena.",
+   "ket": "الْمُعَلِّمُ fa'il, بِالْقَلَمِ isim majrur.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "كِتَابُ الطَّالِبِ جَدِيدٌ",
+   "arti": "Buku siswa itu baru.",
+   "ket": "كِتَابُ mubtada, الطَّالِبِ mudhaf ilaih, جَدِيدٌ khabar.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "فَتَحَ زَيْدٌ بَابَ الْبَيْتِ",
+   "arti": "Zaid telah membuka pintu rumah.",
+   "ket": "زَيْدٌ fa'il, بَابَ maf'ul bih, الْبَيْتِ mudhaf ilaih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "جَلَسَ الرَّجُلُ فِي بَيْتِ الْمُعَلِّمِ",
+   "arti": "Laki-laki itu duduk di rumah guru.",
+   "ket": "الرَّجُلُ fa'il, بَيْتِ isim majrur, الْمُعَلِّمِ mudhaf ilaih.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "ar": "هَذَا قَلَمُ زَيْنَبَ",
+   "arti": "Ini pena Zainab.",
+   "ket": "هَذَا mubtada, قَلَمُ khabar, زَيْنَبَ mudhaf ilaih. زَيْنَبُ tidak bertanwin, jarnya dengan fathah. Alasannya dibahas di level 21.",
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "kesalahanUmum": [
+  {
+   "judul": "Memberi alif lam pada mudhaf",
+   "salah": "الْكِتَابُ زَيْدٍ",
+   "benar": "كِتَابُ زَيْدٍ",
+   "alasan": "Mudhaf sudah menjadi tertentu karena sandarannya."
+  },
+  {
+   "judul": "Menganggap mudhaf selalu berdhammah",
+   "salah": "قَرَأْتُ كِتَابُ زَيْدٍ",
+   "benar": "قَرَأْتُ كِتَابَ زَيْدٍ",
+   "alasan": "Di sini mudhaf menjadi maf'ul bih, jadi nashab."
+  },
+  {
+   "judul": "Lupa menjarkan setelah huruf jar yang menempel",
+   "salah": "بِالْقَلَمُ",
+   "benar": "بِالْقَلَمِ",
+   "alasan": "بِـ, لِـ, dan كَـ juga huruf jar."
+  }
+ ],
+ "soal": [
+  {
+   "id": "L09-l01",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Bagaimana harakat akhir isim setelah عَلَى?",
+   "pilihan": [
+    {
+     "teks": "Kasrah",
+     "alasan": "عَلَى huruf jar."
+    },
+    {
+     "teks": "Fathah",
+     "alasan": "Fathah tanda asli nashab."
+    },
+    {
+     "teks": "Dhammah",
+     "alasan": "Dhammah tanda asli rafa'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l02",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "مُسْلِمُو الْقَرْيَةِ berasal dari ...",
+   "pilihan": [
+    {
+     "teks": "مُسْلِمُونَ + الْقَرْيَةُ",
+     "alasan": "Nun jamak dibuang karena menjadi mudhaf."
+    },
+    {
+     "teks": "مُسْلِمٌ + الْقَرْيَةُ",
+     "alasan": "Wau menunjukkan jamak."
+    },
+    {
+     "teks": "مُسْلِمَانِ + الْقَرْيَةُ",
+     "alasan": "Mutsannanya menjadi مُسْلِمَا الْقَرْيَةِ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l03",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Apa hukum i'rab kata terakhir?",
+   "ar": "فِي الْمَسْجِدِ",
+   "arti": "di masjid",
+   "pilihan": [
+    {
+     "teks": "jar karena huruf jar",
+     "alasan": "Didahului فِي."
+    },
+    {
+     "teks": "jar karena idhafah",
+     "alasan": "Belum tepat. Didahului فِي."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l04",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Apa kedudukan الْمَدْرَسَةِ dalam kalimat ini?",
+   "ar": "ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ",
+   "arti": "Siswa itu telah pergi ke sekolah.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur, majrur dengan kasrah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l05",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ",
+   "arti": "Siswa itu telah pergi ke sekolah.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "isim majrur",
+       "mudhaf ilaih",
+       "khabar",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan",
+       "Menerangkan mubtada",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Isim majrur, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l06",
+   "untuk": "latihan",
+   "tipe": "irab",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "هَذَا قَلَمُ زَيْنَبَ",
+   "arti": "Ini pena Zainab.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "fa'il",
+       "maf'ul bih",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "kasrah",
+       "fathah pengganti kasrah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Menerangkan mubtada",
+       "Pelaku setelah fi'il ma'lum",
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mudhaf ilaih",
+       "hukum": "jar",
+       "tanda": "fathah pengganti kasrah",
+       "alasan": "Sandaran bagi isim sebelumnya"
+      }
+     ],
+     "penjelasan": "Mudhaf ilaih, majrur dengan fathah pengganti kasrah. زَيْنَبُ tidak bertanwin, jarnya dengan fathah. Alasannya dibahas di level 21."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l07",
+   "untuk": "latihan",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Siswa itu telah pergi ke sekolah.\"",
+   "potongan": [
+    "ذَهَبَ",
+    "الطَّالِبُ",
+    "إِلَى",
+    "الْمَدْرَسَةِ"
+   ],
+   "pengecoh": [
+    "الْمَدْرَسَةُ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الطَّالِبُ fa'il, الْمَدْرَسَةِ isim majrur. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l08",
+   "untuk": "latihan",
+   "tipe": "gundul",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Beri harakat: \"Siswa itu telah pergi ke sekolah.\"",
+   "jawabanSah": [
+    "ذَهَبَ الطَّالِبُ إِلَى الْمَدْرَسَةِ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "ذَهَبَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "الطَّالِبُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "إِلَى",
+     "isi": "Huruf jar, mabni."
+    },
+    {
+     "kata": "الْمَدْرَسَةِ",
+     "isi": "Isim majrur, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l09",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-09"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "قَرْيَةٌ",
+   "pilihan": [
+    {
+     "teks": "desa",
+     "alasan": "قَرْيَةٌ berarti desa."
+    },
+    {
+     "teks": "meja",
+     "alasan": "Itu arti طَاوِلَةٌ."
+    },
+    {
+     "teks": "meja, kantor",
+     "alasan": "Itu arti مَكْتَبٌ."
+    },
+    {
+     "teks": "kunci",
+     "alasan": "Itu arti مِفْتَاحٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l10",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-09"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "عَنْ",
+   "pilihan": [
+    {
+     "teks": "tentang, dari",
+     "alasan": "عَنْ berarti tentang, dari."
+    },
+    {
+     "teks": "meja, kantor",
+     "alasan": "Itu arti مَكْتَبٌ."
+    },
+    {
+     "teks": "meja",
+     "alasan": "Itu arti طَاوِلَةٌ."
+    },
+    {
+     "teks": "kebun",
+     "alasan": "Itu arti حَدِيقَةٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-l11",
+   "untuk": "latihan",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-09"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَدِينَةٌ",
+   "pilihan": [
+    {
+     "teks": "kota",
+     "alasan": "مَدِينَةٌ berarti kota."
+    },
+    {
+     "teks": "meja",
+     "alasan": "Itu arti طَاوِلَةٌ."
+    },
+    {
+     "teks": "meja, kantor",
+     "alasan": "Itu arti مَكْتَبٌ."
+    },
+    {
+     "teks": "kunci",
+     "alasan": "Itu arti مِفْتَاحٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k01",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Mana yang benar untuk \"untuk guru itu\"?",
+   "pilihan": [
+    {
+     "teks": "لِلْمُعَلِّمِ",
+     "alasan": "Hamzah washal hilang setelah lam."
+    },
+    {
+     "teks": "لِالْمُعَلِّمِ",
+     "alasan": "Hamzah pada ال tidak ditulis setelah لِـ."
+    },
+    {
+     "teks": "لِلْمُعَلِّمُ",
+     "alasan": "Setelah lam jar harus kasrah."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k02",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Apa arti بِـ pada كَتَبْتُ بِالْقَلَمِ?",
+   "pilihan": [
+    {
+     "teks": "Dengan",
+     "alasan": "Menunjukkan alat."
+    },
+    {
+     "teks": "Untuk",
+     "alasan": "Itu لِـ."
+    },
+    {
+     "teks": "Seperti",
+     "alasan": "Itu كَـ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k03",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Mana yang benar untuk \"pintu rumah itu\"?",
+   "pilihan": [
+    {
+     "teks": "بَابُ الْبَيْتِ",
+     "alasan": "Mudhaf tanpa alif lam dan tanwin, mudhaf ilaih jar."
+    },
+    {
+     "teks": "الْبَابُ الْبَيْتِ",
+     "alasan": "Mudhaf tidak beralif lam."
+    },
+    {
+     "teks": "بَابٌ الْبَيْتِ",
+     "alasan": "Mudhaf tidak bertanwin."
+    },
+    {
+     "teks": "بَابُ الْبَيْتُ",
+     "alasan": "Mudhaf ilaih harus jar."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k04",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Harakat akhir mudhaf ditentukan oleh apa?",
+   "pilihan": [
+    {
+     "teks": "Kedudukannya dalam kalimat",
+     "alasan": "Bisa كِتَابُ, كِتَابَ, atau كِتَابِ."
+    },
+    {
+     "teks": "Mudhaf ilaih",
+     "alasan": "Mudhaf ilaih selalu jar, tetapi mudhaf tidak ikut."
+    },
+    {
+     "teks": "Selalu dhammah",
+     "alasan": "Hanya jika ia berhukum rafa'."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k05",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Apa hukum i'rab kata terakhir?",
+   "ar": "بَيْتُ الرَّجُلِ",
+   "arti": "rumah laki-laki itu",
+   "pilihan": [
+    {
+     "teks": "jar karena idhafah",
+     "alasan": "Menjadi mudhaf ilaih dari بَيْتُ."
+    },
+    {
+     "teks": "jar karena huruf jar",
+     "alasan": "Belum tepat. Menjadi mudhaf ilaih dari بَيْتُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k06",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Apa hukum i'rab kata terakhir?",
+   "ar": "عَنِ الْعِلْمِ",
+   "arti": "tentang ilmu",
+   "pilihan": [
+    {
+     "teks": "jar karena huruf jar",
+     "alasan": "Didahului عَنْ."
+    },
+    {
+     "teks": "jar karena idhafah",
+     "alasan": "Belum tepat. Didahului عَنْ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k07",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Apa hukum i'rab kata terakhir?",
+   "ar": "طَالِبُ الْعِلْمِ",
+   "arti": "penuntut ilmu",
+   "pilihan": [
+    {
+     "teks": "jar karena idhafah",
+     "alasan": "Menjadi mudhaf ilaih dari طَالِبُ."
+    },
+    {
+     "teks": "jar karena huruf jar",
+     "alasan": "Belum tepat. Menjadi mudhaf ilaih dari طَالِبُ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k08",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Apa kedudukan الْمَكْتَبِ dalam kalimat ini?",
+   "ar": "الْكِتَابُ عَلَى الْمَكْتَبِ",
+   "arti": "Buku itu di atas meja.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur, majrur dengan kasrah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k09",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Apa kedudukan الْبَيْتِ dalam kalimat ini?",
+   "ar": "خَرَجَ الْوَلَدُ مِنَ الْبَيْتِ",
+   "arti": "Anak itu telah keluar dari rumah.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur, majrur dengan kasrah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k10",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Apa kedudukan بِالْقَلَمِ dalam kalimat ini?",
+   "ar": "كَتَبَ الْمُعَلِّمُ بِالْقَلَمِ",
+   "arti": "Guru itu menulis dengan pena.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Ba huruf jar. Isim majrur, majrur dengan kasrah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k11",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Apa kedudukan الطَّالِبِ dalam kalimat ini?",
+   "ar": "كِتَابُ الطَّالِبِ جَدِيدٌ",
+   "arti": "Buku siswa itu baru.",
+   "pilihan": [
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih, majrur dengan kasrah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k12",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Apa kedudukan الْبَيْتِ dalam kalimat ini?",
+   "ar": "فَتَحَ زَيْدٌ بَابَ الْبَيْتِ",
+   "arti": "Zaid telah membuka pintu rumah.",
+   "pilihan": [
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih, majrur dengan kasrah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k13",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Apa kedudukan بَيْتِ dalam kalimat ini?",
+   "ar": "جَلَسَ الرَّجُلُ فِي بَيْتِ الْمُعَلِّمِ",
+   "arti": "Laki-laki itu duduk di rumah guru.",
+   "pilihan": [
+    {
+     "teks": "isim majrur",
+     "alasan": "Isim majrur, majrur dengan kasrah."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    },
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih: sandaran bagi isim sebelumnya. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k14",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Apa kedudukan الْمُعَلِّمِ dalam kalimat ini?",
+   "ar": "جَلَسَ الرَّجُلُ فِي بَيْتِ الْمُعَلِّمِ",
+   "arti": "Laki-laki itu duduk di rumah guru.",
+   "pilihan": [
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih, majrur dengan kasrah."
+    },
+    {
+     "teks": "mubtada",
+     "alasan": "Mubtada: isim yang diterangkan dalam jumlah ismiyah. Kata ini bukan demikian."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k15",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Apa kedudukan زَيْنَبَ dalam kalimat ini?",
+   "ar": "هَذَا قَلَمُ زَيْنَبَ",
+   "arti": "Ini pena Zainab.",
+   "pilihan": [
+    {
+     "teks": "mudhaf ilaih",
+     "alasan": "Mudhaf ilaih, majrur dengan fathah pengganti kasrah."
+    },
+    {
+     "teks": "khabar",
+     "alasan": "Khabar: menerangkan mubtada. Kata ini bukan demikian."
+    },
+    {
+     "teks": "fa'il",
+     "alasan": "Fa'il: pelaku setelah fi'il ma'lum. Kata ini bukan demikian."
+    },
+    {
+     "teks": "maf'ul bih",
+     "alasan": "Maf'ul bih: sasaran perbuatan. Kata ini bukan demikian."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k16",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "الْكِتَابُ عَلَى الْمَكْتَبِ",
+   "arti": "Buku itu di atas meja.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "fa'il",
+       "maf'ul bih",
+       "isim majrur"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "dhammah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Pelaku setelah fi'il ma'lum",
+       "Didahului huruf jar",
+       "Sasaran perbuatan"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Isim majrur, majrur dengan kasrah. Jar dan majrurnya berkaitan dengan khabar."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k17",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "خَرَجَ الْوَلَدُ مِنَ الْبَيْتِ",
+   "arti": "Anak itu telah keluar dari rumah.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "isim majrur",
+       "mubtada",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "kasrah",
+       "fathah"
+      ],
+      "alasan": [
+       "Sasaran perbuatan",
+       "Didahului huruf jar",
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Sandaran bagi isim sebelumnya"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Isim majrur, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k18",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "كَتَبَ الْمُعَلِّمُ بِالْقَلَمِ",
+   "arti": "Guru itu menulis dengan pena.",
+   "kata": [
+    {
+     "posisi": 2,
+     "pilihan": {
+      "kedudukan": [
+       "fa'il",
+       "isim majrur",
+       "khabar",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "fathah",
+       "dhammah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Pelaku setelah fi'il ma'lum",
+       "Didahului huruf jar",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Ba huruf jar. Isim majrur, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k19",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "كِتَابُ الطَّالِبِ جَدِيدٌ",
+   "arti": "Buku siswa itu baru.",
+   "kata": [
+    {
+     "posisi": 1,
+     "pilihan": {
+      "kedudukan": [
+       "maf'ul bih",
+       "mudhaf ilaih",
+       "fa'il",
+       "mubtada"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "kasrah",
+       "fathah",
+       "dhammah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Isim yang diterangkan dalam jumlah ismiyah"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mudhaf ilaih",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Sandaran bagi isim sebelumnya"
+      }
+     ],
+     "penjelasan": "Mudhaf ilaih, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k20",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "فَتَحَ زَيْدٌ بَابَ الْبَيْتِ",
+   "arti": "Zaid telah membuka pintu rumah.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "maf'ul bih",
+       "fa'il",
+       "khabar"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mudhaf ilaih",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Sandaran bagi isim sebelumnya"
+      }
+     ],
+     "penjelasan": "Mudhaf ilaih, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k21",
+   "untuk": "kuis",
+   "tipe": "irab",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Tentukan i'rab kata yang bergaris bawah biru",
+   "kalimat": "جَلَسَ الرَّجُلُ فِي بَيْتِ الْمُعَلِّمِ",
+   "arti": "Laki-laki itu duduk di rumah guru.",
+   "kata": [
+    {
+     "posisi": 3,
+     "pilihan": {
+      "kedudukan": [
+       "mudhaf ilaih",
+       "isim majrur",
+       "fa'il",
+       "maf'ul bih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "fathah",
+       "kasrah"
+      ],
+      "alasan": [
+       "Sandaran bagi isim sebelumnya",
+       "Sasaran perbuatan",
+       "Pelaku setelah fi'il ma'lum",
+       "Didahului huruf jar"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "isim majrur",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Didahului huruf jar"
+      }
+     ],
+     "penjelasan": "Isim majrur, majrur dengan kasrah."
+    },
+    {
+     "posisi": 4,
+     "pilihan": {
+      "kedudukan": [
+       "khabar",
+       "mubtada",
+       "fa'il",
+       "mudhaf ilaih"
+      ],
+      "hukum": [
+       "rafa'",
+       "nashab",
+       "jar"
+      ],
+      "tanda": [
+       "dhammah",
+       "kasrah",
+       "fathah"
+      ],
+      "alasan": [
+       "Isim yang diterangkan dalam jumlah ismiyah",
+       "Pelaku setelah fi'il ma'lum",
+       "Sandaran bagi isim sebelumnya",
+       "Menerangkan mubtada"
+      ]
+     },
+     "jawabanSah": [
+      {
+       "kedudukan": "mudhaf ilaih",
+       "hukum": "jar",
+       "tanda": "kasrah",
+       "alasan": "Sandaran bagi isim sebelumnya"
+      }
+     ],
+     "penjelasan": "Mudhaf ilaih, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k22",
+   "untuk": "kuis",
+   "tipe": "jodohkan",
+   "keterampilan": [
+    "kosakata-09"
+   ],
+   "tanya": "Jodohkan kata dengan artinya",
+   "pasangan": [
+    {
+     "kiri": "مَكْتَبٌ",
+     "kanan": "meja, kantor",
+     "alasan": "Dibaca maktabun."
+    },
+    {
+     "kiri": "طَاوِلَةٌ",
+     "kanan": "meja",
+     "alasan": "Dibaca thaawilatun."
+    },
+    {
+     "kiri": "قَرْيَةٌ",
+     "kanan": "desa",
+     "alasan": "Dibaca qaryatun."
+    },
+    {
+     "kiri": "عَنْ",
+     "kanan": "tentang, dari",
+     "alasan": "Dibaca 'an."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k23",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Anak itu telah keluar dari rumah.\"",
+   "potongan": [
+    "خَرَجَ",
+    "الْوَلَدُ",
+    "مِنَ",
+    "الْبَيْتِ"
+   ],
+   "pengecoh": [
+    "الْبَيْتُ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "الْوَلَدُ fa'il, الْبَيْتِ isim majrur. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k24",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Buku siswa itu baru.\"",
+   "potongan": [
+    "كِتَابُ",
+    "الطَّالِبِ",
+    "جَدِيدٌ"
+   ],
+   "pengecoh": [
+    "جَدِيدٍ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "كِتَابُ mubtada, الطَّالِبِ mudhaf ilaih, جَدِيدٌ khabar. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k25",
+   "untuk": "kuis",
+   "tipe": "susun-kalimat",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Susun dengan urutan baku: \"Zaid telah membuka pintu rumah.\"",
+   "potongan": [
+    "فَتَحَ",
+    "زَيْدٌ",
+    "بَابَ",
+    "الْبَيْتِ"
+   ],
+   "pengecoh": [
+    "الْبَيْتُ"
+   ],
+   "pemisah": " ",
+   "penjelasan": "زَيْدٌ fa'il, بَابَ maf'ul bih, الْبَيْتِ mudhaf ilaih. Perhatikan harakat akhir setiap kata.",
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k26",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "huruf-jar"
+   ],
+   "tanya": "Beri harakat: \"Anak itu telah keluar dari rumah.\"",
+   "jawabanSah": [
+    "خَرَجَ الْوَلَدُ مِنَ الْبَيْتِ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "خَرَجَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "الْوَلَدُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "مِنَ",
+     "isi": "Huruf jar, mabni."
+    },
+    {
+     "kata": "الْبَيْتِ",
+     "isi": "Isim majrur, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k27",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Beri harakat: \"Buku siswa itu baru.\"",
+   "jawabanSah": [
+    "كِتَابُ الطَّالِبِ جَدِيدٌ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "كِتَابُ",
+     "isi": "Mubtada, marfu' dengan dhammah."
+    },
+    {
+     "kata": "الطَّالِبِ",
+     "isi": "Mudhaf ilaih, majrur dengan kasrah."
+    },
+    {
+     "kata": "جَدِيدٌ",
+     "isi": "Khabar, marfu' dengan dhammah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k28",
+   "untuk": "kuis",
+   "tipe": "gundul",
+   "keterampilan": [
+    "idhafah"
+   ],
+   "tanya": "Beri harakat: \"Laki-laki itu duduk di rumah guru.\"",
+   "jawabanSah": [
+    "جَلَسَ الرَّجُلُ فِي بَيْتِ الْمُعَلِّمِ"
+   ],
+   "bedakanAkhir": true,
+   "penjelasan": "Harakat akhir ditentukan oleh kedudukan kata dalam kalimat.",
+   "analisis": [
+    {
+     "kata": "جَلَسَ",
+     "isi": "Fi'il madhi, mabni atas fathah."
+    },
+    {
+     "kata": "الرَّجُلُ",
+     "isi": "Fa'il, marfu' dengan dhammah."
+    },
+    {
+     "kata": "فِي",
+     "isi": "Huruf jar, mabni."
+    },
+    {
+     "kata": "بَيْتِ",
+     "isi": "Isim majrur, majrur dengan kasrah."
+    },
+    {
+     "kata": "الْمُعَلِّمِ",
+     "isi": "Mudhaf ilaih, majrur dengan kasrah."
+    }
+   ],
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k29",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-09"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "مَكْتَبٌ",
+   "pilihan": [
+    {
+     "teks": "meja, kantor",
+     "alasan": "مَكْتَبٌ berarti meja, kantor."
+    },
+    {
+     "teks": "meja",
+     "alasan": "Itu arti طَاوِلَةٌ."
+    },
+    {
+     "teks": "kunci",
+     "alasan": "Itu arti مِفْتَاحٌ."
+    },
+    {
+     "teks": "kebun",
+     "alasan": "Itu arti حَدِيقَةٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k30",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-09"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "طَاوِلَةٌ",
+   "pilihan": [
+    {
+     "teks": "meja",
+     "alasan": "طَاوِلَةٌ berarti meja."
+    },
+    {
+     "teks": "kunci",
+     "alasan": "Itu arti مِفْتَاحٌ."
+    },
+    {
+     "teks": "kebun",
+     "alasan": "Itu arti حَدِيقَةٌ."
+    },
+    {
+     "teks": "meja, kantor",
+     "alasan": "Itu arti مَكْتَبٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k31",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-09"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "قَرْيَةٌ",
+   "pilihan": [
+    {
+     "teks": "desa",
+     "alasan": "قَرْيَةٌ berarti desa."
+    },
+    {
+     "teks": "meja",
+     "alasan": "Itu arti طَاوِلَةٌ."
+    },
+    {
+     "teks": "meja, kantor",
+     "alasan": "Itu arti مَكْتَبٌ."
+    },
+    {
+     "teks": "kunci",
+     "alasan": "Itu arti مِفْتَاحٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  },
+  {
+   "id": "L09-k32",
+   "untuk": "kuis",
+   "tipe": "pilihan-ganda",
+   "keterampilan": [
+    "kosakata-09"
+   ],
+   "tanya": "Apa arti kata ini?",
+   "ar": "عَنْ",
+   "pilihan": [
+    {
+     "teks": "tentang, dari",
+     "alasan": "عَنْ berarti tentang, dari."
+    },
+    {
+     "teks": "meja, kantor",
+     "alasan": "Itu arti مَكْتَبٌ."
+    },
+    {
+     "teks": "meja",
+     "alasan": "Itu arti طَاوِلَةٌ."
+    },
+    {
+     "teks": "kebun",
+     "alasan": "Itu arti حَدِيقَةٌ."
+    }
+   ],
+   "benar": 0,
+   "status": "diperiksa-penyusun"
+  }
+ ],
+ "ringkasan": {
+  "t": "tabel",
+  "kepala": [
+   "Tanda",
+   "Contoh"
+  ],
+  "baris": [
+   [
+    "**Huruf jar**: isim sesudahnya jar",
+    "فِي الْبَيْتِ"
+   ],
+   [
+    "**Tanda asli jar**: kasrah",
+    "الْبَيْتِ"
+   ],
+   [
+    "**Mudhaf**: tanpa ال dan tanwin",
+    "كِتَابُ"
+   ],
+   [
+    "**Mudhaf ilaih**: selalu jar",
+    "زَيْدٍ"
+   ],
+   [
+    "**لِـ + ال**: hamzah hilang",
+    "لِلْمُعَلِّمِ"
+   ]
+  ]
+ }
+}
